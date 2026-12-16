@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "description": "Independent editorial picks, rejections, and verified assessments stored separately from FMHY source data.",
+  "approvedIds": [
+    "bv_78350b3082fb",
+    "bv_cb2468cef9d9",
+    "bv_9290e1effc84",
+    "bv_e1b109b7d858",
+    "bv_9fc6a5d4eb64",
+    "bv_0bb9e9774ab1",
+    "bv_7c83f7f7a319",
+    "bv_0488886c160d",
+    "bv_40e0c2050ea6",
+    "bv_a808443eeaad",
+    "bv_5b713837d490",
+    "bv_c1419c37e039",
+    "bv_c6163263c203",
+    "bv_8d0442f3978a",
+    "bv_20b9ddb011e6",
+    "bv_49d8d1c64ede",
+    "bv_48b89ab90767",
+    "bv_8957800f2748",
+    "bv_d5ff7adb8854"
+  ],
+  "rejectedCandidateIds": [],
+  "customAssessments": {
+    "bv_e1b109b7d858": {
+      "qualityRatio": 0.96,
+      "qualityNote": "Top-rated stream aggregator supporting 4K, Dual Audio, External Subs, and Ad-Toggle.",
+      "reliabilityRatio": 0.85,
+      "reliabilityNote": "Active backup mirror listed.",
+      "limitations": "Streams depend on third-party source availability."
+    },
+    "bv_8d0442f3978a": {
+      "qualityRatio": 0.98,
+      "qualityNote": "Canonical open-source content blocker recommended across web safety guides.",
+      "reliabilityRatio": 0.95,
+      "reliabilityNote": "Actively maintained open-source project on GitHub."
+    },
+    "bv_5b713837d490": {
+      "qualityRatio": 0.94,
+      "qualityNote": "Unified multi-API developer documentation browser with offline mode.",
+      "reliabilityRatio": 0.94,
+      "reliabilityNote": "Established open-source documentation hub."
+    }
+  }
+}

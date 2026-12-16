@@ -1,0 +1,4364 @@
+{
+  "sourceUrl": "https://xviral-bookmark-vault.vercel.app/",
+  "totalSourceEntries": 364,
+  "matchedExistingFmhy": 230,
+  "netNewAdditional": 128,
+  "highlightsByCanon": {
+    "https://openrouter.ai": {
+      "name": "OpenRouter",
+      "url": "https://openrouter.ai/",
+      "topic": "ai",
+      "viralFeatured": true,
+      "tags": [
+        "API",
+        "Free Tier",
+        "LLMs"
+      ],
+      "tweetHook": "One unified API key for 200+ frontier and open-weight LLMs with instant model switching and free tiers."
+    },
+    "https://perplexity.ai": {
+      "name": "Perplexity",
+      "url": "https://www.perplexity.ai/",
+      "topic": "ai",
+      "viralFeatured": true,
+      "tags": [
+        "Search",
+        "Free Tier",
+        "Research"
+      ],
+      "tweetHook": "Replaces 10 open Google tabs with direct cited answers pulled live from the web."
+    },
+    "https://huggingface.co": {
+      "name": "Hugging Face",
+      "url": "https://huggingface.co/",
+      "topic": "ai",
+      "viralFeatured": true,
+      "tags": [
+        "Open Source",
+        "Models",
+        "Free"
+      ],
+      "tweetHook": "The GitHub of AI — download every open-weight model, GGUF quant, dataset, and free Space demo."
+    },
+    "https://ollama.com": {
+      "name": "Ollama",
+      "url": "https://ollama.com/",
+      "topic": "ai",
+      "viralFeatured": true,
+      "tags": [
+        "Local AI",
+        "Open Source",
+        "Offline"
+      ],
+      "tweetHook": "Run Qwen, Gemma, Llama, and abliterated models offline on your own PC with a single terminal command."
+    },
+    "https://lmstudio.ai": {
+      "name": "LM Studio",
+      "url": "https://lmstudio.ai/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Local AI",
+        "Offline",
+        "Free"
+      ],
+      "tweetHook": "Point-and-click local LLM runner with built-in Hugging Face search and MLX acceleration on Mac."
+    },
+    "https://comfy.org": {
+      "name": "ComfyUI",
+      "url": "https://www.comfy.org/",
+      "topic": "ai",
+      "viralFeatured": true,
+      "tags": [
+        "Image Gen",
+        "Open Source",
+        "Local AI"
+      ],
+      "tweetHook": "Node-based local image and video generation studio powering almost every viral Flux and Wan workflow."
+    },
+    "https://civitai.com": {
+      "name": "Civitai",
+      "url": "https://civitai.com/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "LoRAs",
+        "Models",
+        "Community"
+      ],
+      "tweetHook": "Massive community hub for open-source Flux, SDXL, and video LoRAs, checkpoints, and workflows."
+    },
+    "https://notebooklm.google.com": {
+      "name": "NotebookLM",
+      "url": "https://notebooklm.google.com/",
+      "topic": "ai",
+      "viralFeatured": true,
+      "tags": [
+        "Free",
+        "Study",
+        "Audio"
+      ],
+      "tweetHook": "Drop in 50 PDFs or YouTube lectures and generate grounded study guides and two-host audio breakdowns."
+    },
+    "https://chat.deepseek.com": {
+      "name": "DeepSeek",
+      "url": "https://chat.deepseek.com/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Reasoning",
+        "Open Weight",
+        "Free"
+      ],
+      "tweetHook": "Frontier-class reasoning and coding model with open weights and generous free chat access."
+    },
+    "https://groq.com": {
+      "name": "Groq",
+      "url": "https://groq.com/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Ultra Fast",
+        "API",
+        "Free Tier"
+      ],
+      "tweetHook": "Custom LPU inference that streams open-weight LLMs at 500+ tokens per second."
+    },
+    "https://pinokio.computer": {
+      "name": "Pinokio",
+      "url": "https://pinokio.computer/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Local AI",
+        "1-Click",
+        "Free"
+      ],
+      "tweetHook": "One-click browser that installs and runs hundreds of open-source AI tools locally with zero Python pain."
+    },
+    "https://github.com/open-webui/open-webui": {
+      "name": "Open WebUI",
+      "url": "https://github.com/open-webui/open-webui",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Self-Host",
+        "Open Source",
+        "Offline"
+      ],
+      "tweetHook": "Self-hosted ChatGPT-grade interface on top of Ollama and OpenAI-compatible APIs with local RAG."
+    },
+    "https://jan.ai": {
+      "name": "Jan",
+      "url": "https://jan.ai/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Local AI",
+        "Open Source",
+        "Offline"
+      ],
+      "tweetHook": "Clean open-source desktop AI app that keeps every chat and model 100% offline on your machine."
+    },
+    "https://github.com/p-e-w/heretic": {
+      "name": "Heretic LLM",
+      "url": "https://github.com/p-e-w/heretic",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Uncensored",
+        "Open Source",
+        "CLI"
+      ],
+      "tweetHook": "Automated open-source tool that abliterates refusal directions out of open-weight models on your GPU."
+    },
+    "https://chat.mistral.ai": {
+      "name": "Mistral Le Chat",
+      "url": "https://chat.mistral.ai/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Fast",
+        "Free Tier",
+        "Chat"
+      ],
+      "tweetHook": "Blazing-fast European AI assistant with web search, canvas editing, and code execution."
+    },
+    "https://exa.ai": {
+      "name": "Exa",
+      "url": "https://exa.ai/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Search",
+        "API",
+        "AI Agents"
+      ],
+      "tweetHook": "Neural search engine built for AI agents — find pages by meaning instead of SEO keywords."
+    },
+    "https://suno.com": {
+      "name": "Suno",
+      "url": "https://suno.com/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Music Gen",
+        "Free Tier",
+        "Audio"
+      ],
+      "tweetHook": "Turn a single text prompt or custom lyrics into full studio-mixed songs with vocals in 30 seconds."
+    },
+    "https://udio.com": {
+      "name": "Udio",
+      "url": "https://www.udio.com/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Music Gen",
+        "Audio",
+        "Free Tier"
+      ],
+      "tweetHook": "High-fidelity AI music generator with stem extension, inpainting, and crisp genre control."
+    },
+    "https://elevenlabs.io": {
+      "name": "ElevenLabs",
+      "url": "https://elevenlabs.io/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Voice AI",
+        "SFX",
+        "Free Tier"
+      ],
+      "tweetHook": "Industry-leading voice cloning, realistic speech synthesis, and instant sound-effect generation."
+    },
+    "https://klingai.com": {
+      "name": "Kling AI",
+      "url": "https://klingai.com/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Video Gen",
+        "Free Tier",
+        "Cinematic"
+      ],
+      "tweetHook": "Cinematic text-to-video and image-to-video generator known for realistic physics and camera motion."
+    },
+    "https://runwayml.com": {
+      "name": "Runway",
+      "url": "https://runwayml.com/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Video Gen",
+        "VFX",
+        "Creative"
+      ],
+      "tweetHook": "Full AI filmmaking suite with Gen-3/Gen-4 video generation, motion brushes, and VFX rotoscoping."
+    },
+    "https://lumalabs.ai/dream-machine": {
+      "name": "Luma Dream Machine",
+      "url": "https://lumalabs.ai/dream-machine",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Video Gen",
+        "3D",
+        "Creative"
+      ],
+      "tweetHook": "Keyframe-controlled AI video and 3D capture engine built for smooth cinematic shots."
+    },
+    "https://meshy.ai": {
+      "name": "Meshy",
+      "url": "https://www.meshy.ai/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "3D Gen",
+        "Game Dev",
+        "Free Tier"
+      ],
+      "tweetHook": "Generate textured, game-ready 3D meshes from text or a single reference image in under a minute."
+    },
+    "https://replicate.com": {
+      "name": "Replicate",
+      "url": "https://replicate.com/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "API",
+        "Open Source",
+        "Cloud GPU"
+      ],
+      "tweetHook": "Run thousands of open-source image, video, audio, and LLM models via one clean cloud API."
+    },
+    "https://together.ai": {
+      "name": "Together AI",
+      "url": "https://www.together.ai/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "API",
+        "Open Weight",
+        "Fine-Tune"
+      ],
+      "tweetHook": "Low-latency serverless inference and fine-tuning platform for open-source AI models."
+    },
+    "https://poe.com": {
+      "name": "Poe",
+      "url": "https://poe.com/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Multi-Model",
+        "Bots",
+        "Free Tier"
+      ],
+      "tweetHook": "Compare GPT, Claude, Gemini, Flux, and custom community bots side-by-side inside one feed."
+    },
+    "https://moviexo.vercel.app": {
+      "name": "Moviexo",
+      "url": "https://moviexo.vercel.app/",
+      "topic": "streaming",
+      "viralFeatured": true,
+      "tags": [
+        "4K",
+        "Movies/TV",
+        "Free"
+      ],
+      "tweetHook": "Fast, clean 4K movie and TV streaming hub with multi-server playback and zero clutter."
+    },
+    "https://vumeto.live": {
+      "name": "Vumeto",
+      "url": "https://vumeto.live/",
+      "topic": "streaming",
+      "viralFeatured": true,
+      "tags": [
+        "4K",
+        "Dual Audio",
+        "Free"
+      ],
+      "tweetHook": "Top-rated 4K stream aggregator with dual audio tracks, external subtitles, and an ad-toggle."
+    },
+    "https://7movies.mn": {
+      "name": "7Movies",
+      "url": "https://7movies.mn/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "4K",
+        "External Subs",
+        "Free"
+      ],
+      "tweetHook": "Superstar 4K streaming mirror with multi-language subtitles and fast buffer-free playback."
+    },
+    "https://catflix.mov": {
+      "name": "Catflix",
+      "url": "https://catflix.mov/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "4K",
+        "Clean UI",
+        "Free"
+      ],
+      "tweetHook": "Minimal Netflix-style 4K catalog for movies and series with instant episode switching."
+    },
+    "https://popcornmovies.st": {
+      "name": "PopcornMovies",
+      "url": "https://popcornmovies.st/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "4K",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Huge 4K movie and TV show library with external subtitle support and zero sign-up required."
+    },
+    "https://rivestream.app": {
+      "name": "RiveStream",
+      "url": "https://www.rivestream.app/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "4K",
+        "Multi-Server",
+        "Free"
+      ],
+      "tweetHook": "Sleek all-in-one movies, TV, and anime streamer with live server status monitoring."
+    },
+    "https://cinelite.st": {
+      "name": "CineLite",
+      "url": "https://cinelite.st/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "4K",
+        "Dual Audio",
+        "Free"
+      ],
+      "tweetHook": "Lightweight 4K aggregator with dual audio tracks and instant search across trending releases."
+    },
+    "https://miruro.to": {
+      "name": "Miruro",
+      "url": "https://miruro.to/",
+      "topic": "streaming",
+      "viralFeatured": true,
+      "tags": [
+        "Anime",
+        "Sub/Dub",
+        "Free"
+      ],
+      "tweetHook": "One of the cleanest modern anime sites — soft subs, hard subs, dubs, auto-next, and AniList sync."
+    },
+    "https://animepahe.pw": {
+      "name": "animepahe",
+      "url": "https://animepahe.pw/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Anime",
+        "Fast Load",
+        "Free"
+      ],
+      "tweetHook": "Ultra-crisp mini-encoded anime episodes that stream fast even on slow connections."
+    },
+    "https://kotoplay.to": {
+      "name": "KotoPlay",
+      "url": "https://kotoplay.to/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Anime",
+        "Auto-Next",
+        "Free"
+      ],
+      "tweetHook": "Superstar anime player with auto-skip intro, sub/dub toggle, and reliable backup servers."
+    },
+    "https://reanime.cz": {
+      "name": "Re:ANIME",
+      "url": "https://reanime.cz/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Anime",
+        "Sub/Dub",
+        "Free"
+      ],
+      "tweetHook": "Modern anime hub featuring seasonal schedules, clean player controls, and live status checks."
+    },
+    "https://stremio.com": {
+      "name": "Stremio",
+      "url": "https://www.stremio.com/",
+      "topic": "streaming",
+      "viralFeatured": true,
+      "tags": [
+        "App",
+        "4K HDR",
+        "Free"
+      ],
+      "tweetHook": "The king of media centers — add community addons to stream 4K HDR movies on PC, TV, and mobile."
+    },
+    "https://tubitv.com": {
+      "name": "Tubi",
+      "url": "https://tubitv.com/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Legal",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Surprisingly deep legal library of cult classics, horror gems, and retro movies with zero login."
+    },
+    "https://watch.plex.tv": {
+      "name": "Plex Free",
+      "url": "https://watch.plex.tv/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Legal",
+        "Live TV",
+        "Free"
+      ],
+      "tweetHook": "Thousands of free on-demand films and live TV channels across every smart TV and browser."
+    },
+    "https://pluto.tv": {
+      "name": "Pluto TV",
+      "url": "https://pluto.tv/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Live TV",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Hundreds of 24/7 themed cable-style channels and movies streaming free with no account."
+    },
+    "https://archive.org/details/moviesandfilms": {
+      "name": "Internet Archive Films",
+      "url": "https://archive.org/details/moviesandfilms",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Archive",
+        "Public Domain",
+        "Free"
+      ],
+      "tweetHook": "Public domain cinema, silent classics, vintage documentaries, and rare broadcasts preserved forever."
+    },
+    "https://letterboxd.com": {
+      "name": "Letterboxd",
+      "url": "https://letterboxd.com/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Tracking",
+        "Reviews",
+        "Community"
+      ],
+      "tweetHook": "Log every film you watch, build curated lists, and find elite movie recs from obsessive cinephiles."
+    },
+    "https://simkl.com": {
+      "name": "Simkl",
+      "url": "https://simkl.com/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Tracking",
+        "Sync",
+        "Free"
+      ],
+      "tweetHook": "Automatically track movies, TV shows, and anime in one place with release alerts."
+    },
+    "https://anilist.co": {
+      "name": "AniList",
+      "url": "https://anilist.co/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Anime",
+        "Tracking",
+        "Free"
+      ],
+      "tweetHook": "Fast, modern anime and manga tracker with rich stats, seasonal charts, and open GraphQL API."
+    },
+    "https://myanimelist.net": {
+      "name": "MyAnimeList",
+      "url": "https://myanimelist.net/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Anime",
+        "Database",
+        "Free"
+      ],
+      "tweetHook": "The largest anime and manga database on the internet with top charts and community reviews."
+    },
+    "https://opensubtitles.org": {
+      "name": "OpenSubtitles",
+      "url": "https://www.opensubtitles.org/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Subtitles",
+        "Utility",
+        "Free"
+      ],
+      "tweetHook": "Download synced .srt subtitles for almost any movie or episode in 60+ languages."
+    },
+    "https://subdl.com": {
+      "name": "SubDL",
+      "url": "https://subdl.com/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Subtitles",
+        "Fast",
+        "Free"
+      ],
+      "tweetHook": "Clean, modern subtitle search engine that replaced old cluttered subtitle indexes."
+    },
+    "https://nyaa.si": {
+      "name": "Nyaa",
+      "url": "https://nyaa.si/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Anime",
+        "Torrents",
+        "High Bitrate"
+      ],
+      "tweetHook": "The primary community torrent index for high-bitrate anime releases, Blu-ray rips, and fansubs."
+    },
+    "https://bingeclock.com": {
+      "name": "BingeClock",
+      "url": "https://www.bingeclock.com/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Calculator",
+        "TV",
+        "Free"
+      ],
+      "tweetHook": "Instantly calculate how many hours and days it takes to binge-watch any entire TV or anime series."
+    },
+    "https://mobbin.com": {
+      "name": "Mobbin",
+      "url": "https://mobbin.com/",
+      "topic": "design",
+      "viralFeatured": true,
+      "tags": [
+        "UI Inspo",
+        "Product Design",
+        "Flows"
+      ],
+      "tweetHook": "Browse 300,000+ real screenshots and user flows from the best iOS, Android, and web apps."
+    },
+    "https://godly.website": {
+      "name": "Godly",
+      "url": "https://godly.website/",
+      "topic": "design",
+      "viralFeatured": true,
+      "tags": [
+        "Web Design",
+        "Motion",
+        "Inspo"
+      ],
+      "tweetHook": "Hand-picked gallery of the sharpest animated landing pages and creative web builds on the internet."
+    },
+    "https://awwwards.com": {
+      "name": "Awwwards",
+      "url": "https://www.awwwards.com/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "WebGL",
+        "Agency",
+        "Inspo"
+      ],
+      "tweetHook": "Daily Site of the Day showcase of WebGL, interactive storytelling, and agency-grade frontend work."
+    },
+    "https://lapa.ninja": {
+      "name": "Lapa Ninja",
+      "url": "https://www.lapa.ninja/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Landing Pages",
+        "Free",
+        "Inspo"
+      ],
+      "tweetHook": "7,000+ full-page landing page screenshots categorized by SaaS, portfolio, pricing, and hero style."
+    },
+    "https://refero.design": {
+      "name": "Refero",
+      "url": "https://refero.design/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "UI Patterns",
+        "SaaS",
+        "Inspo"
+      ],
+      "tweetHook": "Searchable library of real web app screens broken down by UI patterns like modals, navs, and tables."
+    },
+    "https://curated.design": {
+      "name": "Curated.design",
+      "url": "https://www.curated.design/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Minimal",
+        "Web Design",
+        "Free"
+      ],
+      "tweetHook": "Uncluttered catalog of tasteful, high-craft websites filtered by type, category, and vibe."
+    },
+    "https://layers.to": {
+      "name": "Layers.to",
+      "url": "https://layers.to/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Community",
+        "UI/UX",
+        "Portfolios"
+      ],
+      "tweetHook": "Designer social feed where top product and motion designers post real WIPs without Dribbble bloat."
+    },
+    "https://sakuga-vfx.vercel.app/gallery": {
+      "name": "Sakuga VFX",
+      "url": "https://sakuga-vfx.vercel.app/gallery/",
+      "topic": "design",
+      "viralFeatured": true,
+      "tags": [
+        "Motion",
+        "Open Source",
+        "Canvas"
+      ],
+      "tweetHook": "Zero-dependency Web Components that turn ordinary buttons and toggles into anime impact frames."
+    },
+    "https://spline.design": {
+      "name": "Spline",
+      "url": "https://spline.design/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "3D",
+        "Interactive",
+        "Free Tier"
+      ],
+      "tweetHook": "Build interactive 3D scenes in the browser and embed them straight into React or Webflow."
+    },
+    "https://rive.app": {
+      "name": "Rive",
+      "url": "https://rive.app/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Motion",
+        "State Machine",
+        "Vector"
+      ],
+      "tweetHook": "State-machine vector animation tool that ships tiny, interactive 60fps animations to web and mobile."
+    },
+    "https://lottiefiles.com": {
+      "name": "LottieFiles",
+      "url": "https://lottiefiles.com/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Animations",
+        "JSON",
+        "Free Tier"
+      ],
+      "tweetHook": "Thousands of lightweight JSON animations ready to drop into websites and mobile apps."
+    },
+    "https://phosphoricons.com": {
+      "name": "Phosphor Icons",
+      "url": "https://phosphoricons.com/",
+      "topic": "design",
+      "viralFeatured": true,
+      "tags": [
+        "Icons",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "9,000+ crisp open-source icons in 6 weights (Thin to Duotone) that instantly beat generic defaults."
+    },
+    "https://simpleicons.org": {
+      "name": "Simple Icons",
+      "url": "https://simpleicons.org/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "SVG Logos",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Free SVG brand logos for 3,000+ tech companies and tools with exact official brand hex codes."
+    },
+    "https://fontshare.com": {
+      "name": "Fontshare",
+      "url": "https://www.fontshare.com/",
+      "topic": "design",
+      "viralFeatured": true,
+      "tags": [
+        "Typography",
+        "Commercial Free",
+        "Fonts"
+      ],
+      "tweetHook": "100% free studio-grade commercial fonts like Satoshi, Cabinet Grotesk, and Clash Display."
+    },
+    "https://fonts.google.com": {
+      "name": "Google Fonts",
+      "url": "https://fonts.google.com/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Typography",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "1,600+ open-source variable font families with live optical-size testing and self-host support."
+    },
+    "https://coolors.co": {
+      "name": "Coolors",
+      "url": "https://coolors.co/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Colors",
+        "WCAG",
+        "Free"
+      ],
+      "tweetHook": "Press spacebar to generate locked color palettes, check WCAG contrast, and extract colors from photos."
+    },
+    "https://realtimecolors.com": {
+      "name": "Realtime Colors",
+      "url": "https://www.realtimecolors.com/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Colors",
+        "Typography",
+        "Free"
+      ],
+      "tweetHook": "Preview your exact color palette and font pairing on a live realistic website before writing CSS."
+    },
+    "https://shots.so": {
+      "name": "Shots.so",
+      "url": "https://shots.so/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Mockups",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Turn plain product screenshots into crisp X-ready device mockups in 10 seconds flat."
+    },
+    "https://ray.so": {
+      "name": "Ray.so",
+      "url": "https://ray.so/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Code Images",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Create clean syntax-highlighted code snippets and icon packs made by the Raycast team."
+    },
+    "https://svgrepo.com": {
+      "name": "SVG Repo",
+      "url": "https://www.svgrepo.com/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "SVG",
+        "Free",
+        "No Sign-Up"
+      ],
+      "tweetHook": "500,000+ open-licensed SVG vectors and icons you can edit and copy directly as code."
+    },
+    "https://photopea.com": {
+      "name": "Photopea",
+      "url": "https://www.photopea.com/",
+      "topic": "design",
+      "viralFeatured": true,
+      "tags": [
+        "Photo Editor",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "A literal full Photoshop clone running natively in your browser with PSD, XD, and Sketch support."
+    },
+    "https://framer.com": {
+      "name": "Framer",
+      "url": "https://www.framer.com/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Site Builder",
+        "Motion",
+        "Free Tier"
+      ],
+      "tweetHook": "Design and ship interactive marketing sites with spring physics directly from a Figma-like canvas."
+    },
+    "https://behance.net": {
+      "name": "Behance",
+      "url": "https://www.behance.net/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Branding",
+        "Case Studies",
+        "Inspo"
+      ],
+      "tweetHook": "Full brand identity, 3D motion, and editorial case studies from global creative studios."
+    },
+    "https://lucide.dev": {
+      "name": "Lucide",
+      "url": "https://lucide.dev/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Icons",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Clean, consistent open-source SVG icon set widely adopted across React, Vue, and Svelte ecosystems."
+    },
+    "https://pages.cloudflare.com": {
+      "name": "Cloudflare Pages",
+      "url": "https://pages.cloudflare.com/",
+      "topic": "dev",
+      "viralFeatured": true,
+      "tags": [
+        "Free Hosting",
+        "Unlimited",
+        "Edge"
+      ],
+      "tweetHook": "Deploy static sites and edge functions directly from GitHub with unlimited free requests and bandwidth."
+    },
+    "https://github.com": {
+      "name": "GitHub",
+      "url": "https://github.com/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Git",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Home of open source, free Actions CI/CD minutes, GitHub Pages hosting, and developer packages."
+    },
+    "https://vercel.com": {
+      "name": "Vercel",
+      "url": "https://vercel.com/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Hosting",
+        "Preview URLs",
+        "Free Tier"
+      ],
+      "tweetHook": "Zero-config preview deployments and global CDN built by the creators of Next.js."
+    },
+    "https://netlify.com": {
+      "name": "Netlify",
+      "url": "https://www.netlify.com/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Hosting",
+        "Serverless",
+        "Free Tier"
+      ],
+      "tweetHook": "Instant drag-and-drop or Git-based frontend deployments with serverless functions and forms."
+    },
+    "https://supabase.com": {
+      "name": "Supabase",
+      "url": "https://supabase.com/",
+      "topic": "dev",
+      "viralFeatured": true,
+      "tags": [
+        "Postgres",
+        "Open Source",
+        "Free Tier"
+      ],
+      "tweetHook": "Open-source Firebase alternative built on real Postgres with Auth, Storage, Vector search, and Realtime."
+    },
+    "https://neon.tech": {
+      "name": "Neon",
+      "url": "https://neon.tech/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Postgres",
+        "Serverless",
+        "Free Tier"
+      ],
+      "tweetHook": "Serverless Postgres with instant database branching just like Git branches and generous free tier."
+    },
+    "https://turso.tech": {
+      "name": "Turso",
+      "url": "https://turso.tech/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "SQLite",
+        "Edge DB",
+        "Free Tier"
+      ],
+      "tweetHook": "Edge-replicated SQLite (libSQL) built for sub-10ms reads and hundreds of free databases."
+    },
+    "https://upstash.com": {
+      "name": "Upstash",
+      "url": "https://upstash.com/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Redis",
+        "Queues",
+        "Free Tier"
+      ],
+      "tweetHook": "Serverless Redis, Kafka, and QStash job queues with HTTP APIs built for edge functions."
+    },
+    "https://coolify.io": {
+      "name": "Coolify",
+      "url": "https://coolify.io/",
+      "topic": "dev",
+      "viralFeatured": true,
+      "tags": [
+        "Self-Host",
+        "Open Source",
+        "Docker"
+      ],
+      "tweetHook": "Self-host your own Vercel/Heroku on a $5 VPS — deploy Next.js, Docker, and Postgres with 1 click."
+    },
+    "https://dokploy.com": {
+      "name": "Dokploy",
+      "url": "https://dokploy.com/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Self-Host",
+        "Open Source",
+        "PaaS"
+      ],
+      "tweetHook": "Lightweight open-source PaaS to deploy apps, databases, and cron jobs on any Linux server."
+    },
+    "https://pocketbase.io": {
+      "name": "PocketBase",
+      "url": "https://pocketbase.io/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Single Binary",
+        "Open Source",
+        "Backend"
+      ],
+      "tweetHook": "Entire backend in a single Go binary — embedded SQLite, Auth, file storage, and live admin UI."
+    },
+    "https://railway.app": {
+      "name": "Railway",
+      "url": "https://railway.app/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Cloud",
+        "Backend",
+        "Fast"
+      ],
+      "tweetHook": "Deploy backend services, workers, and databases from GitHub in seconds without touching Kubernetes."
+    },
+    "https://fly.io": {
+      "name": "Fly.io",
+      "url": "https://fly.io/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Containers",
+        "Edge",
+        "Cloud"
+      ],
+      "tweetHook": "Run Docker micro-VMs globally close to your users with private WireGuard networking."
+    },
+    "https://render.com": {
+      "name": "Render",
+      "url": "https://render.com/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Hosting",
+        "Free Tier",
+        "Backend"
+      ],
+      "tweetHook": "Clean Heroku successor for web services, static sites, cron jobs, and managed Postgres."
+    },
+    "https://resend.com": {
+      "name": "Resend",
+      "url": "https://resend.com/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Email API",
+        "Free Tier",
+        "DX"
+      ],
+      "tweetHook": "Modern transactional email API built for developers with React Email templates and 3,000 free emails/mo."
+    },
+    "https://clerk.com": {
+      "name": "Clerk",
+      "url": "https://clerk.com/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Auth",
+        "Free Tier",
+        "React"
+      ],
+      "tweetHook": "Drop-in authentication, passkeys, and org management for React/Next.js with 10,000 free MAUs."
+    },
+    "https://hoppscotch.io": {
+      "name": "Hoppscotch",
+      "url": "https://hoppscotch.io/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "API Client",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Blazing-fast open-source browser API client that replaces bloated desktop Postman installs."
+    },
+    "https://excalidraw.com": {
+      "name": "Excalidraw",
+      "url": "https://excalidraw.com/",
+      "topic": "dev",
+      "viralFeatured": true,
+      "tags": [
+        "Diagrams",
+        "Open Source",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Hand-drawn architecture diagrams and collaborative whiteboarding right in the browser with zero login."
+    },
+    "https://transform.tools": {
+      "name": "Transform.tools",
+      "url": "https://transform.tools/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Converter",
+        "Open Source",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Instantly convert JSON to TypeScript, SVG to JSX, CSS to Tailwind, SQL to Zod, and 50+ more formats."
+    },
+    "https://devdocs.io": {
+      "name": "DevDocs",
+      "url": "https://devdocs.io/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Docs",
+        "Offline",
+        "Free"
+      ],
+      "tweetHook": "Every programming language and framework doc unified into one instant offline keyboard-searchable app."
+    },
+    "https://bundlephobia.com": {
+      "name": "Bundlephobia",
+      "url": "https://bundlephobia.com/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "NPM",
+        "Performance",
+        "Free"
+      ],
+      "tweetHook": "Check the exact minified + gzipped weight and tree-shaking cost of any npm package before installing."
+    },
+    "https://regex101.com": {
+      "name": "Regex101",
+      "url": "https://regex101.com/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Regex",
+        "Debugger",
+        "Free"
+      ],
+      "tweetHook": "Live regex debugger that explains every token in plain English and exports ready-to-paste code."
+    },
+    "https://carbon.now.sh": {
+      "name": "Carbon",
+      "url": "https://carbon.now.sh/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Code Snippets",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Turn code blocks into clean, customizable window graphics for docs and social threads."
+    },
+    "https://directus.io": {
+      "name": "Directus",
+      "url": "https://directus.io/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Headless CMS",
+        "Open Source",
+        "SQL"
+      ],
+      "tweetHook": "Drop an instant headless CMS, REST/GraphQL API, and admin studio on top of any existing SQL database."
+    },
+    "https://itch.io": {
+      "name": "itch.io",
+      "url": "https://itch.io/",
+      "topic": "gaming",
+      "viralFeatured": true,
+      "tags": [
+        "Indie Games",
+        "Free",
+        "Browser"
+      ],
+      "tweetHook": "Hundreds of thousands of free indie games, horror experiments, and game jam hits playable in browser."
+    },
+    "https://steamdb.info": {
+      "name": "SteamDB",
+      "url": "https://steamdb.info/",
+      "topic": "gaming",
+      "viralFeatured": true,
+      "tags": [
+        "Steam",
+        "Price History",
+        "Free"
+      ],
+      "tweetHook": "Track exact historical Steam sale lows, live player counts, hidden free weekends, and patch manifests."
+    },
+    "https://protondb.com": {
+      "name": "ProtonDB",
+      "url": "https://www.protondb.com/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Steam Deck",
+        "Linux",
+        "Free"
+      ],
+      "tweetHook": "Community compatibility reports and launch tweaks for running every PC game on Steam Deck and Linux."
+    },
+    "https://pcgamingwiki.com": {
+      "name": "PCGamingWiki",
+      "url": "https://www.pcgamingwiki.com/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "PC Fixes",
+        "Wiki",
+        "Free"
+      ],
+      "tweetHook": "Before launching any PC game, check here for ultrawide fixes, FPS unlocks, and skip-intro tweaks."
+    },
+    "https://isthereanydeal.com": {
+      "name": "IsThereAnyDeal",
+      "url": "https://isthereanydeal.com/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Deals",
+        "Price Alerts",
+        "Free"
+      ],
+      "tweetHook": "Compare legitimate PC game prices across 30+ stores and get notified the second a game hits its lowest price."
+    },
+    "https://gg.deals": {
+      "name": "GG.deals",
+      "url": "https://gg.deals/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Deals",
+        "Freebies",
+        "Free"
+      ],
+      "tweetHook": "Clean PC game price tracker highlighting current free giveaways, bundles, and historical lows."
+    },
+    "https://howlongtobeat.com": {
+      "name": "HowLongToBeat",
+      "url": "https://howlongtobeat.com/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Backlog",
+        "Stats",
+        "Free"
+      ],
+      "tweetHook": "See exact main-story vs completionist playtime before committing to a 90-hour RPG."
+    },
+    "https://retroarch.com": {
+      "name": "RetroArch",
+      "url": "https://www.retroarch.com/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Emulation",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "All-in-one open-source frontend for emulating dozens of classic consoles with CRT shaders and netplay."
+    },
+    "https://pcsx2.net": {
+      "name": "PCSX2",
+      "url": "https://pcsx2.net/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "PS2",
+        "Open Source",
+        "4K"
+      ],
+      "tweetHook": "Play the entire PlayStation 2 library in crisp 4K 60fps with widescreen patches and custom textures."
+    },
+    "https://dolphin-emu.org": {
+      "name": "Dolphin Emulator",
+      "url": "https://dolphin-emu.org/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "GameCube/Wii",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Gold-standard GameCube and Wii emulator with HD texture packs and online netplay."
+    },
+    "https://rpcs3.net": {
+      "name": "RPCS3",
+      "url": "https://rpcs3.net/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "PS3",
+        "Open Source",
+        "4K"
+      ],
+      "tweetHook": "Open-source PlayStation 3 emulator running classics at unlocked framerates and 4K resolution."
+    },
+    "https://ppsspp.org": {
+      "name": "PPSSPP",
+      "url": "https://www.ppsspp.org/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "PSP",
+        "Open Source",
+        "Cross-Platform"
+      ],
+      "tweetHook": "Run PSP games in crisp upscaled HD on Windows, Mac, Android, and iOS with near-perfect speed."
+    },
+    "https://duckstation.org": {
+      "name": "DuckStation",
+      "url": "https://www.duckstation.org/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "PS1",
+        "Emulation",
+        "Free"
+      ],
+      "tweetHook": "Fast, ultra-accurate PlayStation 1 emulator with PGXP geometry correction that kills polygon wobble."
+    },
+    "https://shadps4.net": {
+      "name": "shadPS4",
+      "url": "https://shadps4.net/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "PS4",
+        "Open Source",
+        "PC"
+      ],
+      "tweetHook": "Rapidly advancing open-source PS4 emulator making headlines for getting Bloodborne running on PC."
+    },
+    "https://playnite.link": {
+      "name": "Playnite",
+      "url": "https://playnite.link/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Launcher",
+        "Open Source",
+        "Windows"
+      ],
+      "tweetHook": "Open-source game launcher that unifies Steam, Epic, GOG, Game Pass, and all your emulators."
+    },
+    "https://heroicgameslauncher.com": {
+      "name": "Heroic Games Launcher",
+      "url": "https://heroicgameslauncher.com/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Launcher",
+        "Open Source",
+        "Cross-Platform"
+      ],
+      "tweetHook": "Lightweight open-source replacement for the Epic Games, GOG, and Amazon Games launchers."
+    },
+    "https://lutris.net": {
+      "name": "Lutris",
+      "url": "https://lutris.net/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Linux Gaming",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Open gaming platform for Linux with one-click community install scripts for Windows and retro games."
+    },
+    "https://nexusmods.com": {
+      "name": "Nexus Mods",
+      "url": "https://www.nexusmods.com/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Mods",
+        "PC Gaming",
+        "Community"
+      ],
+      "tweetHook": "Over 600,000 community mods and curated collections for Skyrim, Cyberpunk, Fallout, and 3,000+ games."
+    },
+    "https://modrinth.com": {
+      "name": "Modrinth",
+      "url": "https://modrinth.com/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Minecraft",
+        "Open Source",
+        "Mods"
+      ],
+      "tweetHook": "Fast, modern open-source hub for Minecraft mods, shaders, and modpacks without CurseForge ads."
+    },
+    "https://backloggd.com": {
+      "name": "Backloggd",
+      "url": "https://backloggd.com/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Tracking",
+        "Reviews",
+        "Free"
+      ],
+      "tweetHook": "Letterboxd for video games — log completions, rank your top 10, and browse community reviews."
+    },
+    "https://store.epicgames.com/en-US/free-games": {
+      "name": "Epic Free Games",
+      "url": "https://store.epicgames.com/en-US/free-games",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Free Games",
+        "Weekly",
+        "Legal"
+      ],
+      "tweetHook": "Claim 1–2 full PC games free to keep forever every single Thursday."
+    },
+    "https://myabandonware.com": {
+      "name": "My Abandonware",
+      "url": "https://www.myabandonware.com/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Retro",
+        "Archive",
+        "Free"
+      ],
+      "tweetHook": "Archive of 30,000+ out-of-print DOS, Windows 95/98, and retro PC classics you can still play."
+    },
+    "https://cobalt.tools": {
+      "name": "Cobalt",
+      "url": "https://cobalt.tools/",
+      "topic": "utilities",
+      "viralFeatured": true,
+      "tags": [
+        "Downloader",
+        "No Ads",
+        "Open Source"
+      ],
+      "tweetHook": "Download video or audio from X, YouTube, TikTok, Instagram, and Reddit with zero ads, popups, or trackers."
+    },
+    "https://pairdrop.net": {
+      "name": "PairDrop",
+      "url": "https://pairdrop.net/",
+      "topic": "utilities",
+      "viralFeatured": true,
+      "tags": [
+        "File Transfer",
+        "No Sign-Up",
+        "Open Source"
+      ],
+      "tweetHook": "Open-source AirDrop that works across Windows, Android, iPhone, and Mac right inside your browser."
+    },
+    "https://localsend.org": {
+      "name": "LocalSend",
+      "url": "https://localsend.org/",
+      "topic": "utilities",
+      "viralFeatured": true,
+      "tags": [
+        "File Transfer",
+        "Offline",
+        "Open Source"
+      ],
+      "tweetHook": "Send gigabytes of files across every phone and computer on your Wi-Fi at full local speed with zero cloud."
+    },
+    "https://tinywow.com": {
+      "name": "TinyWow",
+      "url": "https://tinywow.com/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "All-in-One",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "200+ free browser tools for PDFs, video trimming, image conversion, and background removal."
+    },
+    "https://stirlingpdf.io": {
+      "name": "Stirling-PDF",
+      "url": "https://stirlingpdf.io/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "PDF",
+        "Open Source",
+        "Self-Host"
+      ],
+      "tweetHook": "Self-hosted open-source PDF Swiss Army knife — merge, OCR, redact, sign, and split privately."
+    },
+    "https://ilovepdf.com": {
+      "name": "iLovePDF",
+      "url": "https://www.ilovepdf.com/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "PDF",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Fastest zero-friction web tool to compress, merge, split, and convert PDFs in seconds."
+    },
+    "https://squoosh.app": {
+      "name": "Squoosh",
+      "url": "https://squoosh.app/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Image Opt",
+        "Offline",
+        "Open Source"
+      ],
+      "tweetHook": "Google Chrome Labs browser image compressor — shrink PNGs to WebP/AVIF locally with split-screen compare."
+    },
+    "https://remove.bg": {
+      "name": "Remove.bg",
+      "url": "https://www.remove.bg/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Images",
+        "Fast",
+        "Free Tier"
+      ],
+      "tweetHook": "One-click automatic background removal for portraits, avatars, and product shots."
+    },
+    "https://wormhole.app": {
+      "name": "Wormhole",
+      "url": "https://wormhole.app/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Encrypted",
+        "File Share",
+        "No Sign-Up"
+      ],
+      "tweetHook": "End-to-end encrypted file sharing up to 10 GB with auto-expiring links and zero account."
+    },
+    "https://temp-mail.org": {
+      "name": "Temp Mail",
+      "url": "https://temp-mail.org/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Disposable",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Instant disposable inbox for testing sign-ups and dodging newsletter spam."
+    },
+    "https://raycast.com": {
+      "name": "Raycast",
+      "url": "https://www.raycast.com/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Launcher",
+        "Productivity",
+        "Free Tier"
+      ],
+      "tweetHook": "Replaces Spotlight with clipboard history, window snapping, snippets, and 1,500+ keyboard extensions."
+    },
+    "https://obsidian.md": {
+      "name": "Obsidian",
+      "url": "https://obsidian.md/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Notes",
+        "Offline",
+        "Free"
+      ],
+      "tweetHook": "Local-first Markdown second brain with backlinks, graph view, and 1,800+ community plugins."
+    },
+    "https://notion.so": {
+      "name": "Notion",
+      "url": "https://www.notion.so/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Workspace",
+        "Docs",
+        "Free Tier"
+      ],
+      "tweetHook": "All-in-one docs, relational databases, and team wikis used by almost every indie studio."
+    },
+    "https://linear.app": {
+      "name": "Linear",
+      "url": "https://linear.app/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Issues",
+        "Fast UI",
+        "Free Tier"
+      ],
+      "tweetHook": "The gold-standard fast issue tracker that inspired an entire generation of keyboard-first software."
+    },
+    "https://zen-browser.app": {
+      "name": "Zen Browser",
+      "url": "https://zen-browser.app/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Browser",
+        "Open Source",
+        "Privacy"
+      ],
+      "tweetHook": "Open-source Firefox-based browser with Arc-style vertical tabs, split view, and zero telemetry."
+    },
+    "https://arc.net": {
+      "name": "Arc Browser",
+      "url": "https://arc.net/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Browser",
+        "Productivity",
+        "Free"
+      ],
+      "tweetHook": "Spaces, peek previews, and clean sidebar browsing that rethought how tabs work."
+    },
+    "https://bitwarden.com": {
+      "name": "Bitwarden",
+      "url": "https://bitwarden.com/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Passwords",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Audited, open-source password manager with unlimited free sync across every device."
+    },
+    "https://simplelogin.io": {
+      "name": "SimpleLogin",
+      "url": "https://simplelogin.io/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Email Alias",
+        "Open Source",
+        "Privacy"
+      ],
+      "tweetHook": "Create unique email aliases for every site you register on and kill spam senders with one toggle."
+    },
+    "https://proton.me/mail": {
+      "name": "Proton Mail",
+      "url": "https://proton.me/mail",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Email",
+        "Encrypted",
+        "Free Tier"
+      ],
+      "tweetHook": "Swiss end-to-end encrypted email with zero ad tracking and clean modern apps."
+    },
+    "https://apps.ankiweb.net": {
+      "name": "Anki",
+      "url": "https://apps.ankiweb.net/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Memory",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Open-source spaced-repetition flashcard engine used by med students and polyglots to memorize anything."
+    },
+    "https://plus.excalidraw.com": {
+      "name": "Excalidraw Plus",
+      "url": "https://plus.excalidraw.com/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Whiteboard",
+        "Teams",
+        "Diagrams"
+      ],
+      "tweetHook": "Cloud workspaces and presentation mode built on top of open-source Excalidraw."
+    },
+    "https://wetransfer.com": {
+      "name": "WeTransfer",
+      "url": "https://wetransfer.com/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "File Share",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Send large video exports and design folders up to 2 GB via a quick link."
+    },
+    "https://cronometer.com": {
+      "name": "Cronometer",
+      "url": "https://cronometer.com/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Health",
+        "Tracking",
+        "Free Tier"
+      ],
+      "tweetHook": "Lab-verified macro and micronutrient tracker without cluttered crowdsourced junk entries."
+    },
+    "https://10015.io": {
+      "name": "10015 Tools",
+      "url": "https://10015.io/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Toolkit",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Clean single-page toolkit packing CSS generators, text formatters, image filters, and color tools."
+    },
+    "https://ublockorigin.com": {
+      "name": "uBlock Origin",
+      "url": "https://ublockorigin.com/",
+      "topic": "privacy",
+      "viralFeatured": true,
+      "tags": [
+        "Adblock",
+        "Open Source",
+        "Essential"
+      ],
+      "tweetHook": "The single essential browser extension — kills popups, trackers, and crypto miners with tiny RAM usage."
+    },
+    "https://privacyguides.org": {
+      "name": "Privacy Guides",
+      "url": "https://www.privacyguides.org/",
+      "topic": "privacy",
+      "viralFeatured": true,
+      "tags": [
+        "Guide",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "No-BS independent recommendations for VPNs, browsers, OS hardening, and encrypted messaging."
+    },
+    "https://mullvad.net": {
+      "name": "Mullvad VPN",
+      "url": "https://mullvad.net/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "VPN",
+        "Anonymous",
+        "Audited"
+      ],
+      "tweetHook": "No email, no username, flat €5/month, audited zero-logs VPN you can even pay for with cash or crypto."
+    },
+    "https://protonvpn.com": {
+      "name": "Proton VPN",
+      "url": "https://protonvpn.com/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "VPN",
+        "Free Tier",
+        "Open Source"
+      ],
+      "tweetHook": "The only trustworthy free VPN with unlimited data, Swiss jurisdiction, and open-source apps."
+    },
+    "https://nextdns.io": {
+      "name": "NextDNS",
+      "url": "https://nextdns.io/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "DNS",
+        "Adblock",
+        "Free Tier"
+      ],
+      "tweetHook": "Network-wide DNS adblocker and tracker firewall you can configure for every phone and router in 2 mins."
+    },
+    "https://adguard-dns.io": {
+      "name": "AdGuard DNS",
+      "url": "https://adguard-dns.io/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "DNS",
+        "Adblock",
+        "Free Tier"
+      ],
+      "tweetHook": "Drop-in private DNS that blocks mobile in-app ads and telemetry without installing anything."
+    },
+    "https://torproject.org": {
+      "name": "Tor Project",
+      "url": "https://www.torproject.org/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "Anonymity",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Onion-routed anonymous browser defending against network surveillance and traffic analysis."
+    },
+    "https://tails.net": {
+      "name": "Tails OS",
+      "url": "https://tails.net/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "Linux",
+        "USB OS",
+        "Open Source"
+      ],
+      "tweetHook": "Amnesic portable Linux OS that boots from a USB stick, routes through Tor, and leaves zero traces."
+    },
+    "https://librewolf.net": {
+      "name": "LibreWolf",
+      "url": "https://librewolf.net/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "Browser",
+        "Open Source",
+        "Privacy"
+      ],
+      "tweetHook": "Hardened Firefox fork with uBlock Origin preinstalled and all Mozilla telemetry stripped out."
+    },
+    "https://brave.com": {
+      "name": "Brave",
+      "url": "https://brave.com/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "Browser",
+        "Adblock",
+        "Free"
+      ],
+      "tweetHook": "Fast Chromium browser with built-in ad/tracker shields and native YouTube background play on mobile."
+    },
+    "https://virustotal.com": {
+      "name": "VirusTotal",
+      "url": "https://www.virustotal.com/",
+      "topic": "privacy",
+      "viralFeatured": true,
+      "tags": [
+        "Security",
+        "Scanner",
+        "Free"
+      ],
+      "tweetHook": "Scan any suspicious executable, crack, or shady URL across 70+ antivirus engines before opening it."
+    },
+    "https://haveibeenpwned.com": {
+      "name": "Have I Been Pwned",
+      "url": "https://haveibeenpwned.com/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "Breaches",
+        "Security",
+        "Free"
+      ],
+      "tweetHook": "Check instantly if your email or password appeared in any public data breach."
+    },
+    "https://shodan.io": {
+      "name": "Shodan",
+      "url": "https://www.shodan.io/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "OSINT",
+        "Security",
+        "Search"
+      ],
+      "tweetHook": "The search engine for internet-connected servers, webcams, IoT devices, and open ports."
+    },
+    "https://search.censys.io": {
+      "name": "Censys",
+      "url": "https://search.censys.io/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "OSINT",
+        "Security",
+        "Research"
+      ],
+      "tweetHook": "Deep internet host, TLS certificate, and attack-surface discovery engine for security researchers."
+    },
+    "https://web.archive.org": {
+      "name": "Wayback Machine",
+      "url": "https://web.archive.org/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "Archive",
+        "OSINT",
+        "Free"
+      ],
+      "tweetHook": "View deleted web pages, old site versions, and 860+ billion archived snapshots going back to 1996."
+    },
+    "https://archive.today": {
+      "name": "Archive.today",
+      "url": "https://archive.today/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "Archive",
+        "Snapshot",
+        "Free"
+      ],
+      "tweetHook": "Create permanent uncensorable snapshots of web articles and read paywalled pages cleanly."
+    },
+    "https://gchq.github.io/CyberChef": {
+      "name": "CyberChef",
+      "url": "https://gchq.github.io/CyberChef/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "Crypto",
+        "Open Source",
+        "No Sign-Up"
+      ],
+      "tweetHook": "The Cyber Swiss Army Knife — decode base64, hex, JWTs, hashes, and binary payloads right in browser."
+    },
+    "https://osintframework.com": {
+      "name": "OSINT Framework",
+      "url": "https://osintframework.com/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "OSINT",
+        "Directory",
+        "Free"
+      ],
+      "tweetHook": "Interactive visual tree of every free public-intelligence lookup tool organized by target type."
+    },
+    "https://urlscan.io": {
+      "name": "urlscan.io",
+      "url": "https://urlscan.io/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "Sandbox",
+        "Security",
+        "Free"
+      ],
+      "tweetHook": "Sandbox any sketchy link in a remote browser to inspect its screenshot, redirects, and network calls safely."
+    },
+    "https://dnsleaktest.com": {
+      "name": "DNSLeakTest",
+      "url": "https://www.dnsleaktest.com/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "VPN Test",
+        "Network",
+        "Free"
+      ],
+      "tweetHook": "Verify in 5 seconds whether your VPN is actually hiding your ISP DNS lookups."
+    },
+    "https://coveryourtracks.eff.org": {
+      "name": "Cover Your Tracks",
+      "url": "https://coveryourtracks.eff.org/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "Fingerprint",
+        "EFF",
+        "Free"
+      ],
+      "tweetHook": "EFF tool that scores how unique and trackable your browser fingerprint is across the web."
+    },
+    "https://crt.sh": {
+      "name": "HaveIBeenSquatted / CRT.sh",
+      "url": "https://crt.sh/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "OSINT",
+        "Subdomains",
+        "Free"
+      ],
+      "tweetHook": "Query public Certificate Transparency logs to enumerate every subdomain on any target domain."
+    },
+    "https://annas-archive.org": {
+      "name": "Anna's Archive",
+      "url": "https://annas-archive.org/",
+      "topic": "learning",
+      "viralFeatured": true,
+      "tags": [
+        "Books",
+        "Papers",
+        "Archive"
+      ],
+      "tweetHook": "The largest open shadow-library meta-search engine indexing tens of millions of books and papers."
+    },
+    "https://gutenberg.org": {
+      "name": "Project Gutenberg",
+      "url": "https://www.gutenberg.org/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Ebooks",
+        "Legal",
+        "Free"
+      ],
+      "tweetHook": "70,000+ free public-domain ebooks in EPUB and Kindle formats with zero DRM."
+    },
+    "https://standardebooks.org": {
+      "name": "Standard Ebooks",
+      "url": "https://standardebooks.org/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Ebooks",
+        "Typography",
+        "Free"
+      ],
+      "tweetHook": "Public-domain classics lovingly proofread and typeset like luxury print editions, 100% free."
+    },
+    "https://openlibrary.org": {
+      "name": "Open Library",
+      "url": "https://openlibrary.org/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Library",
+        "Books",
+        "Free"
+      ],
+      "tweetHook": "Borrow millions of scanned books online free through the Internet Archive."
+    },
+    "https://arxiv.org": {
+      "name": "arXiv",
+      "url": "https://arxiv.org/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Papers",
+        "AI Research",
+        "Free"
+      ],
+      "tweetHook": "Read every breakthrough AI, physics, and CS research paper the day researchers drop the preprint."
+    },
+    "https://semanticscholar.org": {
+      "name": "Semantic Scholar",
+      "url": "https://www.semanticscholar.org/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Research",
+        "Papers",
+        "Free"
+      ],
+      "tweetHook": "AI-powered academic paper search with instant TLDR summaries and citation impact graphs."
+    },
+    "https://connectedpapers.com": {
+      "name": "Connected Papers",
+      "url": "https://www.connectedpapers.com/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Visual Graph",
+        "Research",
+        "Free Tier"
+      ],
+      "tweetHook": "Drop in one paper title and get an interactive visual map of every related prior and follow-up study."
+    },
+    "https://elicit.com": {
+      "name": "Elicit",
+      "url": "https://elicit.com/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "AI Research",
+        "Papers",
+        "Free Tier"
+      ],
+      "tweetHook": "Automate literature reviews by extracting findings from dozens of scientific papers into one table."
+    },
+    "https://roadmap.sh": {
+      "name": "Roadmap.sh",
+      "url": "https://roadmap.sh/",
+      "topic": "learning",
+      "viralFeatured": true,
+      "tags": [
+        "Career",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Interactive step-by-step skill trees for Frontend, Backend, DevOps, AI Engineering, and Cybersecurity."
+    },
+    "https://ocw.mit.edu": {
+      "name": "MIT OpenCourseWare",
+      "url": "https://ocw.mit.edu/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "University",
+        "Lectures",
+        "Free"
+      ],
+      "tweetHook": "Full MIT university lectures, problem sets, and exams across 2,500+ real courses completely free."
+    },
+    "https://cs50.harvard.edu": {
+      "name": "CS50",
+      "url": "https://cs50.harvard.edu/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Harvard",
+        "CS",
+        "Free"
+      ],
+      "tweetHook": "Harvard's legendary intro to computer science, Python, and AI — free lectures and graded projects."
+    },
+    "https://theodinproject.com": {
+      "name": "The Odin Project",
+      "url": "https://www.theodinproject.com/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Web Dev",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Zero-fluff open-source full-stack web dev curriculum built around real portfolio projects."
+    },
+    "https://freecodecamp.org": {
+      "name": "freeCodeCamp",
+      "url": "https://www.freecodecamp.org/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Coding",
+        "Certificates",
+        "Free"
+      ],
+      "tweetHook": "Interactive coding certifications covering JavaScript, Python, SQL, and machine learning for $0."
+    },
+    "https://exercism.org": {
+      "name": "Exercism",
+      "url": "https://exercism.org/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Practice",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Master 70+ programming languages through bite-sized exercises and free human mentor feedback."
+    },
+    "https://khanacademy.org": {
+      "name": "Khan Academy",
+      "url": "https://www.khanacademy.org/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Math",
+        "Courses",
+        "Free"
+      ],
+      "tweetHook": "World-class free interactive lessons for math, linear algebra, calculus, and economics."
+    },
+    "https://3blue1brown.com": {
+      "name": "3Blue1Brown",
+      "url": "https://www.3blue1brown.com/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Visual Math",
+        "AI Theory",
+        "Free"
+      ],
+      "tweetHook": "Visual explanations of neural networks, transformers, and linear algebra that actually make sense."
+    },
+    "https://wolframalpha.com": {
+      "name": "WolframAlpha",
+      "url": "https://www.wolframalpha.com/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Math Engine",
+        "Science",
+        "Free Tier"
+      ],
+      "tweetHook": "Computational knowledge engine that solves calculus, physics, statistics, and unit math instantly."
+    },
+    "https://desmos.com/calculator": {
+      "name": "Desmos",
+      "url": "https://www.desmos.com/calculator",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Graphing",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Silky-smooth browser graphing and 3D math calculator that makes equations click visually."
+    },
+    "https://librivox.org": {
+      "name": "LibriVox",
+      "url": "https://librivox.org/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Audiobooks",
+        "Legal",
+        "Free"
+      ],
+      "tweetHook": "20,000+ free public-domain audiobooks recorded by volunteers worldwide."
+    },
+    "https://coursera.org": {
+      "name": "Coursera Audit",
+      "url": "https://www.coursera.org/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Courses",
+        "University",
+        "Free Audit"
+      ],
+      "tweetHook": "Audit top Stanford, DeepLearning.AI, and Yale courses for free by choosing the audit track."
+    },
+    "https://paperswithcode.com": {
+      "name": "Papers With Code",
+      "url": "https://paperswithcode.com/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "ML",
+        "Benchmarks",
+        "Open Source"
+      ],
+      "tweetHook": "Every major machine learning paper linked straight to its official GitHub repo and benchmark tables."
+    },
+    "https://brilliant.org": {
+      "name": "Brilliant",
+      "url": "https://brilliant.org/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Interactive",
+        "STEM",
+        "Free Tier"
+      ],
+      "tweetHook": "Interactive visual problem-solving courses in logic, CS fundamentals, and quantum computing."
+    },
+    "https://radio.garden": {
+      "name": "Radio Garden",
+      "url": "https://radio.garden/",
+      "topic": "audio",
+      "viralFeatured": true,
+      "tags": [
+        "Radio",
+        "3D Globe",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Spin a live 3D globe and tune into thousands of real local radio stations streaming anywhere on Earth."
+    },
+    "https://poolsuite.net": {
+      "name": "Poolsuite FM",
+      "url": "https://poolsuite.net/",
+      "topic": "audio",
+      "viralFeatured": true,
+      "tags": [
+        "Vibes",
+        "Retro UI",
+        "Free"
+      ],
+      "tweetHook": "Ultra-stylish retro Mac OS radio player streaming curated summer funk, French house, and indie vibes."
+    },
+    "https://somafm.com": {
+      "name": "SomaFM",
+      "url": "https://somafm.com/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Focus Music",
+        "No Ads",
+        "Free"
+      ],
+      "tweetHook": "30+ listener-supported, zero-commercial underground electronic, ambient, and coding focus stations."
+    },
+    "https://bandcamp.com": {
+      "name": "Bandcamp",
+      "url": "https://bandcamp.com/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Indie",
+        "Lossless",
+        "Community"
+      ],
+      "tweetHook": "Stream indie albums in lossless FLAC and discover underground electronic, metal, and hip-hop labels."
+    },
+    "https://soundcloud.com": {
+      "name": "SoundCloud",
+      "url": "https://soundcloud.com/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "DJ Sets",
+        "Remixes",
+        "Free"
+      ],
+      "tweetHook": "Unreleased remixes, DJ boiler-room sets, and underground producers before they hit mainstream charts."
+    },
+    "https://music-map.com": {
+      "name": "Music-Map",
+      "url": "https://www.music-map.com/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Discovery",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Type any artist and get an instant proximity constellation of the closest sounding bands."
+    },
+    "https://everynoise.com": {
+      "name": "Every Noise at Once",
+      "url": "https://everynoise.com/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Genres",
+        "Discovery",
+        "Free"
+      ],
+      "tweetHook": "Interactive scatter-plot of 6,000+ micro-genres with instant audio previews for every single one."
+    },
+    "https://rateyourmusic.com": {
+      "name": "Rate Your Music",
+      "url": "https://rateyourmusic.com/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Charts",
+        "Reviews",
+        "Database"
+      ],
+      "tweetHook": "Deepest community album charts on earth — filter top albums by exact year, country, and subgenre."
+    },
+    "https://discogs.com": {
+      "name": "Discogs",
+      "url": "https://www.discogs.com/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Vinyl",
+        "Database",
+        "Marketplace"
+      ],
+      "tweetHook": "Complete encyclopedia of every vinyl pressing, CD, cassette, and track credit ever released."
+    },
+    "https://whosampled.com": {
+      "name": "WhoSampled",
+      "url": "https://www.whosampled.com/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Samples",
+        "Music Nerds",
+        "Free"
+      ],
+      "tweetHook": "Uncover the exact obscure 1970s funk or anime track sampled inside your favorite hip-hop beat."
+    },
+    "https://vocalremover.org": {
+      "name": "VocalRemover",
+      "url": "https://vocalremover.org/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Stems",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Free AI stem splitter right in browser — separate crisp acapellas and instrumentals in 20 seconds."
+    },
+    "https://moises.ai": {
+      "name": "Moises",
+      "url": "https://moises.ai/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Stems",
+        "Musicians",
+        "Free Tier"
+      ],
+      "tweetHook": "Split drums, bass, vocals, and guitar tracks plus detect real-time chords and BPM."
+    },
+    "https://freesound.org": {
+      "name": "Freesound",
+      "url": "https://freesound.org/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "SFX",
+        "CC License",
+        "Free"
+      ],
+      "tweetHook": "600,000+ Creative Commons sound effects, foley recordings, and ambient loops for videos and games."
+    },
+    "https://pixabay.com/music": {
+      "name": "Pixabay Audio",
+      "url": "https://pixabay.com/music/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Royalty Free",
+        "Creators",
+        "Free"
+      ],
+      "tweetHook": "Royalty-free background tracks and sound effects safe for YouTube, TikTok, and commercial edits."
+    },
+    "https://audacityteam.org": {
+      "name": "Audacity",
+      "url": "https://www.audacityteam.org/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Editor",
+        "Open Source",
+        "Offline"
+      ],
+      "tweetHook": "Classic open-source multi-track audio recorder and editor that runs smoothly on any computer."
+    },
+    "https://ardour.org": {
+      "name": "Ardour",
+      "url": "https://ardour.org/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "DAW",
+        "Open Source",
+        "Audio"
+      ],
+      "tweetHook": "Full open-source digital audio workstation (DAW) for recording, mixing, and mastering."
+    },
+    "https://last.fm": {
+      "name": "Last.fm",
+      "url": "https://www.last.fm/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Stats",
+        "Tracking",
+        "Free"
+      ],
+      "tweetHook": "Scrobble every song you listen to across apps for year-round wrapped stats and taste graphs."
+    },
+    "https://listenbrainz.org": {
+      "name": "ListenBrainz",
+      "url": "https://listenbrainz.org/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Open Source",
+        "Stats",
+        "Free"
+      ],
+      "tweetHook": "Open-source privacy-friendly alternative to Last.fm with open listening history exports."
+    },
+    "https://asoftmurmur.com": {
+      "name": "A Soft Murmur",
+      "url": "https://asoftmurmur.com/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Ambient",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Mix custom rain, thunder, coffee shop, and white noise sliders to lock into deep focus."
+    },
+    "https://pocketcasts.com": {
+      "name": "Pocket Casts",
+      "url": "https://pocketcasts.com/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Podcasts",
+        "Cross-Platform",
+        "Free Tier"
+      ],
+      "tweetHook": "Clean cross-platform podcast player with trim-silence and volume boost."
+    },
+    "https://levels.fyi": {
+      "name": "Levels.fyi",
+      "url": "https://www.levels.fyi/",
+      "topic": "money",
+      "viralFeatured": true,
+      "tags": [
+        "Salaries",
+        "Tech",
+        "Free"
+      ],
+      "tweetHook": "Verified real total-compensation bands (base, stock, bonus) across every major tech company."
+    },
+    "https://tradingview.com": {
+      "name": "TradingView",
+      "url": "https://www.tradingview.com/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Charts",
+        "Markets",
+        "Free Tier"
+      ],
+      "tweetHook": "Fastest browser charting platform for stocks, crypto, forex, and custom Pine Script indicators."
+    },
+    "https://finviz.com": {
+      "name": "Finviz",
+      "url": "https://finviz.com/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Stocks",
+        "Heatmap",
+        "Free"
+      ],
+      "tweetHook": "Iconic S&P 500 visual heatmap and lightning-fast stock screener used by traders daily."
+    },
+    "https://koyfin.com": {
+      "name": "Koyfin",
+      "url": "https://www.koyfin.com/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Analytics",
+        "Macro",
+        "Free Tier"
+      ],
+      "tweetHook": "Bloomberg Terminal-level macro dashboards, earnings multiples, and ETF analytics in your browser."
+    },
+    "https://defillama.com": {
+      "name": "DeFiLlama",
+      "url": "https://defillama.com/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Crypto",
+        "Open Data",
+        "Free"
+      ],
+      "tweetHook": "Zero-BS open dashboard tracking real protocol TVL, fees, revenue, and token unlocks across every chain."
+    },
+    "https://coingecko.com": {
+      "name": "CoinGecko",
+      "url": "https://www.coingecko.com/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Crypto",
+        "Prices",
+        "Free"
+      ],
+      "tweetHook": "Independent crypto market caps, DEX liquidity, and portfolio tracking without exchange bias."
+    },
+    "https://trustmrr.com": {
+      "name": "TrustMRR",
+      "url": "https://trustmrr.com/",
+      "topic": "money",
+      "viralFeatured": true,
+      "tags": [
+        "Indie SaaS",
+        "Verified MRR",
+        "Startup"
+      ],
+      "tweetHook": "Verified Stripe MRR leaderboard of real indie founders showing what micro-SaaS products actually make."
+    },
+    "https://acquire.com": {
+      "name": "Acquire.com",
+      "url": "https://acquire.com/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Micro-PE",
+        "SaaS",
+        "Deals"
+      ],
+      "tweetHook": "Browse real profitable SaaS startups and side projects for sale with verified revenue multiples."
+    },
+    "https://indiehackers.com": {
+      "name": "Indie Hackers",
+      "url": "https://www.indiehackers.com/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Founders",
+        "Community",
+        "Free"
+      ],
+      "tweetHook": "Bootstrapped founder interviews, revenue milestones, and transparent product growth breakdowns."
+    },
+    "https://producthunt.com": {
+      "name": "Product Hunt",
+      "url": "https://www.producthunt.com/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Launches",
+        "Startups",
+        "Daily"
+      ],
+      "tweetHook": "Daily launch leaderboard of new developer tools, AI apps, and indie side projects."
+    },
+    "https://news.ycombinator.com": {
+      "name": "Hacker News",
+      "url": "https://news.ycombinator.com/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Tech News",
+        "Show HN",
+        "Free"
+      ],
+      "tweetHook": "Show HN launches, deep systems engineering writeups, and unfiltered startup commentary."
+    },
+    "https://starterstory.com": {
+      "name": "Starter Story",
+      "url": "https://www.starterstory.com/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Case Studies",
+        "Business",
+        "Ideas"
+      ],
+      "tweetHook": "Thousands of case studies breaking down how solo founders grew niche internet businesses."
+    },
+    "https://fred.stlouisfed.org": {
+      "name": "FRED Economic Data",
+      "url": "https://fred.stlouisfed.org/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Macro Data",
+        "Official",
+        "Free"
+      ],
+      "tweetHook": "800,000+ official Federal Reserve charts on inflation, rates, jobs, and housing straight from the source."
+    },
+    "https://macrotrends.net": {
+      "name": "Macrotrends",
+      "url": "https://www.macrotrends.net/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Charts",
+        "Financials",
+        "Free"
+      ],
+      "tweetHook": "100-year interactive charts for gold, oil, PE ratios, and long-term company financials."
+    },
+    "https://builtwith.com": {
+      "name": "BuiltWith",
+      "url": "https://builtwith.com/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Tech Stack",
+        "Intel",
+        "Free Tier"
+      ],
+      "tweetHook": "Paste any competitor URL to see their exact tech stack, analytics, payment processor, and CDN."
+    },
+    "https://opensecrets.org": {
+      "name": "OpenSecrets",
+      "url": "https://www.opensecrets.org/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Public Data",
+        "Research",
+        "Free"
+      ],
+      "tweetHook": "Follow public lobbying, campaign funding, and congressional stock disclosures with open data."
+    },
+    "https://teamblind.com": {
+      "name": "Blind",
+      "url": "https://www.teamblind.com/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Careers",
+        "Tech",
+        "Anonymous"
+      ],
+      "tweetHook": "Anonymous verified-employee forum for candid layoff intel, offer comparisons, and company culture."
+    },
+    "https://lobste.rs": {
+      "name": "Lobsters",
+      "url": "https://lobste.rs/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Engineering",
+        "High Signal",
+        "Free"
+      ],
+      "tweetHook": "Invite-only, high-signal computing link aggregator with deep technical discussions and zero hype."
+    },
+    "https://neal.fun": {
+      "name": "Neal.fun",
+      "url": "https://neal.fun/",
+      "topic": "gems",
+      "viralFeatured": true,
+      "tags": [
+        "Interactive",
+        "Viral",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Infinite Craft, Password Game, Deep Sea, and Asteroid Launcher — pure creative web magic."
+    },
+    "https://window-swap.com": {
+      "name": "WindowSwap",
+      "url": "https://www.window-swap.com/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Chill",
+        "Global",
+        "Free"
+      ],
+      "tweetHook": "Look out a real stranger’s apartment window in Tokyo, Zurich, or Istanbul with ambient audio."
+    },
+    "https://driveandlisten.herokuapp.com": {
+      "name": "Drive & Listen",
+      "url": "https://driveandlisten.herokuapp.com/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Vibes",
+        "Radio",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Cruise through 50+ cities around the world at night while listening to their live local FM radio."
+    },
+    "https://radiooooo.com": {
+      "name": "Radiooooo",
+      "url": "https://radiooooo.com/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Time Machine",
+        "Music",
+        "Free Tier"
+      ],
+      "tweetHook": "Pick any country and any decade from 1900 to today to hear what people were dancing to back then."
+    },
+    "https://my90stv.com": {
+      "name": "My 90s TV",
+      "url": "https://www.my90stv.com/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Nostalgia",
+        "CRT",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Channel-surf a simulated 1990s CRT television loaded with real vintage commercials, cartoons, and MTV."
+    },
+    "https://floor796.com": {
+      "name": "Floor796",
+      "url": "https://floor796.com/",
+      "topic": "gems",
+      "viralFeatured": true,
+      "tags": [
+        "Pixel Art",
+        "Interactive",
+        "Free"
+      ],
+      "tweetHook": "An ever-expanding hand-drawn pixel-art space station packed with hundreds of animated pop-culture easter eggs."
+    },
+    "https://flightradar24.com": {
+      "name": "Flightradar24",
+      "url": "https://www.flightradar24.com/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Live Map",
+        "Aviation",
+        "Free Tier"
+      ],
+      "tweetHook": "Track every commercial aircraft in the sky worldwide in real time with altitude, route, and cockpit view."
+    },
+    "https://marinetraffic.com": {
+      "name": "MarineTraffic",
+      "url": "https://www.marinetraffic.com/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Live Map",
+        "Ships",
+        "Free Tier"
+      ],
+      "tweetHook": "Live global radar of container ships, superyachts, and tankers crossing every ocean."
+    },
+    "https://windy.com": {
+      "name": "Windy",
+      "url": "https://www.windy.com/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Weather",
+        "Visualization",
+        "Free"
+      ],
+      "tweetHook": "Hypnotic real-time wind currents, storm radar, wave heights, and atmospheric layers worldwide."
+    },
+    "https://earth.nullschool.net": {
+      "name": "earth.nullschool",
+      "url": "https://earth.nullschool.net/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Data Viz",
+        "3D Globe",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Real-time supercomputer visualization of global jet streams, ocean currents, and auroras."
+    },
+    "https://geo-fs.com": {
+      "name": "GeoFS",
+      "url": "https://www.geo-fs.com/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Flight Sim",
+        "3D",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Multiplayer 3D flight simulator built on real satellite imagery playable right in your browser tab."
+    },
+    "https://sandspiel.club": {
+      "name": "Sandspiel",
+      "url": "https://sandspiel.club/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Physics",
+        "Sandbox",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Addictive falling-sand physics sandbox with fire, water, plants, lava, and community creations."
+    },
+    "https://littlealchemy2.com": {
+      "name": "Little Alchemy 2",
+      "url": "https://littlealchemy2.com/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Puzzle",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Combine four basic elements into 720 increasingly absurd discoveries in a clean browser puzzle."
+    },
+    "http://weavesilk.com": {
+      "name": "Silk Interactive",
+      "url": "http://weavesilk.com/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Generative Art",
+        "Chill",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Draw mesmerizing symmetrical glowing generative art with just your mouse or trackpad."
+    },
+    "https://pointerpointer.com": {
+      "name": "Pointer Pointer",
+      "url": "https://pointerpointer.com/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Classic Web",
+        "Funny",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Move your cursor anywhere on screen and it finds a real photo of someone pointing right at it."
+    },
+    "https://everysecond.io": {
+      "name": "Every Second",
+      "url": "https://everysecond.io/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Live Stats",
+        "Visual",
+        "Free"
+      ],
+      "tweetHook": "Real-time live counters showing how many YouTube videos, Spotify streams, and pizzas happen each second."
+    },
+    "https://ventusky.com": {
+      "name": "Ventusky",
+      "url": "https://www.ventusky.com/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Weather",
+        "Map",
+        "Free"
+      ],
+      "tweetHook": "Gorgeous interactive weather and radar map with snow depth, air quality, and live webcams."
+    },
+    "https://openstreetmap.org": {
+      "name": "OpenStreetMap",
+      "url": "https://www.openstreetmap.org/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Maps",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "The open-source Wikipedia of world maps with trails, building footprints, and raw GIS exports."
+    },
+    "https://theporndude.com": {
+      "name": "ThePornDude",
+      "url": "https://theporndude.com/",
+      "topic": "adult",
+      "viralFeatured": true,
+      "tags": [
+        "18+",
+        "Directory",
+        "Ranked"
+      ],
+      "tweetHook": "The master 18+ review index ranking thousands of adult tube, cam, AI, and niche sites by quality and safety."
+    },
+    "https://eporner.com": {
+      "name": "Eporner",
+      "url": "https://www.eporner.com/",
+      "topic": "adult",
+      "viralFeatured": true,
+      "tags": [
+        "18+",
+        "4K 60fps",
+        "Free"
+      ],
+      "tweetHook": "Widely bookmarked for true native 4K 60fps full-length streaming without forced logins."
+    },
+    "https://spankbang.com": {
+      "name": "SpankBang",
+      "url": "https://spankbang.com/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "4K",
+        "Free"
+      ],
+      "tweetHook": "Fast HD/4K video tube with clean playlist curation, hover previews, and trending filters."
+    },
+    "https://pornhub.com": {
+      "name": "Pornhub",
+      "url": "https://www.pornhub.com/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Verified Creators",
+        "Free"
+      ],
+      "tweetHook": "Largest mainstream verified-creator video platform with HD categories and community playlists."
+    },
+    "https://xvideos.com": {
+      "name": "XVideos",
+      "url": "https://www.xvideos.com/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Fast Load",
+        "Free"
+      ],
+      "tweetHook": "Ultra-fast lightweight video archive with massive international catalog and minimal bloat."
+    },
+    "https://xnxx.com": {
+      "name": "XNXX",
+      "url": "https://www.xnxx.com/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Mobile Friendly",
+        "Free"
+      ],
+      "tweetHook": "Classic high-speed tube site with direct tag browsing and reliable mobile playback."
+    },
+    "https://xhamster.com": {
+      "name": "xHamster",
+      "url": "https://xhamster.com/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "VR / HD",
+        "Free"
+      ],
+      "tweetHook": "Large amateur, studio, and VR video hub with category filters and creator channels."
+    },
+    "https://redgifs.com": {
+      "name": "RedGIFs",
+      "url": "https://www.redgifs.com/",
+      "topic": "adult",
+      "viralFeatured": true,
+      "tags": [
+        "18+",
+        "Short Clips",
+        "HD"
+      ],
+      "tweetHook": "The short-form looping HD GIF/video host powering most NSFW creator clips across Reddit and X."
+    },
+    "https://erome.com": {
+      "name": "EroMe",
+      "url": "https://www.erome.com/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Albums",
+        "Free"
+      ],
+      "tweetHook": "Community-uploaded HD photo and video album host with clean scrollable galleries."
+    },
+    "https://hanime.tv": {
+      "name": "Hanime.tv",
+      "url": "https://hanime.tv/",
+      "topic": "adult",
+      "viralFeatured": true,
+      "tags": [
+        "18+",
+        "Hentai",
+        "1080p"
+      ],
+      "tweetHook": "Polished 1080p adult anime streaming platform with clean dark UI, tag search, and release calendar."
+    },
+    "https://hentaihaven.xxx": {
+      "name": "HentaiHaven",
+      "url": "https://hentaihaven.xxx/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Hentai",
+        "Subbed"
+      ],
+      "tweetHook": "Classic subbed adult anime catalog organized by genre, studio, and uncensored tags."
+    },
+    "https://nhentai.net": {
+      "name": "nHentai",
+      "url": "https://nhentai.net/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Doujin",
+        "Reader"
+      ],
+      "tweetHook": "Massive tagged doujinshi and adult manga reader with instant code lookup and English translations."
+    },
+    "https://rule34.xxx": {
+      "name": "Rule34",
+      "url": "https://rule34.xxx/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Booru",
+        "Art"
+      ],
+      "tweetHook": "Tag-searchable booru archive indexing millions of fan-art illustrations and loops."
+    },
+    "https://gelbooru.com": {
+      "name": "Gelbooru",
+      "url": "https://gelbooru.com/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Booru",
+        "HD Art"
+      ],
+      "tweetHook": "Fast imageboard archive with granular artist, character, and resolution tag queries."
+    },
+    "https://danbooru.donmai.us": {
+      "name": "Danbooru",
+      "url": "https://danbooru.donmai.us/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Booru",
+        "Curated"
+      ],
+      "tweetHook": "Strictly moderated anime illustration database with translated pools and artist wikis."
+    },
+    "https://chaturbate.com": {
+      "name": "Chaturbate",
+      "url": "https://chaturbate.com/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Live Cams",
+        "Free"
+      ],
+      "tweetHook": "Biggest interactive live adult cam platform with free public rooms and tag discovery."
+    },
+    "https://stripchat.com": {
+      "name": "Stripchat",
+      "url": "https://stripchat.com/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Live Cams",
+        "VR"
+      ],
+      "tweetHook": "High-bitrate HD and VR live cam streaming platform with regional and category filters."
+    },
+    "https://onlyfans.com": {
+      "name": "OnlyFans",
+      "url": "https://onlyfans.com/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Creators",
+        "Subscription"
+      ],
+      "tweetHook": "Direct creator subscription platform for exclusive photography, video, and messaging."
+    },
+    "https://fansly.com": {
+      "name": "Fansly",
+      "url": "https://fansly.com/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Creators",
+        "Discovery"
+      ],
+      "tweetHook": "Creator-friendly subscription platform featuring For You discovery feeds and tiered access."
+    },
+    "https://kemono.su": {
+      "name": "Kemono",
+      "url": "https://kemono.su/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Archive",
+        "Free"
+      ],
+      "tweetHook": "Public archiver indexing creator posts from Patreon, Fanbox, Fantia, and Gumroad."
+    },
+    "https://coomer.su": {
+      "name": "Coomer",
+      "url": "https://coomer.su/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Archive",
+        "Free"
+      ],
+      "tweetHook": "Searchable public media archive mirroring creator galleries with fast tag and handle search."
+    },
+    "https://spicychat.ai": {
+      "name": "SpicyChat AI",
+      "url": "https://spicychat.ai/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "AI Chat",
+        "Free Tier"
+      ],
+      "tweetHook": "Uncensored AI roleplay and character chat platform with hundreds of thousands of community bots."
+    },
+    "https://civitai.com/models": {
+      "name": "Civitai NSFW",
+      "url": "https://civitai.com/models",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "AI Models",
+        "Local AI"
+      ],
+      "tweetHook": "Enable mature browsing to explore uncensored community Flux/SDXL checkpoints and LoRAs."
+    },
+    "https://motherless.com": {
+      "name": "Motherless",
+      "url": "https://motherless.com/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Galleries",
+        "Free"
+      ],
+      "tweetHook": "Long-running user-uploaded media archive featuring community groups and raw galleries."
+    },
+    "https://lmarena.ai": {
+      "name": "LMArena",
+      "url": "https://lmarena.ai/",
+      "topic": "ai",
+      "viralFeatured": true,
+      "tags": [
+        "Benchmarks",
+        "Free",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Test the newest frontier LLMs blind side-by-side for free and see real community Elo leaderboards."
+    },
+    "https://aistudio.google.com": {
+      "name": "Google AI Studio",
+      "url": "https://aistudio.google.com/",
+      "topic": "ai",
+      "viralFeatured": true,
+      "tags": [
+        "Free Tier",
+        "API",
+        "Long Context"
+      ],
+      "tweetHook": "Free developer sandbox with massive 1M–2M token context windows, video understanding, and instant API export."
+    },
+    "https://v0.dev": {
+      "name": "v0",
+      "url": "https://v0.dev/",
+      "topic": "ai",
+      "viralFeatured": true,
+      "tags": [
+        "Vibe Coding",
+        "UI Gen",
+        "Free Tier"
+      ],
+      "tweetHook": "Generate production React, Tailwind, and shadcn/ui interfaces from prompts or screenshots in seconds."
+    },
+    "https://bolt.new": {
+      "name": "Bolt.new",
+      "url": "https://bolt.new/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Vibe Coding",
+        "Full-Stack",
+        "Browser"
+      ],
+      "tweetHook": "Prompt, run, edit, and deploy full-stack Node & React apps inside WebContainers right in your browser tab."
+    },
+    "https://lovable.dev": {
+      "name": "Lovable",
+      "url": "https://lovable.dev/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Vibe Coding",
+        "App Builder",
+        "SaaS"
+      ],
+      "tweetHook": "Turn plain-English product specs into live Supabase-backed web apps with GitHub sync."
+    },
+    "https://firecrawl.dev": {
+      "name": "Firecrawl",
+      "url": "https://www.firecrawl.dev/",
+      "topic": "ai",
+      "viralFeatured": true,
+      "tags": [
+        "Scraping",
+        "Open Source",
+        "AI Agents"
+      ],
+      "tweetHook": "Crawl any website and convert messy JS pages into crisp LLM-ready Markdown or structured JSON."
+    },
+    "https://openclaw.ai": {
+      "name": "OpenClaw",
+      "url": "https://openclaw.ai/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Local Agent",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Open-source local desktop AI agent that connects directly to your files, terminal, and browser workflows."
+    },
+    "https://perchance.org/ai-text-to-image-generator": {
+      "name": "Perchance",
+      "url": "https://perchance.org/ai-text-to-image-generator",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "No Sign-Up",
+        "Free",
+        "Image Gen"
+      ],
+      "tweetHook": "Unlimited, completely free browser AI image and text generators with zero login and zero watermarks."
+    },
+    "https://artificialanalysis.ai": {
+      "name": "Artificial Analysis",
+      "url": "https://artificialanalysis.ai/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Benchmarks",
+        "Pricing",
+        "Free"
+      ],
+      "tweetHook": "Independent real-time charts comparing LLM intelligence, tokens/sec throughput, and exact API pricing."
+    },
+    "https://consensus.app": {
+      "name": "Consensus",
+      "url": "https://consensus.app/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Science",
+        "Research",
+        "Free Tier"
+      ],
+      "tweetHook": "Ask any health, science, or psychology question and get answers synthesized strictly from 200M peer-reviewed studies."
+    },
+    "https://mcp.so": {
+      "name": "MCP.so",
+      "url": "https://mcp.so/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "MCP",
+        "Directory",
+        "AI Agents"
+      ],
+      "tweetHook": "Massive community directory of Model Context Protocol servers to connect AI agents to any tool or database."
+    },
+    "https://smithery.ai": {
+      "name": "Smithery",
+      "url": "https://smithery.ai/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "MCP",
+        "Registry",
+        "Dev Tools"
+      ],
+      "tweetHook": "Searchable registry and one-line installer for thousands of MCP tools for Claude, Cursor, and agents."
+    },
+    "https://browser-use.com": {
+      "name": "Browser Use",
+      "url": "https://browser-use.com/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Automation",
+        "Open Source",
+        "AI Agents"
+      ],
+      "tweetHook": "Viral open-source library that lets AI agents navigate, click, fill forms, and automate any website."
+    },
+    "https://context7.com": {
+      "name": "Context7",
+      "url": "https://context7.com/",
+      "topic": "ai",
+      "viralFeatured": false,
+      "tags": [
+        "Docs MCP",
+        "Coding AI",
+        "Free"
+      ],
+      "tweetHook": "Injects fresh, version-accurate framework docs straight into your coding LLM so it stops hallucinating old APIs."
+    },
+    "https://reactbits.dev": {
+      "name": "React Bits",
+      "url": "https://reactbits.dev/",
+      "topic": "design",
+      "viralFeatured": true,
+      "tags": [
+        "React UI",
+        "Open Source",
+        "Motion"
+      ],
+      "tweetHook": "200+ free copy-paste animated React text effects, shaders, cursors, and backgrounds with shadcn CLI support."
+    },
+    "https://21st.dev": {
+      "name": "21st.dev",
+      "url": "https://21st.dev/",
+      "topic": "design",
+      "viralFeatured": true,
+      "tags": [
+        "Components",
+        "React UI",
+        "Free"
+      ],
+      "tweetHook": "The GitHub of copy-paste React & Tailwind components — preview live blocks built by top design engineers."
+    },
+    "https://motion-primitives.com": {
+      "name": "Motion Primitives",
+      "url": "https://motion-primitives.com/",
+      "topic": "design",
+      "viralFeatured": true,
+      "tags": [
+        "Motion",
+        "Open Source",
+        "React UI"
+      ],
+      "tweetHook": "Open-source micro-interaction UI kit built with Motion and Tailwind for buttery smooth modals, docks, and tabs."
+    },
+    "https://magicui.design": {
+      "name": "Magic UI",
+      "url": "https://magicui.design/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Landing Pages",
+        "Open Source",
+        "Tailwind"
+      ],
+      "tweetHook": "Open-source animated landing page blocks — marquees, bento grids, beam animations, and globe widgets."
+    },
+    "https://ui.aceternity.com": {
+      "name": "Aceternity UI",
+      "url": "https://ui.aceternity.com/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "React UI",
+        "Motion",
+        "Free"
+      ],
+      "tweetHook": "Copy-paste high-impact React & Framer Motion showcase sections for standout product launches."
+    },
+    "https://originui.com": {
+      "name": "Origin UI",
+      "url": "https://originui.com/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Components",
+        "Open Source",
+        "Accessible"
+      ],
+      "tweetHook": "Hundreds of ultra-clean, accessible copy-paste Tailwind & Radix inputs, tables, sliders, and forms."
+    },
+    "https://unicorn.studio": {
+      "name": "Unicorn Studio",
+      "url": "https://www.unicorn.studio/",
+      "topic": "design",
+      "viralFeatured": true,
+      "tags": [
+        "WebGL",
+        "Shaders",
+        "Motion"
+      ],
+      "tweetHook": "No-code interactive WebGL shader, fluid gradient, and 3D lighting canvas built for modern landing pages."
+    },
+    "https://jitter.video": {
+      "name": "Jitter",
+      "url": "https://jitter.video/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Motion Video",
+        "Figma Sync",
+        "Free Tier"
+      ],
+      "tweetHook": "Fast browser motion-design tool that feels like Figma for UI product videos, Lottie, and 4K exports."
+    },
+    "https://cap.so": {
+      "name": "Cap.so",
+      "url": "https://cap.so/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Screen Record",
+        "Open Source",
+        "Demos"
+      ],
+      "tweetHook": "Open-source Loom & Screen Studio alternative for recording polished X launch demos with auto-zoom."
+    },
+    "https://screen.studio": {
+      "name": "Screen Studio",
+      "url": "https://screen.studio/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Demos",
+        "macOS",
+        "Video"
+      ],
+      "tweetHook": "The app behind almost every viral X SaaS demo video — automatic smooth cursor zoom and motion blur."
+    },
+    "https://pexels.com": {
+      "name": "Pexels",
+      "url": "https://www.pexels.com/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Stock 4K",
+        "Commercial Free",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Completely free 4K stock photos and cinematic b-roll video clips cleared for commercial use."
+    },
+    "https://unsplash.com": {
+      "name": "Unsplash",
+      "url": "https://unsplash.com/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "Photography",
+        "Free",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Millions of high-resolution editorial photographs from global photographers free to use anywhere."
+    },
+    "https://polyhaven.com": {
+      "name": "Poly Haven",
+      "url": "https://polyhaven.com/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "3D Assets",
+        "CC0 Free",
+        "Blender"
+      ],
+      "tweetHook": "100% CC0 public-domain 8K HDRIs, PBR textures, and 3D models for Blender, Unreal, and Three.js."
+    },
+    "https://shadertoy.com": {
+      "name": "Shadertoy",
+      "url": "https://www.shadertoy.com/",
+      "topic": "design",
+      "viralFeatured": false,
+      "tags": [
+        "GLSL",
+        "Shaders",
+        "Creative Code"
+      ],
+      "tweetHook": "Explore and fork tens of thousands of mind-bending live GLSL fragment shaders running in your browser."
+    },
+    "https://explainshell.com": {
+      "name": "ExplainShell",
+      "url": "https://explainshell.com/",
+      "topic": "dev",
+      "viralFeatured": true,
+      "tags": [
+        "CLI",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Paste any cryptic Linux/bash one-liner and see every single flag visually mapped to its man-page docs."
+    },
+    "https://crontab.guru": {
+      "name": "Crontab Guru",
+      "url": "https://crontab.guru/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Cron",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Translates confusing cron schedule syntax into plain English instantly so you never deploy a broken job."
+    },
+    "https://ui.shadcn.com": {
+      "name": "shadcn/ui",
+      "url": "https://ui.shadcn.com/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "React",
+        "Open Source",
+        "Essential"
+      ],
+      "tweetHook": "Accessible, composable React components you copy directly into your codebase and own 100%."
+    },
+    "https://motion.dev": {
+      "name": "Motion",
+      "url": "https://motion.dev/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Animation",
+        "Open Source",
+        "60fps"
+      ],
+      "tweetHook": "Hardware-accelerated spring physics, scroll animations, and layout transitions for React and vanilla JS."
+    },
+    "https://tailwindcss.com": {
+      "name": "Tailwind CSS",
+      "url": "https://tailwindcss.com/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "CSS",
+        "Open Source",
+        "Essential"
+      ],
+      "tweetHook": "Utility-first CSS engine with v4 oxide speed that powers almost every modern frontend workflow."
+    },
+    "https://astro.build": {
+      "name": "Astro",
+      "url": "https://astro.build/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Framework",
+        "Open Source",
+        "Fast"
+      ],
+      "tweetHook": "Ships zero JavaScript by default for blazing-fast content sites, docs, and blogs with island hydration."
+    },
+    "https://biomejs.dev": {
+      "name": "Biome",
+      "url": "https://biomejs.dev/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Linter",
+        "Rust",
+        "Open Source"
+      ],
+      "tweetHook": "Rust-powered drop-in replacement for both ESLint and Prettier that formats entire repos in milliseconds."
+    },
+    "https://playwright.dev": {
+      "name": "Playwright",
+      "url": "https://playwright.dev/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Testing",
+        "Open Source",
+        "Automation"
+      ],
+      "tweetHook": "Reliable cross-browser automation and end-to-end testing across Chromium, Firefox, and WebKit."
+    },
+    "https://jsoncrack.com": {
+      "name": "JSON Crack",
+      "url": "https://jsoncrack.com/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "JSON",
+        "Open Source",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Instantly visualize giant nested JSON, YAML, or CSV files as interactive zoomable node graphs."
+    },
+    "https://val.town": {
+      "name": "Val Town",
+      "url": "https://www.val.town/",
+      "topic": "dev",
+      "viralFeatured": false,
+      "tags": [
+        "Serverless",
+        "TypeScript",
+        "Free Tier"
+      ],
+      "tweetHook": "Write, host, and schedule tiny TypeScript APIs, webhooks, and email scripts straight from a browser tab."
+    },
+    "https://ninite.com": {
+      "name": "Ninite",
+      "url": "https://ninite.com/",
+      "topic": "utilities",
+      "viralFeatured": true,
+      "tags": [
+        "Windows",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Check the boxes on a new Windows PC and silently install 20 apps at once with zero bloatware or toolbars."
+    },
+    "https://alternativeto.net": {
+      "name": "AlternativeTo",
+      "url": "https://alternativeto.net/",
+      "topic": "utilities",
+      "viralFeatured": true,
+      "tags": [
+        "Software",
+        "Directory",
+        "Free"
+      ],
+      "tweetHook": "Type any expensive subscription app and instantly find the highest-rated free and open-source replacements."
+    },
+    "https://flowcv.com": {
+      "name": "FlowCV",
+      "url": "https://flowcv.com/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Resume",
+        "Career",
+        "Free"
+      ],
+      "tweetHook": "Clean, ATS-friendly resume builder that actually exports unlimited watermark-free PDFs without paywall traps."
+    },
+    "https://rxresu.me": {
+      "name": "Reactive Resume",
+      "url": "https://rxresu.me/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Resume",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "100% free, open-source, zero-tracking resume builder with JSON export and self-hosting support."
+    },
+    "https://sejda.com/pdf-editor": {
+      "name": "Sejda PDF",
+      "url": "https://www.sejda.com/pdf-editor",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "PDF Editor",
+        "No Sign-Up",
+        "Free Tier"
+      ],
+      "tweetHook": "Edit existing text inside any PDF directly in your browser without installing Adobe Acrobat."
+    },
+    "https://downsub.com": {
+      "name": "DownSub",
+      "url": "https://downsub.com/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Transcripts",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Paste any YouTube or lecture link to extract clean .srt or .txt transcripts in seconds."
+    },
+    "https://threadreaderapp.com": {
+      "name": "Thread Reader App",
+      "url": "https://threadreaderapp.com/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "X Threads",
+        "Reader",
+        "Free"
+      ],
+      "tweetHook": "Unroll massive X/Twitter mega-threads into a clean article or downloadable PDF for offline reading."
+    },
+    "https://fabric.so": {
+      "name": "Fabric",
+      "url": "https://fabric.so/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Bookmarks",
+        "AI Search",
+        "Workspace"
+      ],
+      "tweetHook": "Self-organizing AI workspace that archives X bookmarks, screenshots, PDFs, and notes in one searchable hub."
+    },
+    "https://typefully.com": {
+      "name": "Typefully",
+      "url": "https://typefully.com/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "X Writing",
+        "Creators",
+        "Free Tier"
+      ],
+      "tweetHook": "Distraction-free X thread composer with scheduling, auto-plugs, and engagement analytics."
+    },
+    "https://winget.run": {
+      "name": "Winget.run",
+      "url": "https://winget.run/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Windows",
+        "CLI",
+        "Free"
+      ],
+      "tweetHook": "Search Windows Package Manager packages and copy one-line PowerShell install commands for any app."
+    },
+    "https://getsharex.com": {
+      "name": "ShareX",
+      "url": "https://getsharex.com/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Screenshots",
+        "Open Source",
+        "Windows"
+      ],
+      "tweetHook": "Open-source Windows power-user tool for scrolling screenshots, GIF capture, OCR text extraction, and workflows."
+    },
+    "https://handbrake.fr": {
+      "name": "HandBrake",
+      "url": "https://handbrake.fr/",
+      "topic": "utilities",
+      "viralFeatured": false,
+      "tags": [
+        "Video Comp",
+        "Open Source",
+        "Offline"
+      ],
+      "tweetHook": "Open-source video transcoder that shrinks 4 GB screen recordings down to crisp 40 MB MP4s locally."
+    },
+    "https://tosdr.org": {
+      "name": "ToS;DR",
+      "url": "https://tosdr.org/",
+      "topic": "privacy",
+      "viralFeatured": true,
+      "tags": [
+        "Privacy",
+        "Grades",
+        "Open Source"
+      ],
+      "tweetHook": "Grades every major website’s Terms of Service from A to E so you see how they sell your data in 5 seconds."
+    },
+    "https://justdeleteme.xyz": {
+      "name": "JustDeleteMe",
+      "url": "https://justdeleteme.xyz/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "Account Delete",
+        "Open Source",
+        "Free"
+      ],
+      "tweetHook": "Direct links and difficulty ratings for permanently deleting your account from hundreds of services."
+    },
+    "https://opencorporates.com": {
+      "name": "OpenCorporates",
+      "url": "https://opencorporates.com/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "OSINT",
+        "Public Data",
+        "Research"
+      ],
+      "tweetHook": "Open public database covering 200M+ companies worldwide — verify who actually owns or runs a business."
+    },
+    "https://sponsor.ajay.app": {
+      "name": "SponsorBlock",
+      "url": "https://sponsor.ajay.app/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "YouTube",
+        "Open Source",
+        "Essential"
+      ],
+      "tweetHook": "Crowdsourced open-source extension that automatically skips YouTube sponsor segments, intros, and filler."
+    },
+    "https://privacybadger.org": {
+      "name": "Privacy Badger",
+      "url": "https://privacybadger.org/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "EFF",
+        "Open Source",
+        "Privacy"
+      ],
+      "tweetHook": "EFF browser extension that automatically learns to block invisible cross-site trackers as you browse."
+    },
+    "https://jimpl.com": {
+      "name": "Jimpl EXIF",
+      "url": "https://jimpl.com/",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "EXIF Strip",
+        "No Sign-Up",
+        "Free"
+      ],
+      "tweetHook": "Inspect or strip hidden GPS coordinates, camera model, and metadata from photos before posting online."
+    },
+    "https://bellingcat.gitbook.io/toolkit": {
+      "name": "Bellingcat Toolkit",
+      "url": "https://bellingcat.gitbook.io/toolkit",
+      "topic": "privacy",
+      "viralFeatured": false,
+      "tags": [
+        "OSINT",
+        "Geolocation",
+        "Free"
+      ],
+      "tweetHook": "Investigative journalists’ open handbook of satellite imagery, geolocation, and verification tools."
+    },
+    "https://famelack.com": {
+      "name": "Famelack",
+      "url": "https://famelack.com/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Live TV",
+        "3D Globe",
+        "Free"
+      ],
+      "tweetHook": "Spin an interactive 3D Earth globe to watch free live TV and broadcast channels from any country."
+    },
+    "https://strmcrnr.st": {
+      "name": "StreamCorner",
+      "url": "https://strmcrnr.st/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Live Sports",
+        "Mirrors",
+        "Free"
+      ],
+      "tweetHook": "Starred live sports stream aggregator covering football, NBA, UFC, and F1 with backup mirrors."
+    },
+    "https://basketball-video.com": {
+      "name": "Basketball Video",
+      "url": "https://basketball-video.com/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "NBA Replays",
+        "Sports",
+        "Free"
+      ],
+      "tweetHook": "Full HD NBA and basketball game replays uploaded quickly without spoiler scores."
+    },
+    "https://footballia.net": {
+      "name": "Footballia",
+      "url": "https://footballia.net/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Football",
+        "Archive",
+        "Free"
+      ],
+      "tweetHook": "Watch 25,000+ complete historic football/soccer matches from classic World Cups to legendary club derbies."
+    },
+    "https://smarttubeapp.github.io": {
+      "name": "SmartTube",
+      "url": "https://smarttubeapp.github.io/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Android TV",
+        "Open Source",
+        "No Ads"
+      ],
+      "tweetHook": "Open-source ad-free YouTube client for Android TV and Firestick with built-in SponsorBlock and 4K HDR."
+    },
+    "https://tizentube.app": {
+      "name": "TizenTube",
+      "url": "https://tizentube.app/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Samsung TV",
+        "Open Source",
+        "No Ads"
+      ],
+      "tweetHook": "Ad-free YouTube with SponsorBlock built natively for Samsung Tizen smart TVs."
+    },
+    "https://mdblist.com": {
+      "name": "MDBList",
+      "url": "https://mdblist.com/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "Discovery",
+        "Ratings",
+        "Free Tier"
+      ],
+      "tweetHook": "Combine IMDb, Rotten Tomatoes, Metacritic, and Trakt scores to filter elite movies and sync custom lists."
+    },
+    "https://seriesgraph.com": {
+      "name": "Series Graph",
+      "url": "https://seriesgraph.com/",
+      "topic": "streaming",
+      "viralFeatured": false,
+      "tags": [
+        "TV Ratings",
+        "Heatmap",
+        "Free"
+      ],
+      "tweetHook": "Visualize every single TV show’s episode-by-episode IMDb rating heatmap before investing 6 seasons."
+    },
+    "https://unpaywall.org": {
+      "name": "Unpaywall",
+      "url": "https://unpaywall.org/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Papers",
+        "Legal",
+        "Open Source"
+      ],
+      "tweetHook": "Legal open-access extension that surfaces free PDF versions of paywalled academic papers automatically."
+    },
+    "https://publicdomainreview.org": {
+      "name": "The Public Domain Review",
+      "url": "https://publicdomainreview.org/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "History",
+        "Art",
+        "Free"
+      ],
+      "tweetHook": "Breathtaking curated archive of forgotten illustrations, weird medieval manuscripts, and lost cinema."
+    },
+    "https://core.ac.uk": {
+      "name": "CORE",
+      "url": "https://core.ac.uk/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Academic",
+        "Open Access",
+        "Free"
+      ],
+      "tweetHook": "World’s largest aggregator of 280M+ completely open-access full-text research papers."
+    },
+    "https://projecteuler.net": {
+      "name": "Project Euler",
+      "url": "https://projecteuler.net/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Algorithms",
+        "Math",
+        "Free"
+      ],
+      "tweetHook": "900+ legendary math and algorithmic programming puzzles that sharpen problem-solving fast."
+    },
+    "https://nand2tetris.org": {
+      "name": "Nand2Tetris",
+      "url": "https://www.nand2tetris.org/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "CS Fundamentals",
+        "Course",
+        "Free"
+      ],
+      "tweetHook": "Build a working computer, assembler, OS, and Tetris from scratch starting with a single NAND logic gate."
+    },
+    "https://fullstackopen.com/en": {
+      "name": "Full Stack Open",
+      "url": "https://fullstackopen.com/en/",
+      "topic": "learning",
+      "viralFeatured": false,
+      "tags": [
+        "Web Dev",
+        "University",
+        "Free"
+      ],
+      "tweetHook": "University of Helsinki’s modern free course covering React, Node, TypeScript, GraphQL, Docker, and CI/CD."
+    },
+    "https://retroachievements.org": {
+      "name": "RetroAchievements",
+      "url": "https://retroachievements.org/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Retro",
+        "Achievements",
+        "Free"
+      ],
+      "tweetHook": "Adds live community-built trophy/achievement popups and leaderboards to classic NES through PS2 games."
+    },
+    "https://vimm.net": {
+      "name": "Vimm's Lair",
+      "url": "https://vimm.net/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Preservation",
+        "Retro",
+        "No Ads"
+      ],
+      "tweetHook": "Clean, zero-popup preservation vault documenting classic retro consoles, manuals, and emulation tools."
+    },
+    "https://steamgriddb.com": {
+      "name": "SteamGridDB",
+      "url": "https://www.steamgriddb.com/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Artwork",
+        "Steam",
+        "Free"
+      ],
+      "tweetHook": "Community-made custom animated cover art, logos, and hero banners to make your Steam & Playnite library shine."
+    },
+    "https://systemrequirementslab.com/cyri": {
+      "name": "Can You RUN It",
+      "url": "https://www.systemrequirementslab.com/cyri",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "PC Specs",
+        "Utility",
+        "Free"
+      ],
+      "tweetHook": "Instantly check whether your PC GPU, CPU, and RAM can run 10,000+ games before buying."
+    },
+    "https://opencritic.com": {
+      "name": "OpenCritic",
+      "url": "https://opencritic.com/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Reviews",
+        "Charts",
+        "Free"
+      ],
+      "tweetHook": "Clean, modern game review aggregator showing critic scores, Hall of Fame lists, and upcoming releases."
+    },
+    "https://speedrun.com": {
+      "name": "Speedrun.com",
+      "url": "https://www.speedrun.com/",
+      "topic": "gaming",
+      "viralFeatured": false,
+      "tags": [
+        "Speedruns",
+        "Leaderboards",
+        "Community"
+      ],
+      "tweetHook": "World-record leaderboards, glitch tutorials, and verified runs across 40,000+ games."
+    },
+    "https://mynoise.net": {
+      "name": "myNoise",
+      "url": "https://mynoise.net/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Focus",
+        "Ambient",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Audiophile-calibrated 10-band soundscape generators — rain on tents, Japanese gardens, binaural focus."
+    },
+    "https://lofigirl.com": {
+      "name": "Lofi Girl",
+      "url": "https://lofigirl.com/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Study Beats",
+        "24/7",
+        "Free"
+      ],
+      "tweetHook": "Iconic 24/7 lofi hip-hop and synthwave study streams with downloadable playlists and creator licensing."
+    },
+    "https://1001tracklists.com": {
+      "name": "1001Tracklists",
+      "url": "https://www.1001tracklists.com/",
+      "topic": "audio",
+      "viralFeatured": false,
+      "tags": [
+        "Track IDs",
+        "Electronic",
+        "Free"
+      ],
+      "tweetHook": "Find the exact timestamped ID of every unreleased track played in festival DJ sets and Boiler Rooms."
+    },
+    "https://samplette.io": {
+      "name": "Samplette",
+      "url": "https://samplette.io/",
+      "topic": "audio",
+      "viralFeatured": true,
+      "tags": [
+        "Sampling",
+        "Producers",
+        "Free"
+      ],
+      "tweetHook": "Beatmaker’s secret weapon — spin a randomized YouTube crate-digger filtered by BPM, key, country, and decade."
+    },
+    "https://explodingtopics.com": {
+      "name": "Exploding Topics",
+      "url": "https://explodingtopics.com/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Trends",
+        "Research",
+        "Free Tier"
+      ],
+      "tweetHook": "Spot rapidly surging product niches, startups, and search trends months before they hit mainstream."
+    },
+    "https://similarweb.com": {
+      "name": "Similarweb",
+      "url": "https://www.similarweb.com/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Traffic Intel",
+        "Analytics",
+        "Free Tier"
+      ],
+      "tweetHook": "Check estimated monthly traffic, top countries, and referral sources for almost any website on earth."
+    },
+    "https://instances.vantage.sh": {
+      "name": "Vantage Cloud Prices",
+      "url": "https://instances.vantage.sh/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Cloud Costs",
+        "DevOps",
+        "Free"
+      ],
+      "tweetHook": "Instant filterable spreadsheet of every AWS, GPU, and RDS instance price so cloud bills stop surprising you."
+    },
+    "https://ourworldindata.org": {
+      "name": "Our World in Data",
+      "url": "https://ourworldindata.org/",
+      "topic": "money",
+      "viralFeatured": false,
+      "tags": [
+        "Data Viz",
+        "Open Data",
+        "Free"
+      ],
+      "tweetHook": "Interactive, citation-backed global datasets on energy, AI compute, demographics, and economics."
+    },
+    "https://oldmapsonline.org": {
+      "name": "OldMapsOnline",
+      "url": "https://www.oldmapsonline.org/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "History",
+        "Maps",
+        "Interactive"
+      ],
+      "tweetHook": "Slide a timeline bar over any city on Earth to overlay centuries-old historical maps onto today’s streets."
+    },
+    "https://atlasobscura.com": {
+      "name": "Atlas Obscura",
+      "url": "https://www.atlasobscura.com/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Exploration",
+        "Travel",
+        "Curated"
+      ],
+      "tweetHook": "Hidden underground wonders, bizarre museums, and secret landmarks mapped across every country."
+    },
+    "https://chronophoto.app": {
+      "name": "Chronophoto",
+      "url": "https://www.chronophoto.app/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Daily Game",
+        "History",
+        "No Sign-Up"
+      ],
+      "tweetHook": "Addictive daily browser game where you guess the exact year a real historic photograph was taken."
+    },
+    "https://geoguessr.com": {
+      "name": "GeoGuessr",
+      "url": "https://www.geoguessr.com/",
+      "topic": "gems",
+      "viralFeatured": false,
+      "tags": [
+        "Geography",
+        "Multiplayer",
+        "Game"
+      ],
+      "tweetHook": "Dropped into a random Google Street View road somewhere on Earth — pinpoint your exact spot from clues."
+    },
+    "https://janitorai.com": {
+      "name": "Janitor AI",
+      "url": "https://janitorai.com/",
+      "topic": "adult",
+      "viralFeatured": true,
+      "tags": [
+        "18+",
+        "AI Chat",
+        "Custom API"
+      ],
+      "tweetHook": "Huge community-driven unfiltered AI character platform supporting custom LLM endpoints and local proxies."
+    },
+    "https://docs.sillytavern.app": {
+      "name": "SillyTavern",
+      "url": "https://docs.sillytavern.app/",
+      "topic": "adult",
+      "viralFeatured": true,
+      "tags": [
+        "18+",
+        "Local AI",
+        "Open Source"
+      ],
+      "tweetHook": "Power-user local frontend for uncensored roleplay with Ollama, OpenRouter, lorebooks, and voice cloning."
+    },
+    "https://chub.ai": {
+      "name": "Chub.ai",
+      "url": "https://chub.ai/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Character Cards",
+        "Community"
+      ],
+      "tweetHook": "Massive open repository of downloadable character cards, lorebooks, and scenarios for SillyTavern."
+    },
+    "https://e-hentai.org": {
+      "name": "E-Hentai",
+      "url": "https://e-hentai.org/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Doujin",
+        "Archive"
+      ],
+      "tweetHook": "One of the longest-running community-tagged doujin, artbook, and adult illustration archives online."
+    },
+    "https://f95zone.to": {
+      "name": "F95zone",
+      "url": "https://f95zone.to/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Adult Games",
+        "Community"
+      ],
+      "tweetHook": "Active adult indie gaming forum covering visual novels, renpy releases, mods, and developer updates."
+    },
+    "https://pixiv.net": {
+      "name": "Pixiv",
+      "url": "https://www.pixiv.net/",
+      "topic": "adult",
+      "viralFeatured": false,
+      "tags": [
+        "18+",
+        "Illustrations",
+        "Artists"
+      ],
+      "tweetHook": "Japan’s premier digital illustration and manga community with opt-in R-18 artist galleries."
+    }
+  }
+}

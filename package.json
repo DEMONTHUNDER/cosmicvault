@@ -1,0 +1,22 @@
+{
+  "name": "bookmark-vault",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cosmic Vault by CosmicKotei — curated internet directory with safe automated FMHY synchronization.",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "auto-update": "node scripts/auto-update.mjs",
+    "auto-update:dry": "node scripts/auto-update.mjs --dry-run",
+    "sync": "node scripts/sync-fmhy.mjs",
+    "sync:dry": "node scripts/sync-fmhy.mjs --dry-run",
+    "sync:force": "node scripts/sync-fmhy.mjs --force",
+    "rollback": "node scripts/sync-fmhy.mjs --rollback",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "author": "CosmicKotei (https://x.com/CosmicKotei)",
+  "license": "MIT"
+}

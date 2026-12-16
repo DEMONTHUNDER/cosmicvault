@@ -1,0 +1,47 @@
+name: Sync FMHY Official Index
+
+on:
+  schedule:
+    # Daily background sync at 04:00 UTC (independent of any browser tab)
+    - cron: '0 4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fmhy-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Run unit tests before auto-update
+        run: npm test
+
+      - name: Run daily FMHY auto-update, health checkmarks & rating refresh
+        run: npm run auto-update
+
+      - name: Verify tests after auto-update
+        run: npm test
+
+      - name: Commit updated dataset if changed
+        run: |
+          if [ -n "$(git status --porcelain data/ index.html)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/ index.html
+            git commit -m "chore(auto-update): sync FMHY, health checkmarks & ratings [skip ci]"
+            git push
+          else
+            echo "No catalog or rating changes detected."
+          fi
