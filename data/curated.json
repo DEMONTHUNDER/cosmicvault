@@ -1,5 +1,23 @@
 [
   {
+    "id": "bv_watched_cx_01",
+    "name": "watched",
+    "url": "https://watched.cx/home",
+    "topic": "streaming",
+    "section": "Streaming Sites",
+    "sub": "Streaming Sites",
+    "fmhyPage": "video",
+    "tweetHook": "Movies, Shows, Anime, Live TV ready to be watched.",
+    "tags": [
+      "Streaming",
+      "Anime",
+      "Live TV"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
     "id": "bv_ce17de225d2f",
     "name": "Sakuga VFX",
     "url": "https://sakuga-vfx.vercel.app/gallery/",
