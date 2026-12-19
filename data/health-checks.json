@@ -1,10 +1,10 @@
 {
   "_meta": {
-    "checkedAt": "2026-12-18T10:13:12.365Z",
+    "checkedAt": "2026-12-19T09:46:24.189Z",
     "probedThisRun": 180,
-    "totalTracked": 410,
-    "upCount": 356,
-    "botGatedCount": 50,
+    "totalTracked": 513,
+    "upCount": 454,
+    "botGatedCount": 55,
     "downCount": 4
   },
   "byId": {
@@ -12,150 +12,150 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 535,
+      "latencyMs": 844,
       "finalUrl": "https://sweetfox.st/",
-      "checkedAt": "2026-12-18T10:12:59.782Z"
+      "checkedAt": "2026-12-19T09:46:13.716Z"
     },
     "bv_9fc6a5d4eb64": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 731,
+      "latencyMs": 823,
       "finalUrl": "https://flystream.net/",
-      "checkedAt": "2026-12-18T10:12:59.782Z"
+      "checkedAt": "2026-12-19T09:46:13.717Z"
     },
     "bv_8d0442f3978a": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 682,
+      "latencyMs": 1087,
       "finalUrl": "https://github.com/gorhill/uBlock",
-      "checkedAt": "2026-12-18T10:12:59.917Z"
+      "checkedAt": "2026-12-19T09:46:13.717Z"
     },
     "bv_7c83f7f7a319": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 802,
+      "latencyMs": 847,
       "finalUrl": "https://vivarium.st/",
-      "checkedAt": "2026-12-18T10:12:59.782Z"
+      "checkedAt": "2026-12-19T09:46:13.716Z"
     },
     "bv_8fb7cc9fdb21": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 385,
+      "latencyMs": 277,
       "finalUrl": "https://pcsx2.net/",
-      "checkedAt": "2026-12-18T10:13:00.641Z"
+      "checkedAt": "2026-12-19T09:46:14.672Z"
     },
     "bv_5b713837d490": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 359,
+      "latencyMs": 507,
       "finalUrl": "https://devdocs.io/",
-      "checkedAt": "2026-12-18T10:13:00.599Z"
+      "checkedAt": "2026-12-19T09:46:14.563Z"
     },
     "bv_40e0c2050ea6": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 1475,
+      "latencyMs": 238,
       "finalUrl": "https://fontsource.org/",
-      "checkedAt": "2026-12-18T10:13:00.535Z"
+      "checkedAt": "2026-12-19T09:46:14.540Z"
     },
     "bv_4c5ce5bf85d9": {
       "ok": null,
       "status": "bot-gated",
       "httpStatus": 403,
-      "latencyMs": 105,
-      "checkedAt": "2026-12-18T10:13:00.673Z"
+      "latencyMs": 174,
+      "checkedAt": "2026-12-19T09:46:14.778Z"
     },
     "bv_9b9a7706cc94": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 224,
+      "latencyMs": 198,
       "finalUrl": "https://bandcamp.com/",
-      "checkedAt": "2026-12-18T10:13:00.804Z"
+      "checkedAt": "2026-12-19T09:46:14.788Z"
     },
     "bv_4ff3a7e80bb8": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 569,
+      "latencyMs": 772,
       "finalUrl": "https://arrowtv.net/",
-      "checkedAt": "2026-12-18T10:13:00.993Z"
+      "checkedAt": "2026-12-19T09:46:14.885Z"
     },
     "bv_48b89ab90767": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 772,
+      "latencyMs": 1029,
       "finalUrl": "https://libgen.li/",
-      "checkedAt": "2026-12-18T10:13:00.479Z"
+      "checkedAt": "2026-12-19T09:46:14.385Z"
     },
     "bv_3069ed92dd8e": {
       "ok": null,
       "status": "bot-gated",
       "httpStatus": 403,
-      "latencyMs": 586,
-      "checkedAt": "2026-12-18T10:13:00.958Z"
+      "latencyMs": 294,
+      "checkedAt": "2026-12-19T09:46:14.816Z"
     },
     "bv_fa76c1750ee0": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 386,
+      "latencyMs": 829,
       "finalUrl": "https://www.cinezo.st/",
-      "checkedAt": "2026-12-18T10:13:01.017Z"
+      "checkedAt": "2026-12-19T09:46:14.949Z"
     },
     "bv_c2d6870f5d7e": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 725,
+      "latencyMs": 716,
       "finalUrl": "https://cinejoy.pk/",
-      "checkedAt": "2026-12-18T10:13:01.026Z"
+      "checkedAt": "2026-12-19T09:46:14.952Z"
     },
     "bv_ce17de225d2f": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 702,
+      "latencyMs": 756,
       "finalUrl": "https://sakuga-vfx.vercel.app/gallery/",
-      "checkedAt": "2026-12-18T10:13:01.403Z"
+      "checkedAt": "2026-12-19T09:46:15.317Z"
     },
     "bv_961c4f747b7c": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 812,
+      "latencyMs": 978,
       "finalUrl": "https://reanime.cz/",
-      "checkedAt": "2026-12-18T10:13:01.251Z"
+      "checkedAt": "2026-12-19T09:46:15.118Z"
     },
     "bv_6ec9be5c954d": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 1245,
+      "latencyMs": 1072,
       "finalUrl": "https://shuttletv.pk/",
-      "checkedAt": "2026-12-18T10:13:01.096Z"
+      "checkedAt": "2026-12-19T09:46:15.070Z"
     },
     "bv_f19b6ae9557f": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 944,
+      "latencyMs": 1347,
       "finalUrl": "https://www.movy.sx/",
-      "checkedAt": "2026-12-18T10:13:01.028Z"
+      "checkedAt": "2026-12-19T09:46:14.986Z"
     },
     "bv_46a55f6829d8": {
       "ok": null,
       "status": "bot-gated",
       "httpStatus": 403,
-      "latencyMs": 495,
-      "checkedAt": "2026-12-18T10:13:01.337Z"
+      "latencyMs": 551,
+      "checkedAt": "2026-12-19T09:46:15.233Z"
     },
     "bv_b63135af6aaf": {
       "ok": true,
@@ -169,32 +169,32 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 580,
+      "latencyMs": 619,
       "finalUrl": "https://ghostflix.st/",
-      "checkedAt": "2026-12-18T10:13:01.661Z"
+      "checkedAt": "2026-12-19T09:46:15.668Z"
     },
     "bv_0bb9e9774ab1": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 1290,
+      "latencyMs": 1655,
       "finalUrl": "https://cinelite.st/",
-      "checkedAt": "2026-12-18T10:13:01.422Z"
+      "checkedAt": "2026-12-19T09:46:15.336Z"
     },
     "bv_fde14295f8fa": {
       "ok": null,
       "status": "bot-gated",
       "httpStatus": 403,
-      "latencyMs": 44,
-      "checkedAt": "2026-12-18T10:13:02.010Z"
+      "latencyMs": 81,
+      "checkedAt": "2026-12-19T09:46:16.073Z"
     },
     "bv_e6cbafe19789": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 921,
+      "latencyMs": 3523,
       "finalUrl": "https://basement.rest/",
-      "checkedAt": "2026-12-18T10:13:01.839Z"
+      "checkedAt": "2026-12-19T09:46:15.762Z"
     },
     "bv_c7aaba7b878d": {
       "ok": false,
@@ -207,9 +207,9 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 760,
+      "latencyMs": 732,
       "finalUrl": "https://github.com/DannyBen/FlicFlac",
-      "checkedAt": "2026-12-18T10:13:02.241Z"
+      "checkedAt": "2026-12-19T09:46:16.287Z"
     },
     "bv_e72572b0c4ff": {
       "ok": true,
@@ -223,57 +223,57 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 78,
+      "latencyMs": 126,
       "finalUrl": "https://openrouter.ai/",
-      "checkedAt": "2026-12-18T10:13:02.585Z"
+      "checkedAt": "2026-12-19T09:46:16.583Z"
     },
     "bv_6f1a6ffa4370": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 605,
+      "latencyMs": 625,
       "finalUrl": "https://cno.to/",
-      "checkedAt": "2026-12-18T10:13:01.980Z"
+      "checkedAt": "2026-12-19T09:46:15.958Z"
     },
     "bv_579574a78cef": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 870,
+      "latencyMs": 1099,
       "finalUrl": "https://aether.st/",
-      "checkedAt": "2026-12-18T10:13:01.972Z"
+      "checkedAt": "2026-12-19T09:46:15.778Z"
     },
     "bv_ceeb49b7b3f8": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 395,
+      "latencyMs": 480,
       "finalUrl": "https://www.cloudflare.com/products/pages/",
-      "checkedAt": "2026-12-18T10:13:02.380Z"
+      "checkedAt": "2026-12-19T09:46:16.394Z"
     },
     "bv_e9779529ce44": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 263,
+      "latencyMs": 348,
       "finalUrl": "https://www.google.com/maps/",
-      "checkedAt": "2026-12-18T10:13:02.341Z"
+      "checkedAt": "2026-12-19T09:46:16.333Z"
     },
     "bv_eb19cdebf086": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 202,
+      "latencyMs": 256,
       "finalUrl": "https://trustmrr.com/",
-      "checkedAt": "2026-12-18T10:13:02.471Z"
+      "checkedAt": "2026-12-19T09:46:16.507Z"
     },
     "bv_48a01bf5cbb9": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 360,
+      "latencyMs": 341,
       "finalUrl": "https://moviexo.vercel.app/",
-      "checkedAt": "2026-12-18T10:13:00.633Z"
+      "checkedAt": "2026-12-19T09:46:14.611Z"
     },
     "bv_84d88055adf5": {
       "ok": true,
@@ -287,9 +287,9 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 828,
+      "latencyMs": 622,
       "finalUrl": "https://4khdhub.lol/",
-      "checkedAt": "2026-12-18T10:13:02.105Z"
+      "checkedAt": "2026-12-19T09:46:16.142Z"
     },
     "bv_33fee816ed81": {
       "ok": null,
@@ -302,150 +302,150 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 559,
+      "latencyMs": 556,
       "finalUrl": "https://bikiniflix.xyz/",
-      "checkedAt": "2026-12-18T10:13:02.063Z"
+      "checkedAt": "2026-12-19T09:46:16.096Z"
     },
     "bv_3d5105dbf4f8": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 666,
+      "latencyMs": 496,
       "finalUrl": "https://www.cloudflare.com/products/pages/",
-      "checkedAt": "2026-12-18T10:13:02.652Z"
+      "checkedAt": "2026-12-19T09:46:16.681Z"
     },
     "bv_d66293283668": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 260,
+      "latencyMs": 274,
       "finalUrl": "https://acquire.com/",
-      "checkedAt": "2026-12-18T10:13:02.760Z"
+      "checkedAt": "2026-12-19T09:46:16.877Z"
     },
     "bv_8885cf573cf8": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 301,
+      "latencyMs": 256,
       "finalUrl": "https://theporndude.com/",
-      "checkedAt": "2026-12-18T10:13:02.775Z"
+      "checkedAt": "2026-12-19T09:46:16.900Z"
     },
     "bv_772908dad87e": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 484,
+      "latencyMs": 307,
       "finalUrl": "https://ublockorigin.com/",
-      "checkedAt": "2026-12-18T10:13:02.712Z"
+      "checkedAt": "2026-12-19T09:46:16.764Z"
     },
     "bv_49786c86cd13": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 100,
+      "latencyMs": 242,
       "finalUrl": "https://phosphoricons.com/",
-      "checkedAt": "2026-12-18T10:13:02.622Z"
+      "checkedAt": "2026-12-19T09:46:16.658Z"
     },
     "bv_5288b5c20ec0": {
       "ok": null,
       "status": "bot-gated",
       "httpStatus": 429,
-      "latencyMs": 355,
-      "checkedAt": "2026-12-18T10:13:02.663Z"
+      "latencyMs": 267,
+      "checkedAt": "2026-12-19T09:46:16.709Z"
     },
     "bv_cb74102cc801": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 583,
+      "latencyMs": 550,
       "finalUrl": "https://curated.design/",
-      "checkedAt": "2026-12-18T10:13:02.613Z"
+      "checkedAt": "2026-12-19T09:46:16.653Z"
     },
     "bv_ed7bed3cdeda": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 312,
+      "latencyMs": 175,
       "finalUrl": "https://cobalt.tools/",
-      "checkedAt": "2026-12-18T10:13:02.673Z"
+      "checkedAt": "2026-12-19T09:46:16.763Z"
     },
     "bv_abdeaec34d49": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 188,
+      "latencyMs": 288,
       "finalUrl": "https://www.redgifs.com/",
-      "checkedAt": "2026-12-18T10:13:02.985Z"
+      "checkedAt": "2026-12-19T09:46:16.991Z"
     },
     "bv_57c3c2dbfc1a": {
       "ok": null,
       "status": "bot-gated",
       "httpStatus": 403,
-      "latencyMs": 496,
-      "checkedAt": "2026-12-18T10:13:03.001Z"
+      "latencyMs": 471,
+      "checkedAt": "2026-12-19T09:46:17.019Z"
     },
     "bv_5f1064840b94": {
       "ok": true,
       "status": "up",
       "httpStatus": 206,
-      "latencyMs": 400,
+      "latencyMs": 490,
       "finalUrl": "https://onlyfans.com/",
-      "checkedAt": "2026-12-18T10:13:03.018Z"
+      "checkedAt": "2026-12-19T09:46:17.024Z"
     },
     "bv_e62acae54368": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 1078,
+      "latencyMs": 1297,
       "finalUrl": "https://www.xnxx.com/",
-      "checkedAt": "2026-12-18T10:13:02.933Z"
+      "checkedAt": "2026-12-19T09:46:16.976Z"
     },
     "bv_826421c054c3": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 463,
+      "latencyMs": 436,
       "finalUrl": "https://www.unicorn.studio/",
-      "checkedAt": "2026-12-18T10:13:03.173Z"
+      "checkedAt": "2026-12-19T09:46:17.177Z"
     },
     "bv_fda3bfc8226f": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 443,
+      "latencyMs": 548,
       "finalUrl": "https://jitter.video/",
-      "checkedAt": "2026-12-18T10:13:00.979Z"
+      "checkedAt": "2026-12-19T09:46:17.203Z"
     },
     "bv_186df582435d": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 517,
+      "latencyMs": 853,
       "finalUrl": "https://arena.ai/",
-      "checkedAt": "2026-12-18T10:13:03.020Z"
+      "checkedAt": "2026-12-19T09:46:17.071Z"
     },
     "bv_b1dd088cd662": {
       "ok": null,
       "status": "bot-gated",
       "httpStatus": 403,
-      "latencyMs": 349,
-      "checkedAt": "2026-12-18T10:13:03.196Z"
+      "latencyMs": 217,
+      "checkedAt": "2026-12-19T09:46:17.613Z"
     },
     "bv_7d46748dfff5": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 473,
+      "latencyMs": 502,
       "finalUrl": "https://www.firecrawl.dev/",
-      "checkedAt": "2026-12-18T10:13:03.120Z"
+      "checkedAt": "2026-12-19T09:46:17.156Z"
     },
     "bv_9290e1effc84": {
       "ok": true,
       "status": "up",
       "httpStatus": 202,
-      "latencyMs": 28,
+      "latencyMs": 43,
       "finalUrl": "https://chat.deepseek.com/",
-      "checkedAt": "2026-12-18T10:13:00.039Z"
+      "checkedAt": "2026-12-19T09:46:13.718Z"
     },
     "bv_cb2468cef9d9": {
       "ok": null,
@@ -453,102 +453,102 @@
       "reason": "network-error",
       "httpStatus": null,
       "latencyMs": null,
-      "checkedAt": "2026-12-18T10:13:00.000Z"
+      "checkedAt": "2026-12-19T09:46:17.658Z"
     },
     "bv_20b9ddb011e6": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 443,
+      "latencyMs": 753,
       "finalUrl": "https://sponsor.ajay.app/",
-      "checkedAt": "2026-12-18T10:12:59.977Z"
+      "checkedAt": "2026-12-19T09:46:13.717Z"
     },
     "bv_73280c03c7de": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 460,
+      "latencyMs": 513,
       "finalUrl": "https://ninite.com/",
-      "checkedAt": "2026-12-18T10:13:03.196Z"
+      "checkedAt": "2026-12-19T09:46:17.279Z"
     },
     "bv_c1419c37e039": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 96,
+      "latencyMs": 99,
       "finalUrl": "https://ankergames.net/",
-      "checkedAt": "2026-12-18T10:13:00.420Z"
+      "checkedAt": "2026-12-19T09:46:13.719Z"
     },
     "bv_8957800f2748": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 324,
+      "latencyMs": 1070,
       "finalUrl": "https://music.youtube.com/",
-      "checkedAt": "2026-12-18T10:13:00.317Z"
+      "checkedAt": "2026-12-19T09:46:13.718Z"
     },
     "bv_344af94eff42": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 812,
+      "latencyMs": 542,
       "finalUrl": "https://anivault.moe/",
-      "checkedAt": "2026-12-18T10:13:03.656Z"
+      "checkedAt": "2026-12-19T09:46:17.900Z"
     },
     "bv_8ee399a099f4": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 355,
+      "latencyMs": 329,
       "finalUrl": "https://anidream.to/",
-      "checkedAt": "2026-12-18T10:13:03.636Z"
+      "checkedAt": "2026-12-19T09:46:17.861Z"
     },
     "bv_93225eea440a": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 774,
+      "latencyMs": 748,
       "finalUrl": "https://aistudio.google.com/welcome",
-      "checkedAt": "2026-12-18T10:13:03.076Z"
+      "checkedAt": "2026-12-19T09:46:17.151Z"
     },
     "bv_169e5a48b03e": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 994,
+      "latencyMs": 1576,
       "finalUrl": "https://recent.design/?ref=godly",
-      "checkedAt": "2026-12-18T10:13:02.604Z"
+      "checkedAt": "2026-12-19T09:46:16.604Z"
     },
     "bv_916f5a003820": {
       "ok": null,
       "status": "bot-gated",
       "httpStatus": 403,
-      "latencyMs": 118,
-      "checkedAt": "2026-12-18T10:13:03.850Z"
+      "latencyMs": 82,
+      "checkedAt": "2026-12-19T09:46:18.101Z"
     },
     "bv_0488886c160d": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 275,
+      "latencyMs": 160,
       "finalUrl": "https://www.nerdfonts.com/",
-      "checkedAt": "2026-12-18T10:13:00.529Z"
+      "checkedAt": "2026-12-19T09:46:14.512Z"
     },
     "bv_78350b3082fb": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 535,
-      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://aistudio.google.com/app/prompts/new_chat&followup=https://aistudio.google.com/app/prompts/new_chat&ltmpl=aistudio&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S-1894790891:1797588780448592",
-      "checkedAt": "2026-12-18T10:12:59.994Z"
+      "latencyMs": 1098,
+      "finalUrl": "https://accounts.google.com/v3/signin/identifier?continue=https://aistudio.google.com/app/prompts/new_chat&followup=https://aistudio.google.com/app/prompts/new_chat&ltmpl=aistudio&passive=1209600&flowName=WebLiteSignIn&flowEntry=ServiceLogin&dsh=S507218356:1797673574537606",
+      "checkedAt": "2026-12-19T09:46:13.718Z"
     },
     "bv_c6163263c203": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 315,
+      "latencyMs": 589,
       "finalUrl": "https://steamrip.com/",
-      "checkedAt": "2026-12-18T10:13:00.423Z"
+      "checkedAt": "2026-12-19T09:46:13.858Z"
     },
     "bv_44853efa138b": {
       "ok": true,
@@ -578,9 +578,9 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 925,
+      "latencyMs": 777,
       "finalUrl": "https://www.1flow.st/",
-      "checkedAt": "2026-12-18T10:13:03.915Z"
+      "checkedAt": "2026-12-19T09:46:18.106Z"
     },
     "bv_84ed7fe99b44": {
       "ok": true,
@@ -602,9 +602,9 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 466,
+      "latencyMs": 554,
       "finalUrl": "https://isthereanydeal.com/giveaways/",
-      "checkedAt": "2026-12-18T10:13:00.513Z"
+      "checkedAt": "2026-12-19T09:46:14.470Z"
     },
     "bv_63f2a5253dd0": {
       "ok": true,
@@ -689,9 +689,9 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 168,
+      "latencyMs": 347,
       "finalUrl": "https://devtoys.app/",
-      "checkedAt": "2026-12-18T10:13:00.584Z"
+      "checkedAt": "2026-12-19T09:46:14.560Z"
     },
     "bv_16a2e648e444": {
       "ok": true,
@@ -707,15 +707,15 @@
       "reason": "network-error",
       "httpStatus": null,
       "latencyMs": null,
-      "checkedAt": "2026-12-18T10:13:02.722Z"
+      "checkedAt": "2026-12-19T09:46:16.875Z"
     },
     "bv_230a5b2fad5b": {
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 654,
+      "latencyMs": 980,
       "finalUrl": "https://vuflix.co/",
-      "checkedAt": "2026-12-18T10:13:01.726Z"
+      "checkedAt": "2026-12-19T09:46:15.414Z"
     },
     "bv_238ca1f9aa61": {
       "ok": true,
@@ -729,9 +729,9 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 949,
+      "latencyMs": 738,
       "finalUrl": "https://vumeto.live/",
-      "checkedAt": "2026-12-18T10:13:01.031Z"
+      "checkedAt": "2026-12-19T09:46:15.024Z"
     },
     "bv_3c4f23dab56a": {
       "ok": true,
@@ -745,9 +745,9 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 401,
+      "latencyMs": 679,
       "finalUrl": "https://www.eporner.com/",
-      "checkedAt": "2026-12-18T10:13:00.936Z"
+      "checkedAt": "2026-12-19T09:46:14.804Z"
     },
     "bv_c1aacafa9113": {
       "ok": true,
@@ -769,9 +769,9 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 3252,
+      "latencyMs": 1028,
       "finalUrl": "https://thepiratebay.org/search.php?q=top100:100",
-      "checkedAt": "2026-12-18T10:13:03.714Z"
+      "checkedAt": "2026-12-19T09:46:17.924Z"
     },
     "bv_3634e3569465": {
       "ok": null,
@@ -1040,9 +1040,9 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 362,
+      "latencyMs": 513,
       "finalUrl": "https://aniyan.to/",
-      "checkedAt": "2026-12-18T10:13:03.593Z"
+      "checkedAt": "2026-12-19T09:46:17.761Z"
     },
     "bv_9d795f3dc166": {
       "ok": true,
@@ -1152,8 +1152,8 @@
       "ok": null,
       "status": "bot-gated",
       "httpStatus": 403,
-      "latencyMs": 257,
-      "checkedAt": "2026-12-18T10:13:01.751Z"
+      "latencyMs": 482,
+      "checkedAt": "2026-12-19T09:46:15.483Z"
     },
     "bv_3f1f5d1f7b05": {
       "ok": true,
@@ -1182,8 +1182,8 @@
       "ok": null,
       "status": "bot-gated",
       "httpStatus": 403,
-      "latencyMs": 351,
-      "checkedAt": "2026-12-18T10:13:03.318Z"
+      "latencyMs": 106,
+      "checkedAt": "2026-12-19T09:46:17.751Z"
     },
     "bv_fa248b2da57e": {
       "ok": true,
@@ -1205,9 +1205,9 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 317,
+      "latencyMs": 428,
       "finalUrl": "https://animesuge.cz/",
-      "checkedAt": "2026-12-18T10:13:03.598Z"
+      "checkedAt": "2026-12-19T09:46:17.792Z"
     },
     "bv_53e4336f7895": {
       "ok": true,
@@ -1237,9 +1237,9 @@
       "ok": true,
       "status": "up",
       "httpStatus": 200,
-      "latencyMs": 1271,
+      "latencyMs": 1346,
       "finalUrl": "https://www.pornhub.com/",
-      "checkedAt": "2026-12-18T10:13:02.842Z"
+      "checkedAt": "2026-12-19T09:46:16.938Z"
     },
     "bv_af7d72d77dc7": {
       "ok": true,
@@ -3257,6 +3257,826 @@
       "latencyMs": 5237,
       "finalUrl": "https://greasyfork.org/en/scripts/578540-modern-for-hacker-news",
       "checkedAt": "2026-12-18T10:13:06.899Z"
+    },
+    "bv_8f6302d72bdf": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 143,
+      "finalUrl": "https://arena.ai/search/direct",
+      "checkedAt": "2026-12-19T09:46:13.715Z"
+    },
+    "bv_49f329eb3d13": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 669,
+      "finalUrl": "https://create.wan.video/explore/video/generate?model=wan3.0",
+      "checkedAt": "2026-12-19T09:46:13.716Z"
+    },
+    "bv_10e760e1c3c4": {
+      "ok": null,
+      "status": "bot-gated",
+      "httpStatus": 403,
+      "latencyMs": 857,
+      "checkedAt": "2026-12-19T09:46:13.714Z"
+    },
+    "bv_bcdcd032045c": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 164,
+      "finalUrl": "https://gofile.io/",
+      "checkedAt": "2026-12-19T09:46:18.180Z"
+    },
+    "bv_9d32fbd6b0cf": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 189,
+      "finalUrl": "https://pixeldrain.com/",
+      "checkedAt": "2026-12-19T09:46:18.190Z"
+    },
+    "bv_bed0ba659680": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 422,
+      "finalUrl": "https://on.kinohub.vip/",
+      "checkedAt": "2026-12-19T09:46:18.149Z"
+    },
+    "bv_269af573b6a6": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 113,
+      "finalUrl": "https://linktr.ee/",
+      "checkedAt": "2026-12-19T09:46:18.571Z"
+    },
+    "bv_df94ad2c36dc": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 407,
+      "finalUrl": "https://github.com/kavehtehrani/cloudflare-speed-cli",
+      "checkedAt": "2026-12-19T09:46:18.284Z"
+    },
+    "bv_e58dc4ec35fb": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 471,
+      "finalUrl": "https://github.com/sindresorhus/fast-cli",
+      "checkedAt": "2026-12-19T09:46:18.274Z"
+    },
+    "bv_074816461aa3": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 595,
+      "finalUrl": "https://vikingfile.com/",
+      "checkedAt": "2026-12-19T09:46:18.220Z"
+    },
+    "bv_1d3e6eb9c3e2": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 445,
+      "finalUrl": "https://github.com/Xatta-Trone/medium-parser-extension",
+      "checkedAt": "2026-12-19T09:46:18.379Z"
+    },
+    "bv_8909555a71f2": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 548,
+      "finalUrl": "https://github.com/lgg/awesome-keepass",
+      "checkedAt": "2026-12-19T09:46:18.313Z"
+    },
+    "bv_b5bc95dcf620": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 446,
+      "finalUrl": "https://wallabag.org/",
+      "checkedAt": "2026-12-19T09:46:18.442Z"
+    },
+    "bv_873910bba33f": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 617,
+      "finalUrl": "https://github.com/dogbutcat/gclone",
+      "checkedAt": "2026-12-19T09:46:18.273Z"
+    },
+    "bv_348dfaa70226": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 557,
+      "finalUrl": "https://github.com/AChep/keyguard-app",
+      "checkedAt": "2026-12-19T09:46:18.344Z"
+    },
+    "bv_e912826afff7": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 286,
+      "finalUrl": "https://littlelink.io/",
+      "checkedAt": "2026-12-19T09:46:18.691Z"
+    },
+    "bv_9030519d5864": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 153,
+      "finalUrl": "https://carrd.com/",
+      "checkedAt": "2026-12-19T09:46:18.745Z"
+    },
+    "bv_f3da44e80e2f": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 441,
+      "finalUrl": "https://github.com/brief-rss/brief",
+      "checkedAt": "2026-12-19T09:46:18.824Z"
+    },
+    "bv_3ad0e836967a": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 421,
+      "finalUrl": "https://urlscan.io/",
+      "checkedAt": "2026-12-19T09:46:18.883Z"
+    },
+    "bv_6fc3bd113d9c": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 514,
+      "finalUrl": "https://github.com/dessant/buster",
+      "checkedAt": "2026-12-19T09:46:18.815Z"
+    },
+    "bv_35076943eea1": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 488,
+      "finalUrl": "https://github.com/Ximi1970/systray-x",
+      "checkedAt": "2026-12-19T09:46:18.890Z"
+    },
+    "bv_c04e6d2cb9fc": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 440,
+      "finalUrl": "https://github.com/tabwrangler/tabwrangler",
+      "checkedAt": "2026-12-19T09:46:18.952Z"
+    },
+    "bv_d01c0d46786f": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 535,
+      "finalUrl": "https://github.com/mbnuqw/sidebery",
+      "checkedAt": "2026-12-19T09:46:18.901Z"
+    },
+    "bv_dbd554708c38": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 123,
+      "finalUrl": "https://archivebox.io/",
+      "checkedAt": "2026-12-19T09:46:19.329Z"
+    },
+    "bv_bec07eae5af7": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 494,
+      "finalUrl": "https://github.com/piroor/treestyletab",
+      "checkedAt": "2026-12-19T09:46:18.977Z"
+    },
+    "bv_12624775675f": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 491,
+      "finalUrl": "https://github.com/drive4ik/simple-tab-groups",
+      "checkedAt": "2026-12-19T09:46:19.061Z"
+    },
+    "bv_58cbefb37f0f": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 152,
+      "finalUrl": "https://inteltechniques.com/",
+      "checkedAt": "2026-12-19T09:46:19.552Z"
+    },
+    "bv_056c117e6a01": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 443,
+      "finalUrl": "https://github.com/dessant/web-archives",
+      "checkedAt": "2026-12-19T09:46:19.285Z"
+    },
+    "bv_2b4f53a31556": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 464,
+      "finalUrl": "https://github.com/NeverDecaf/chromium-web-store",
+      "checkedAt": "2026-12-19T09:46:19.265Z"
+    },
+    "bv_e9569e79a32e": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 522,
+      "finalUrl": "https://github.com/Albirew/resurrect-pages-isup-edition",
+      "checkedAt": "2026-12-19T09:46:19.304Z"
+    },
+    "bv_cfcffce02abd": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 140,
+      "finalUrl": "https://analystresearchtools.com/",
+      "checkedAt": "2026-12-19T09:46:19.728Z"
+    },
+    "bv_bb719ec17892": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 568,
+      "finalUrl": "https://github.com/DhruvParikh1/MarkSnip",
+      "checkedAt": "2026-12-19T09:46:19.378Z"
+    },
+    "bv_61ead80de843": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 588,
+      "finalUrl": "https://get.kiwix.org/en/solutions/applications/download-options/",
+      "checkedAt": "2026-12-19T09:46:19.392Z"
+    },
+    "bv_acfe10b45251": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 287,
+      "finalUrl": "https://www.osinttechniques.com/",
+      "checkedAt": "2026-12-19T09:46:19.704Z"
+    },
+    "bv_3fcaafcf5977": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 569,
+      "finalUrl": "https://zimit.kiwix.org/",
+      "checkedAt": "2026-12-19T09:46:19.436Z"
+    },
+    "bv_9045da612970": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 610,
+      "finalUrl": "https://github.com/passthesh3ll/datahoarder-website-to-markdown",
+      "checkedAt": "2026-12-19T09:46:19.471Z"
+    },
+    "bv_11fe9da145f5": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 206,
+      "latencyMs": 209,
+      "finalUrl": "https://osintcabal.org/livecenter/live.html",
+      "checkedAt": "2026-12-19T09:46:19.729Z"
+    },
+    "bv_ca551e0b5894": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 449,
+      "finalUrl": "https://github.com/FxEmbed/FxEmbed",
+      "checkedAt": "2026-12-19T09:46:19.868Z"
+    },
+    "bv_e2f987fbdec5": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 868,
+      "finalUrl": "https://github.com/DO-SAY-GO/tdf",
+      "checkedAt": "2026-12-19T09:46:19.452Z"
+    },
+    "bv_7daa35814e9d": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 409,
+      "finalUrl": "https://github.com/tom-james-watson/old-reddit-redirect",
+      "checkedAt": "2026-12-19T09:46:19.991Z"
+    },
+    "bv_0f173cc80900": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 397,
+      "finalUrl": "https://github.com/kannagi0303/yt-dlp-gui-v2",
+      "checkedAt": "2026-12-19T09:46:20.092Z"
+    },
+    "bv_0c084684688b": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 558,
+      "finalUrl": "https://github.com/SpacingBat3/WebCord",
+      "checkedAt": "2026-12-19T09:46:19.946Z"
+    },
+    "bv_0f96777fcb3a": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 537,
+      "finalUrl": "https://github.com/joelacus/RedditEnhancer",
+      "checkedAt": "2026-12-19T09:46:19.980Z"
+    },
+    "bv_94d6d4a23848": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 448,
+      "finalUrl": "https://github.com/NickvisionApps/Parabolic",
+      "checkedAt": "2026-12-19T09:46:20.081Z"
+    },
+    "bv_6b58a087393d": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 735,
+      "finalUrl": "https://github.com/pritkr/predirect",
+      "checkedAt": "2026-12-19T09:46:19.826Z"
+    },
+    "bv_76f735a8947e": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 576,
+      "finalUrl": "https://github.com/TelegramMessenger/Unigram",
+      "checkedAt": "2026-12-19T09:46:20.005Z"
+    },
+    "bv_feb1d9d48726": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 108,
+      "finalUrl": "https://chatterino.com/",
+      "checkedAt": "2026-12-19T09:46:20.517Z"
+    },
+    "bv_74a203ec592f": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 381,
+      "finalUrl": "https://github.com/Bluegrams/Vividl",
+      "checkedAt": "2026-12-19T09:46:20.320Z"
+    },
+    "bv_d897247d8f81": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 396,
+      "finalUrl": "https://github.com/ErrorFlynn/ytdlp-interface",
+      "checkedAt": "2026-12-19T09:46:20.317Z"
+    },
+    "bv_16ba15c9c43e": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 439,
+      "finalUrl": "https://github.com/Tyrrrz/YoutubeDownloader",
+      "checkedAt": "2026-12-19T09:46:20.400Z"
+    },
+    "bv_7e8bbfdc9458": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 219,
+      "finalUrl": "https://rentry.co/",
+      "checkedAt": "2026-12-19T09:46:20.625Z"
+    },
+    "bv_c7abe1dd595d": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 1995,
+      "finalUrl": "https://codeberg.org/celenity/Dove",
+      "checkedAt": "2026-12-19T09:46:18.888Z"
+    },
+    "bv_dd577100aa09": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 387,
+      "finalUrl": "https://github.com/besuper/TwitchNoSub",
+      "checkedAt": "2026-12-19T09:46:20.504Z"
+    },
+    "bv_815764976e9c": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 122,
+      "finalUrl": "https://excalidraw.com/",
+      "checkedAt": "2026-12-19T09:46:20.844Z"
+    },
+    "bv_f7da3f974abc": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 505,
+      "finalUrl": "https://github.com/Evan-Wildenhain/CTRL-F-VIDEO",
+      "checkedAt": "2026-12-19T09:46:20.489Z"
+    },
+    "bv_0b053573e4ac": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 423,
+      "finalUrl": "https://github.com/papis/papis",
+      "checkedAt": "2026-12-19T09:46:20.581Z"
+    },
+    "bv_eb4ae5306f80": {
+      "ok": null,
+      "status": "bot-gated",
+      "httpStatus": 403,
+      "latencyMs": 50,
+      "checkedAt": "2026-12-19T09:46:20.966Z"
+    },
+    "bv_29e22fe467be": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 401,
+      "finalUrl": "https://github.com/fishjar/kiss-translator/blob/dev/README.en.md",
+      "checkedAt": "2026-12-19T09:46:20.713Z"
+    },
+    "bv_6af84a254bbe": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 484,
+      "finalUrl": "https://github.com/FilipePS/Traduzir-paginas-web",
+      "checkedAt": "2026-12-19T09:46:20.701Z"
+    },
+    "bv_be8026b0a205": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 660,
+      "finalUrl": "https://github.com/Fedihosting-Foundation-Forks/awesome-lemmy-instances",
+      "checkedAt": "2026-12-19T09:46:20.529Z"
+    },
+    "bv_75f460d70dc0": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 409,
+      "finalUrl": "https://github.com/translate-tools/linguist",
+      "checkedAt": "2026-12-19T09:46:20.839Z"
+    },
+    "bv_43f0a4bc3ef4": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 700,
+      "finalUrl": "https://github.com/clusterzx/paperless-ai/",
+      "checkedAt": "2026-12-19T09:46:20.561Z"
+    },
+    "bv_6f476949550e": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 113,
+      "finalUrl": "https://howlongtobeat.com/",
+      "checkedAt": "2026-12-19T09:46:21.185Z"
+    },
+    "bv_73097f8350d0": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 368,
+      "finalUrl": "https://www.1001fonts.com/",
+      "checkedAt": "2026-12-19T09:46:21.004Z"
+    },
+    "bv_7c752fed05c6": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 276,
+      "finalUrl": "https://gist.github.com/Overimagine1/9f32e11b4c770fcd33374ad936a57d90",
+      "checkedAt": "2026-12-19T09:46:21.110Z"
+    },
+    "bv_a2cef6928d81": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 451,
+      "finalUrl": "https://www.dafont.com/",
+      "checkedAt": "2026-12-19T09:46:20.994Z"
+    },
+    "bv_d7c79d500902": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 609,
+      "finalUrl": "https://github.com/evbacher/gd2md-html",
+      "checkedAt": "2026-12-19T09:46:20.891Z"
+    },
+    "bv_4ea89d6ae175": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 541,
+      "finalUrl": "https://github.com/SerCeMan/fontogen",
+      "checkedAt": "2026-12-19T09:46:21.114Z"
+    },
+    "bv_5380aacfeb70": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 781,
+      "finalUrl": "https://gist.github.com/eylenburg/38e5da371b7fedc0662198efc66be57b",
+      "checkedAt": "2026-12-19T09:46:20.883Z"
+    },
+    "bv_3dfad8801cb5": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 425,
+      "finalUrl": "https://github.com/Blinue/Magpie",
+      "checkedAt": "2026-12-19T09:46:21.261Z"
+    },
+    "bv_821d1fe8f6cd": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 410,
+      "finalUrl": "https://github.com/schmaldeo/DS4Windows",
+      "checkedAt": "2026-12-19T09:46:21.298Z"
+    },
+    "bv_641fa2621250": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 2853,
+      "finalUrl": "https://codeberg.org/gongchandang49/bypass-all-shortlinks-debloated",
+      "checkedAt": "2026-12-19T09:46:18.861Z"
+    },
+    "bv_d5a0776d3c76": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 585,
+      "finalUrl": "https://github.com/optiscaler/OptiScaler",
+      "checkedAt": "2026-12-19T09:46:21.189Z"
+    },
+    "bv_bd8774de8d11": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 411,
+      "finalUrl": "https://github.com/hbashton/DS4Windows",
+      "checkedAt": "2026-12-19T09:46:21.372Z"
+    },
+    "bv_6560d18356ae": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 403,
+      "finalUrl": "https://github.com/AntiMicroX/antimicroX",
+      "checkedAt": "2026-12-19T09:46:21.386Z"
+    },
+    "bv_632266ecf28b": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 574,
+      "finalUrl": "https://github.com/Optiscaler-Client/Optiscaler-Client",
+      "checkedAt": "2026-12-19T09:46:21.248Z"
+    },
+    "bv_10acb080c939": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 388,
+      "finalUrl": "https://github.com/Paliverse/DualSenseX",
+      "checkedAt": "2026-12-19T09:46:21.445Z"
+    },
+    "bv_a498eef022ca": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 183,
+      "finalUrl": "https://opencritic.com/",
+      "checkedAt": "2026-12-19T09:46:21.664Z"
+    },
+    "bv_496a09cfba30": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 368,
+      "finalUrl": "https://github.com/WujekFoliarz/DualSenseY-v2",
+      "checkedAt": "2026-12-19T09:46:21.500Z"
+    },
+    "bv_08c1b552dbd7": {
+      "ok": null,
+      "status": "bot-gated",
+      "httpStatus": 403,
+      "latencyMs": 122,
+      "checkedAt": "2026-12-19T09:46:21.686Z"
+    },
+    "bv_b5b0155293f8": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 130,
+      "finalUrl": "https://plutonium.pw/",
+      "checkedAt": "2026-12-19T09:46:21.833Z"
+    },
+    "bv_e26565240ce8": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 278,
+      "finalUrl": "https://minireview.io/",
+      "checkedAt": "2026-12-19T09:46:21.708Z"
+    },
+    "bv_61780a5933cc": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 260,
+      "finalUrl": "https://hacks.guide/",
+      "checkedAt": "2026-12-19T09:46:21.847Z"
+    },
+    "bv_02ec673e7bcc": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 474,
+      "finalUrl": "https://github.com/TCNOco/TcNo-Acc-Switcher",
+      "checkedAt": "2026-12-19T09:46:21.714Z"
+    },
+    "bv_e036c2c7c80c": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 431,
+      "finalUrl": "https://github.com/Detanup01/gbe_fork",
+      "checkedAt": "2026-12-19T09:46:21.774Z"
+    },
+    "bv_8ffa928cfcaf": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 564,
+      "finalUrl": "https://github.com/Denellyne/PCXSense",
+      "checkedAt": "2026-12-19T09:46:21.655Z"
+    },
+    "bv_ee09158cc7fe": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 458,
+      "finalUrl": "https://github.com/noitavo/WorkshopDL",
+      "checkedAt": "2026-12-19T09:46:21.789Z"
+    },
+    "bv_5a0977fe75ca": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 435,
+      "finalUrl": "https://github.com/SplitScreen-Me/splitscreenme-nucleus",
+      "checkedAt": "2026-12-19T09:46:21.822Z"
+    },
+    "bv_033076947517": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 80,
+      "finalUrl": "https://nightlight.gg/",
+      "checkedAt": "2026-12-19T09:46:22.188Z"
+    },
+    "bv_87b0a7994a72": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 541,
+      "finalUrl": "https://github.com/YouHaveTrouble/minecraft-optimization",
+      "checkedAt": "2026-12-19T09:46:21.868Z"
+    },
+    "bv_cc197aab6112": {
+      "ok": null,
+      "status": "bot-gated",
+      "httpStatus": 401,
+      "latencyMs": 653,
+      "checkedAt": "2026-12-19T09:46:21.783Z"
+    },
+    "bv_9a3af9a199b9": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 479,
+      "finalUrl": "https://github.com/SpectrumQT/XXMI-Launcher",
+      "checkedAt": "2026-12-19T09:46:21.986Z"
+    },
+    "bv_11cdb0b77971": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 396,
+      "finalUrl": "https://github.com/TeamWheelWizard/WheelWizard/",
+      "checkedAt": "2026-12-19T09:46:22.107Z"
+    },
+    "bv_0e5d97c3374b": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 607,
+      "finalUrl": "https://github.com/Noctilune/ShatteredPrism",
+      "checkedAt": "2026-12-19T09:46:21.963Z"
+    },
+    "bv_1137a8798b37": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 424,
+      "finalUrl": "https://github.com/ryzendew/Linux-Affinity-Installer",
+      "checkedAt": "2026-12-19T09:46:22.205Z"
+    },
+    "bv_501a8b8f944c": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 399,
+      "finalUrl": "https://github.com/danielgatis/rembg",
+      "checkedAt": "2026-12-19T09:46:22.257Z"
+    },
+    "bv_41cf8399fb17": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 468,
+      "finalUrl": "https://github.com/Diolinux/PhotoGIMP",
+      "checkedAt": "2026-12-19T09:46:22.219Z"
+    },
+    "bv_93916370bf18": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 472,
+      "finalUrl": "https://github.com/bootchk/resynthesizer",
+      "checkedAt": "2026-12-19T09:46:22.247Z"
+    },
+    "bv_4bc8d5fdfba9": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 391,
+      "finalUrl": "https://github.com/AAndyProgram/SCrawler",
+      "checkedAt": "2026-12-19T09:46:22.339Z"
+    },
+    "bv_5b989d74964f": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 392,
+      "finalUrl": "https://github.com/dessant/search-by-image",
+      "checkedAt": "2026-12-19T09:46:22.409Z"
+    },
+    "bv_cae86a3aba71": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 922,
+      "finalUrl": "https://pineconemc.ru/",
+      "checkedAt": "2026-12-19T09:46:21.958Z"
+    },
+    "bv_535355b55ec6": {
+      "ok": true,
+      "status": "up",
+      "httpStatus": 200,
+      "latencyMs": 455,
+      "finalUrl": "https://github.com/Decimation/SmartImage",
+      "checkedAt": "2026-12-19T09:46:22.436Z"
+    },
+    "bv_f64828381c27": {
+      "ok": null,
+      "status": "unreachable",
+      "reason": "timeout",
+      "httpStatus": null,
+      "latencyMs": null,
+      "checkedAt": "2026-12-19T09:46:18.684Z"
     }
   }
 }
