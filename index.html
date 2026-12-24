@@ -2444,7 +2444,7 @@ function renderRails(){
   const shown = getDiscoveryItems(discMode);
   const d = DROPS.slice(0,14);
   $('#picksRail').innerHTML = shown.map(b=>cardHTML(b)).join('');
-  $('#dropsRail').innerHTML = d.map(b=>cardHTML(b)).join('');
+  if ($('#dropsRail')) $('#dropsRail').innerHTML = d.map(b=>cardHTML(b)).join('');
 }
 
 /* ---- render topic sections ---- */
