@@ -206,6 +206,21 @@ export async function runAutoUpdate({
       ? { evaluatedCount: 0, totalTracked: 0 }
       : await runAiEvaluations(bookmarks, DATA_DIR);
 
+    // Streaming quality gate: keep FMHY-starred/superstar, curated additions, or verified high-quality unstarred sites
+    const healthMap = readJson(HEALTH_PATH, {});
+    const aiMap = readJson(path.join(DATA_DIR, 'ai-evaluations.json'), {});
+    const HQ_STREAMING_RE = /\b(4k|hdr|1080p|uhd|ad-free|no ads|no sign-?up|open source)\b/i;
+    bookmarks = bookmarks.filter(b => {
+      if (b.topic !== 'streaming') return true;
+      if (b.fmhyRecommended || b.fmhySuperstar || b.source === 'curated') return true;
+      const h = healthMap[b.id];
+      if (h && h.status === 'down') return false;
+      const ai = aiMap[b.id];
+      if (ai && typeof ai.contentQuality === 'number' && ai.contentQuality >= 70 && !ai.isGimmick) return true;
+      const text = `${b.tweetHook || ''} ${(b.tags || []).join(' ')}`;
+      return HQ_STREAMING_RE.test(text);
+    });
+
     let logoVerifiedCount = 0;
     if (!skipNetwork) {
       const sampleHosts = Array.from(new Set(

@@ -14,7 +14,7 @@ export const FMHY_PAGES = [
   { id: 'video', doc: 'video.md', title: 'Movies / TV / Anime', path: '/video', group: 'Wiki', topic: 'streaming' },
   { id: 'audio', doc: 'audio.md', title: 'Music / Podcasts / Radio', path: '/audio', group: 'Wiki', topic: 'audio' },
   { id: 'gaming', doc: 'gaming.md', title: 'Gaming / Emulation', path: '/gaming', group: 'Wiki', topic: 'gaming' },
-  { id: 'reading', doc: 'reading.md', title: 'Books / Comics / Manga', path: '/reading', group: 'Wiki', topic: 'reading' },
+  { id: 'reading', doc: 'reading.md', title: 'Books / Comics / Manga', path: '/reading', group: 'Wiki', topic: 'learning' },
   { id: 'downloading', doc: 'downloading.md', title: 'Downloading', path: '/downloading', group: 'Wiki', topic: 'utilities' },
   { id: 'torrenting', doc: 'torrenting.md', title: 'Torrenting', path: '/torrenting', group: 'Wiki', topic: 'streaming' },
   { id: 'educational', doc: 'educational.md', title: 'Educational', path: '/educational', group: 'Wiki', topic: 'learning' },
@@ -58,7 +58,7 @@ export const TOPIC_SUBSECTIONS = {
   utilities: ['Downloading', 'Android / iOS', 'Linux / macOS', 'System Tools', 'File Tools'],
   privacy: ['Adblocking', 'Privacy / Security', 'Antivirus', 'VPN', 'Open Source Intelligence'],
   learning: ['Ebooks', 'Courses', 'Science / Math', 'Language Learning', 'Learning Sites'],
-  reading: ['Books', 'Comics', 'Manga', 'Audiobooks', 'Light Novels'],
+  reading: ['Manga', 'Comics', 'Manhwa', 'Novels'],
   audio: ['Audio Streaming', 'Radio Streaming', 'Audio Ripping', 'Audio Torrenting', 'Audio Tools'],
   money: ['Career', 'Shopping', 'Free Stuff', 'Markets & Macro Data'],
   gems: ['Useful Sites', 'Fun Sites', 'Non-English', 'Social Media Tools', 'Food & Lifestyle'],
@@ -150,12 +150,11 @@ export function mapSectionToTopic(section = '', subSection = '', docHint = '') {
   if (doc === 'video' || doc === 'video-tools' || doc === 'torrenting') return 'streaming';
   if (doc === 'audio') return 'audio';
   if (doc === 'gaming' || doc === 'gaming-tools') return 'gaming';
-  if (doc === 'reading') return 'reading';
-  if (doc === 'educational') return 'learning';
+  if (doc === 'reading' || doc === 'educational') return 'learning';
   if (doc === 'downloading' || doc === 'mobile' || doc === 'linux-macos' || doc === 'system-tools' || doc === 'file-tools' || doc === 'storage') {
     if (/android streaming|ios streaming|android torrenting/.test(s)) return 'streaming';
     if (/android audio|ios audio/.test(s)) return 'audio';
-    if (/android reading|ios reading/.test(s)) return 'reading';
+    if (/android reading|ios reading/.test(s)) return 'learning';
     return 'utilities';
   }
   if (doc === 'developer-tools') return 'dev';
@@ -175,8 +174,7 @@ export function mapSectionToTopic(section = '', subSection = '', docHint = '') {
   if (/(developer|\bdev\b|web dev|programming|\bide\b|code editor|hosting|dynamic dns|game dev|cybersecurity tools)/.test(s)) return 'dev';
   if (/(design|image editing|image creation|3d models|font|photography|icon|ui\/ux)/.test(s)) return 'design';
   if (/(gaming|game |emulation|\broms?\b|steam|epic|minecraft|homebrew|puzzle games|tabletop|browser games)/.test(s)) return 'gaming';
-  if (/(ebook|reading|comic|manga|audiobook|light novel|manhwa)/.test(s)) return 'reading';
-  if (/(documentar|courses|learning|science|math|space|aerospace|history|humanities|language learning|exam prep|educational)/.test(s)) return 'learning';
+  if (/(ebook|reading|documentar|courses|learning|science|math|space|aerospace|history|humanities|language learning|exam prep|educational)/.test(s)) return 'learning';
   if (/(money|finance|career|shopping|saas|market|stock|salary|free stuff)/.test(s)) return 'money';
   if (/(file tools|pdf|file transfer|file host|system tools|hardware|windows iso|text tools|linux|\bmac\b|android|\bios\b|browser tools|email tools)/.test(s)) return 'utilities';
   return 'gems';

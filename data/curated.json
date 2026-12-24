@@ -1,5 +1,806 @@
 [
   {
+    "id": "bv_manhwa_01",
+    "name": "WEBTOON",
+    "url": "https://www.webtoons.com/",
+    "topic": "reading",
+    "section": "Manhwa",
+    "sub": "Manhwa",
+    "fmhyPage": "reading",
+    "tweetHook": "Official free webtoon and manhwa platform with daily releases.",
+    "tags": [
+      "Manhwa",
+      "Official",
+      "Free"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manhwa_02",
+    "name": "Tapas",
+    "url": "https://tapas.io/",
+    "topic": "reading",
+    "section": "Manhwa",
+    "sub": "Manhwa",
+    "fmhyPage": "reading",
+    "tweetHook": "Official webcomics and manhwa platform with free-to-read series.",
+    "tags": [
+      "Manhwa",
+      "Official"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manhwa_03",
+    "name": "Bato.to",
+    "url": "https://bato.to/",
+    "topic": "reading",
+    "section": "Manhwa",
+    "sub": "Manhwa",
+    "fmhyPage": "reading",
+    "tweetHook": "Large community-driven manhwa, manhua, and webtoon reader.",
+    "tags": [
+      "Manhwa",
+      "Free"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manhwa_04",
+    "name": "Flame Comics",
+    "url": "https://flamecomics.xyz/",
+    "topic": "reading",
+    "section": "Manhwa",
+    "sub": "Manhwa",
+    "fmhyPage": "reading",
+    "tweetHook": "Clean, high-quality manhwa and webtoon scanlation reader.",
+    "tags": [
+      "Manhwa",
+      "Free"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manhwa_05",
+    "name": "Reaper Scans",
+    "url": "https://reaperscans.com/",
+    "topic": "reading",
+    "section": "Manhwa",
+    "sub": "Manhwa",
+    "fmhyPage": "reading",
+    "tweetHook": "Popular manhwa and web novel translation group.",
+    "tags": [
+      "Manhwa",
+      "Free"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manhwa_06",
+    "name": "Rizz Fables",
+    "url": "https://rizzfables.com/",
+    "topic": "reading",
+    "section": "Manhwa",
+    "sub": "Manhwa",
+    "fmhyPage": "reading",
+    "tweetHook": "Fast-updating manhwa and action webtoon reader.",
+    "tags": [
+      "Manhwa",
+      "Free"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manhwa_07",
+    "name": "Hive Toons",
+    "url": "https://hivetoons.org/",
+    "topic": "reading",
+    "section": "Manhwa",
+    "sub": "Manhwa",
+    "fmhyPage": "reading",
+    "tweetHook": "Clean manhwa reader with high-resolution chapters.",
+    "tags": [
+      "Manhwa",
+      "Free"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_novels_01",
+    "name": "Royal Road",
+    "url": "https://www.royalroad.com/",
+    "topic": "reading",
+    "section": "Novels",
+    "sub": "Novels",
+    "fmhyPage": "reading",
+    "tweetHook": "Premier free web novel platform for fantasy, litRPG, and sci-fi.",
+    "tags": [
+      "Novels",
+      "Free"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_novels_02",
+    "name": "Wuxiaworld",
+    "url": "https://www.wuxiaworld.com/",
+    "topic": "reading",
+    "section": "Novels",
+    "sub": "Novels",
+    "fmhyPage": "reading",
+    "tweetHook": "Established translated Chinese and Korean web novel platform.",
+    "tags": [
+      "Novels",
+      "Translated"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_novels_03",
+    "name": "NovelUpdates",
+    "url": "https://www.novelupdates.com/",
+    "topic": "reading",
+    "section": "Novels",
+    "sub": "Novels",
+    "fmhyPage": "reading",
+    "tweetHook": "Essential directory and tracker for translated Asian web novels.",
+    "tags": [
+      "Novels",
+      "Tracker"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_novels_04",
+    "name": "NovelBin",
+    "url": "https://novelbin.com/",
+    "topic": "reading",
+    "section": "Novels",
+    "sub": "Novels",
+    "fmhyPage": "reading",
+    "tweetHook": "Clean, fast free light novel and web novel reader.",
+    "tags": [
+      "Novels",
+      "Free"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_novels_05",
+    "name": "Light Novel World",
+    "url": "https://www.lightnovelworld.co/",
+    "topic": "reading",
+    "section": "Novels",
+    "sub": "Novels",
+    "fmhyPage": "reading",
+    "tweetHook": "Large free light novel and web novel library with dark mode.",
+    "tags": [
+      "Novels",
+      "Free"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_novels_06",
+    "name": "NovelBuddy",
+    "url": "https://novelbuddy.com/",
+    "topic": "reading",
+    "section": "Novels",
+    "sub": "Novels",
+    "fmhyPage": "reading",
+    "tweetHook": "Free web novel aggregator with clean reading layout.",
+    "tags": [
+      "Novels",
+      "Free"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_novels_07",
+    "name": "Ranobes",
+    "url": "https://ranobes.net/",
+    "topic": "reading",
+    "section": "Novels",
+    "sub": "Novels",
+    "fmhyPage": "reading",
+    "tweetHook": "Well-organized light novel and web novel reader.",
+    "tags": [
+      "Novels",
+      "Free"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_novels_08",
+    "name": "Scribble Hub",
+    "url": "https://www.scribblehub.com/",
+    "topic": "reading",
+    "section": "Novels",
+    "sub": "Novels",
+    "fmhyPage": "reading",
+    "tweetHook": "Original web fiction and light novel community platform.",
+    "tags": [
+      "Novels",
+      "Free"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_01",
+    "name": "MangaBall",
+    "url": "https://mangaball.net",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Trusted manga reader and library.",
+    "tags": [
+      "Manga",
+      "Trusted"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_02",
+    "name": "ATSUMARU",
+    "url": "https://atsu.moe",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Trusted manga reader and library.",
+    "tags": [
+      "Manga",
+      "Trusted"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_03",
+    "name": "ONISAGA",
+    "url": "https://onisaga.com",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Trusted manga reader and library.",
+    "tags": [
+      "Manga",
+      "Trusted"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_04",
+    "name": "Kagane",
+    "url": "https://kagane.org",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_05",
+    "name": "AquaManga",
+    "url": "https://aquareader.org",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_06",
+    "name": "ComicK",
+    "url": "https://comick.dev",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_07",
+    "name": "COMIX",
+    "url": "https://comix.to",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_08",
+    "name": "MangaDotNet",
+    "url": "https://mangadot.net",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_09",
+    "name": "MangaBuddy",
+    "url": "https://mangabuddy1.co.uk",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_10",
+    "name": "QToon",
+    "url": "https://qtoon.org",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_11",
+    "name": "SPECTER SCANS",
+    "url": "https://specterscans.com",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_12",
+    "name": "Mangago",
+    "url": "https://mangago.me",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_13",
+    "name": "MangaFire.to",
+    "url": "https://mangafire.to",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_14",
+    "name": "ALL MANGA",
+    "url": "https://allmanga.to",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_15",
+    "name": "MangaKakalot",
+    "url": "https://mangagoku.com",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_16",
+    "name": "Asura Scans",
+    "url": "https://asurascans.com",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_17",
+    "name": "BATCAVE.BIZ",
+    "url": "https://batcave.biz",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_18",
+    "name": "READ COMIC ONLINE",
+    "url": "https://readcomiconline.ru",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_19",
+    "name": "MangaHub",
+    "url": "https://mangahub.io",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_20",
+    "name": "WEEB CENTRAL",
+    "url": "https://weebcentral.com",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_21",
+    "name": "Manga Katana",
+    "url": "https://mangakatana.com",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_22",
+    "name": "AnimeZ",
+    "url": "https://mgread.io",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_23",
+    "name": "MangaXO",
+    "url": "https://mangaxo.com",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_24",
+    "name": "KING OF SHOJO",
+    "url": "https://kingofshojo.com",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_manga_25",
+    "name": "MangaK",
+    "url": "https://mangak.io",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Manga reader and library.",
+    "tags": [
+      "Manga"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_comics_01",
+    "name": "Comic Vault",
+    "url": "https://comic-vault.surge.sh/",
+    "topic": "reading",
+    "section": "Comics",
+    "sub": "Comics",
+    "fmhyPage": "reading",
+    "tweetHook": "Curated comic book reader and vault.",
+    "tags": [
+      "Comics",
+      "Free"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_comics_02",
+    "name": "DC Comics",
+    "url": "https://www.dc.com/comics",
+    "topic": "reading",
+    "section": "Comics",
+    "sub": "Comics",
+    "fmhyPage": "reading",
+    "tweetHook": "Official DC Comics catalog, issues, and series.",
+    "tags": [
+      "Comics",
+      "Official",
+      "DC"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_comics_03",
+    "name": "DC Universe Infinite",
+    "url": "https://www.dcuniverseinfinite.com/",
+    "topic": "reading",
+    "section": "Comics",
+    "sub": "Comics",
+    "fmhyPage": "reading",
+    "tweetHook": "Official DC digital comic subscription library.",
+    "tags": [
+      "Comics",
+      "Official",
+      "DC"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_comics_04",
+    "name": "Batman (DC Official)",
+    "url": "https://www.dc.com/characters/batman",
+    "topic": "reading",
+    "section": "Comics",
+    "sub": "Comics",
+    "fmhyPage": "reading",
+    "tweetHook": "Official DC Batman comics, character hub, and releases.",
+    "tags": [
+      "Comics",
+      "Official",
+      "Batman",
+      "DC"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_comics_05",
+    "name": "Marvel Comics",
+    "url": "https://www.marvel.com/comics",
+    "topic": "reading",
+    "section": "Comics",
+    "sub": "Comics",
+    "fmhyPage": "reading",
+    "tweetHook": "Official Marvel Comics catalog and release calendar.",
+    "tags": [
+      "Comics",
+      "Official",
+      "Marvel"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_comics_06",
+    "name": "Marvel Unlimited",
+    "url": "https://www.marvel.com/unlimited",
+    "topic": "reading",
+    "section": "Comics",
+    "sub": "Comics",
+    "fmhyPage": "reading",
+    "tweetHook": "Official Marvel digital comic subscription library.",
+    "tags": [
+      "Comics",
+      "Official",
+      "Marvel"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_comics_07",
+    "name": "Image Comics",
+    "url": "https://imagecomics.com/comics",
+    "topic": "reading",
+    "section": "Comics",
+    "sub": "Comics",
+    "fmhyPage": "reading",
+    "tweetHook": "Official Image Comics catalog and creator-owned series.",
+    "tags": [
+      "Comics",
+      "Official"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_comics_08",
+    "name": "Dark Horse Comics",
+    "url": "https://www.darkhorse.com/Comics",
+    "topic": "reading",
+    "section": "Comics",
+    "sub": "Comics",
+    "fmhyPage": "reading",
+    "tweetHook": "Official Dark Horse Comics catalog and digital issues.",
+    "tags": [
+      "Comics",
+      "Official"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
     "id": "bv_watched_cx_01",
     "name": "watched",
     "url": "https://watched.cx/home",

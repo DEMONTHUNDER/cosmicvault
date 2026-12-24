@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Safety — Eight Golden Rules · Cosmic Vault</title>
+<meta name="description" content="Essential safety practices for browsing open-web tools and downloads without getting burned.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0b'/%3E%3Ccircle cx='32' cy='32' r='20' fill='none' stroke='%23ffffff' stroke-width='2.5'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23ffffff'/%3E%3C/svg%3E">
+<style>
+  :root{--bg:#060606;--surface:#0f0f0f;--border:#242424;--text:#f4f4f5;--muted:#a1a1aa;--accent:#ffffff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.6}
+  .wrap{max-width:980px;margin:0 auto;padding:32px 20px 72px}
+  .topbar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:24px;border-bottom:1px solid var(--border);margin-bottom:36px}
+  .brand{color:var(--text);text-decoration:none;font-weight:700;font-size:15px;letter-spacing:-.01em}
+  .brand span{display:block;font-size:11px;font-weight:500;color:var(--muted);letter-spacing:.08em}
+  .back-btn{display:inline-flex;align-items:center;gap:8px;padding:9px 16px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--text);text-decoration:none;font-size:13px;font-weight:500;transition:border-color .15s,background .15s}
+  .back-btn:hover{border-color:#52525b;background:#18181b}
+  .kicker{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+  h1{margin:8px 0 10px;font-size:clamp(26px,4vw,38px);letter-spacing:-.03em;line-height:1.15}
+  .lead{margin:0 0 32px;color:var(--muted);max-width:66ch;font-size:15px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+  .rule{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:10px}
+  .rule h2{margin:0;font-size:16px;font-weight:600;display:flex;align-items:center;gap:10px}
+  .num{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;padding:3px 7px;border-radius:6px;background:#18181b;border:1px solid var(--border);color:var(--muted)}
+  .rule p{margin:0;font-size:13.5px;color:#d4d4d8}
+  .rec{margin-top:auto;padding-top:10px;border-top:1px dashed var(--border);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:11px;color:var(--muted)}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="/">Cosmic Vault<span>BY COSMICKOTEI</span></a>
+      <a class="back-btn" href="/">← Back to Vault</a>
+    </header>
+    <div class="kicker">FIELD MANUAL · № 01–08</div>
+    <h1>Web Safety — Eight Golden Rules</h1>
+    <p class="lead">Essential safety practices for browsing open-web tools and downloads without getting burned.</p>
+    <div class="grid">
+      <article class="rule">
+        <h2><span class="num">01</span>Run a real adblocker</h2>
+        <p>Use <b>uBlock Origin</b> (the full version, not Lite) — one blocker only, extras conflict. On Android use AdGuard or Morphe; on iOS, Brave or wBlock with Safari.</p>
+        <div class="rec">RECOMMENDED: uBlock Origin / AdGuard</div>
+      </article>
+      <article class="rule">
+        <h2><span class="num">02</span>Spot fake download buttons</h2>
+        <p>Fake buttons are big, bright and shout <b>“Download Now.”</b> Real ones are small and quiet — and the download happens on the page itself, never via a popup or redirect.</p>
+        <div class="rec">TIP: Hover links to preview target URL</div>
+      </article>
+      <article class="rule">
+        <h2><span class="num">03</span>Scan before you run</h2>
+        <p>Not sure about a file? Check it on <b>VirusTotal</b>, then run it in a sandbox like Triage. If you stick to trusted sites, Defender plus an occasional Malwarebytes sweep is enough.</p>
+        <div class="rec">RECOMMENDED: VirusTotal (70+ engines)</div>
+      </article>
+      <article class="rule">
+        <h2><span class="num">04</span>Guard your credentials</h2>
+        <p>Never use your real email or password on a site you don't trust. <b>Unique passwords everywhere</b>, plus email aliases as a buffer layer.</p>
+        <div class="rec">RECOMMENDED: Bitwarden + SimpleLogin</div>
+      </article>
+      <article class="rule">
+        <h2><span class="num">05</span>Keep private files off the cloud</h2>
+        <p>Don't upload sensitive documents to random web converters or cloud drives. Prefer local open-source tools or peer-to-peer transfers like <b>LocalSend</b>.</p>
+        <div class="rec">RECOMMENDED: LocalSend / Cryptomator</div>
+      </article>
+      <article class="rule">
+        <h2><span class="num">06</span>Verify file extensions</h2>
+        <p>Enable file extensions in your OS. A movie or PDF should never end in <code>.exe</code>, <code>.scr</code>, <code>.bat</code>, or <code>.lnk</code>.</p>
+        <div class="rec">TIP: Always check the real extension</div>
+      </article>
+      <article class="rule">
+        <h2><span class="num">07</span>Use a hardened browser</h2>
+        <p>Keep your browser updated, disable unnecessary third-party cookies, and use HTTPS-Only mode so plain HTTP connections are blocked or upgraded.</p>
+        <div class="rec">RECOMMENDED: Firefox + uBlock / Brave</div>
+      </article>
+      <article class="rule">
+        <h2><span class="num">08</span>Stick to vetted directories</h2>
+        <p>Random search engine results are full of SEO-hijacked clones. Bookmark trusted directories and verify domains before downloading or signing in.</p>
+        <div class="rec">TIP: Bookmark verified domains</div>
+      </article>
+    </div>
+  </div>
+</body>
+</html>
