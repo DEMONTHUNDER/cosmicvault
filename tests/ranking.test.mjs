@@ -10,9 +10,9 @@ test('priority weights enforce exact 9-criterion descending hierarchy', () => {
   const w = DEFAULT_RANKING_CONFIG.weights;
   const order = [
     w.contentQuality,
-    w.popularityTraffic,
     w.features,
     w.reliability,
+    w.popularityTraffic,
     w.safetyTrust,
     w.freeValue,
     w.performanceSpeed,

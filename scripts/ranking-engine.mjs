@@ -2,16 +2,16 @@ import { validateAndCanonUrl, cleanText } from './fmhy-core.mjs';
 
 /**
  * Exact 9-criterion priority weights in strictly descending order:
- * 1. Content Quality (2800) > 2. Popularity/Traffic (1400) > 3. Features (700)
- * > 4. Reliability (360) > 5. Safety/Trust (200) > 6. Value/Free (110)
+ * 1. Content Quality (2800) > 2. Features (1400) > 3. Reliability (700)
+ * > 4. Popularity/Traffic (360) > 5. Safety/Trust (200) > 6. Value/Free (110)
  * > 7. Performance (60) > 8. Uniqueness (32) > 9. UX (16).
  */
 export const DEFAULT_RANKING_CONFIG = {
   weights: {
     contentQuality: 2800,
-    popularityTraffic: 1400,
-    features: 700,
-    reliability: 360,
+    features: 1400,
+    reliability: 700,
+    popularityTraffic: 360,
     safetyTrust: 200,
     freeValue: 110,
     performanceSpeed: 60,
@@ -458,9 +458,9 @@ export function buildCuratedLayer(bookmarks, {
     generatedAt: nowIso,
     criteriaOrder: [
       'contentQuality',
-      'popularityTraffic',
       'features',
       'reliability',
+      'popularityTraffic',
       'safetyTrust',
       'freeValue',
       'performanceSpeed',

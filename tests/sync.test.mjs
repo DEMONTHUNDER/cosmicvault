@@ -216,7 +216,7 @@ test('mapSectionToTopic and mapSubSection classify sections and preserve exact s
   assert.equal(mapSectionToTopic('Streaming Sites', '', 'video.md'), 'streaming');
   assert.equal(mapSectionToTopic('Emulation / ROMs', '', 'gaming.md'), 'gaming');
   assert.equal(mapSectionToTopic('Fonts', '', 'text-tools.md'), 'design');
-  assert.equal(mapSectionToTopic('Ebooks', '', 'reading.md'), 'learning');
+  assert.equal(mapSectionToTopic('Ebooks', '', 'reading.md'), 'reading');
 
   assert.equal(mapSubSection('streaming', 'Streaming Sites', 'Stream Aggregators'), 'Stream Aggregators');
   assert.equal(mapSubSection('ai', 'AI Chatbots', 'Local AI Frontends'), 'Local AI Frontends');

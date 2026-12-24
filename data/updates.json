@@ -1,962 +1,962 @@
 [
   {
-    "updateId": "upd_1153869f83e3",
-    "resourceId": "bv_a1b469033597",
+    "updateId": "upd_82ce88525fbf",
+    "resourceId": "bv_a087a2cf73f5",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 558ms).",
-    "date": "2026-12-17T11:59:10.171Z",
+    "description": "Verified live (HTTP 200, 616ms).",
+    "date": "2026-12-24T13:43:27.965Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_df354a549fd9",
-    "resourceId": "bv_95a4e9829d50",
+    "updateId": "upd_4212b805b68c",
+    "resourceId": "bv_eb6274966c97",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 549ms).",
-    "date": "2026-12-17T11:59:10.160Z",
+    "description": "Verified live (HTTP 200, 526ms).",
+    "date": "2026-12-24T13:43:27.925Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_2a5ae94aac9c",
-    "resourceId": "bv_369ec408ddcf",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 725ms).",
-    "date": "2026-12-17T11:59:10.147Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_ce8bde01de10",
-    "resourceId": "bv_7d2bbefea8d3",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 595ms).",
-    "date": "2026-12-17T11:59:10.095Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_4edab58bab26",
-    "resourceId": "bv_1952eb9b5782",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 614ms).",
-    "date": "2026-12-17T11:59:10.012Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_2b232ed8147e",
-    "resourceId": "bv_e2a5d3551ab5",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 575ms).",
-    "date": "2026-12-17T11:59:09.931Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_d8d725de9f47",
-    "resourceId": "bv_104d9432e714",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 546ms).",
-    "date": "2026-12-17T11:59:09.846Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_a841c779fc5a",
-    "resourceId": "bv_0aa066fad6e7",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 657ms).",
-    "date": "2026-12-17T11:59:09.845Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_1886c778b35b",
-    "resourceId": "bv_b753b735e3e7",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 557ms).",
-    "date": "2026-12-17T11:59:09.842Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_bd4f2a334f94",
-    "resourceId": "bv_e5c5e6aca856",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 603ms).",
-    "date": "2026-12-17T11:59:09.794Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_adf0f9aa0c87",
-    "resourceId": "bv_3e7e4e59df42",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 496ms).",
-    "date": "2026-12-17T11:59:09.664Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_f37ac20bbc11",
-    "resourceId": "bv_a66874d1e454",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 624ms).",
-    "date": "2026-12-17T11:59:09.628Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_b582e7c82236",
-    "resourceId": "bv_6c2d5e70d8fa",
+    "updateId": "upd_197623fdf88b",
+    "resourceId": "bv_c4df04f484d5",
     "type": "verified",
     "description": "Verified live (HTTP 200, 551ms).",
-    "date": "2026-12-17T11:59:09.618Z",
+    "date": "2026-12-24T13:43:27.885Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_06b0608d25c7",
-    "resourceId": "bv_9a79c430ee2e",
+    "updateId": "upd_0b1d125c10d7",
+    "resourceId": "bv_3f8082450773",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 601ms).",
-    "date": "2026-12-17T11:59:09.494Z",
+    "description": "Verified live (HTTP 200, 545ms).",
+    "date": "2026-12-24T13:43:27.762Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_d0c8fe1df518",
-    "resourceId": "bv_c914f86cc13a",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 578ms).",
-    "date": "2026-12-17T11:59:09.434Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_0a8a12006561",
-    "resourceId": "bv_46f005f47fcb",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 523ms).",
-    "date": "2026-12-17T11:59:09.406Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_986760c438c5",
-    "resourceId": "bv_ae4635744d63",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 746ms).",
-    "date": "2026-12-17T11:59:09.401Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_3980a67c8c75",
-    "resourceId": "bv_a17b1871480e",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 593ms).",
-    "date": "2026-12-17T11:59:09.252Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_cdcc5d0b7019",
-    "resourceId": "bv_4347c8e9967e",
+    "updateId": "upd_ccd6368cb75e",
+    "resourceId": "bv_b2c6e5f0ec86",
     "type": "verified",
     "description": "Verified live (HTTP 200, 606ms).",
-    "date": "2026-12-17T11:59:09.236Z",
+    "date": "2026-12-24T13:43:27.698Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_ec4092400222",
-    "resourceId": "bv_8bbc5f84cfc5",
+    "updateId": "upd_1cc3e3630e9c",
+    "resourceId": "bv_807ab69ae790",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 612ms).",
-    "date": "2026-12-17T11:59:09.233Z",
+    "description": "Verified live (HTTP 200, 341ms).",
+    "date": "2026-12-24T13:43:27.693Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_3f0fc93f0e93",
-    "resourceId": "bv_8ba5fc78cc4c",
+    "updateId": "upd_a2deffea2ce8",
+    "resourceId": "bv_3611507fe0d8",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 570ms).",
-    "date": "2026-12-17T11:59:09.094Z",
+    "description": "Verified live (HTTP 200, 676ms).",
+    "date": "2026-12-24T13:43:27.590Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_9575154cc3a2",
-    "resourceId": "bv_4eaca7c6c933",
+    "updateId": "upd_fa83bae2016a",
+    "resourceId": "bv_a56b240094e7",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 706ms).",
-    "date": "2026-12-17T11:59:09.088Z",
+    "description": "Verified live (HTTP 200, 151ms).",
+    "date": "2026-12-24T13:43:27.542Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_b9b4dd6e5f1f",
-    "resourceId": "bv_435fab2bb814",
+    "updateId": "upd_a6fd98e0f357",
+    "resourceId": "bv_916f5a003820",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 607ms).",
-    "date": "2026-12-17T11:59:09.021Z",
+    "description": "Verified live (HTTP 200, 377ms).",
+    "date": "2026-12-24T13:43:27.508Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_437a6f326a8b",
-    "resourceId": "bv_32ec5081f843",
+    "updateId": "upd_c7e75936d771",
+    "resourceId": "bv_1f946d41293b",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 663ms).",
-    "date": "2026-12-17T11:59:08.954Z",
+    "description": "Verified live (HTTP 200, 645ms).",
+    "date": "2026-12-24T13:43:27.324Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_04e37f6bf065",
-    "resourceId": "bv_1ad77cf62423",
+    "updateId": "upd_b182e8d01054",
+    "resourceId": "bv_3737be2d0f45",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 575ms).",
-    "date": "2026-12-17T11:59:08.919Z",
+    "description": "Verified live (HTTP 200, 699ms).",
+    "date": "2026-12-24T13:43:27.266Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_005e2632f781",
-    "resourceId": "bv_48a20a96f46e",
+    "updateId": "upd_866ed840f022",
+    "resourceId": "bv_344af94eff42",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 542ms).",
-    "date": "2026-12-17T11:59:08.892Z",
+    "description": "Verified live (HTTP 200, 572ms).",
+    "date": "2026-12-24T13:43:27.190Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_40c5330ba916",
-    "resourceId": "bv_7a51aec0c3bb",
+    "updateId": "upd_b8190204ce04",
+    "resourceId": "bv_8ee399a099f4",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 1956ms).",
-    "date": "2026-12-17T11:59:08.744Z",
+    "description": "Verified live (HTTP 200, 879ms).",
+    "date": "2026-12-24T13:43:27.175Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_2a4b46f11905",
-    "resourceId": "bv_eec1f31eaf4d",
+    "updateId": "upd_4329febe3fd6",
+    "resourceId": "bv_59e6668673a5",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 696ms).",
-    "date": "2026-12-17T11:59:08.710Z",
+    "description": "Verified live (HTTP 200, 95ms).",
+    "date": "2026-12-24T13:43:27.171Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_de7616d40732",
-    "resourceId": "bv_afb8a149cdeb",
+    "updateId": "upd_7729a4036e13",
+    "resourceId": "bv_798522e2395a",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 575ms).",
-    "date": "2026-12-17T11:59:08.661Z",
+    "description": "Verified live (HTTP 200, 84ms).",
+    "date": "2026-12-24T13:43:27.106Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_44c40c3cc499",
-    "resourceId": "bv_d3f5cf0cb6c7",
+    "updateId": "upd_f4af14e96cd4",
+    "resourceId": "bv_b1dd088cd662",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 640ms).",
-    "date": "2026-12-17T11:59:08.593Z",
+    "description": "Verified live (HTTP 200, 140ms).",
+    "date": "2026-12-24T13:43:26.966Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_db8f9b24713e",
-    "resourceId": "bv_f83343783328",
+    "updateId": "upd_4c60cf537187",
+    "resourceId": "bv_73280c03c7de",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 546ms).",
-    "date": "2026-12-17T11:59:08.548Z",
+    "description": "Verified live (HTTP 200, 748ms).",
+    "date": "2026-12-24T13:43:26.950Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_98cdebd3a966",
-    "resourceId": "bv_6e297027480c",
+    "updateId": "upd_fd76fb169702",
+    "resourceId": "bv_826421c054c3",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 766ms).",
-    "date": "2026-12-17T11:59:08.485Z",
+    "description": "Verified live (HTTP 200, 96ms).",
+    "date": "2026-12-24T13:43:26.902Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_90fdc6c11859",
-    "resourceId": "bv_a1359f61e18e",
+    "updateId": "upd_528423699eb1",
+    "resourceId": "bv_7d46748dfff5",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 590ms).",
-    "date": "2026-12-17T11:59:08.431Z",
+    "description": "Verified live (HTTP 200, 1027ms).",
+    "date": "2026-12-24T13:43:26.898Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_6d926058878d",
-    "resourceId": "bv_f455ea6a00c5",
+    "updateId": "upd_e4bee079b8a0",
+    "resourceId": "bv_93225eea440a",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 736ms).",
-    "date": "2026-12-17T11:59:08.351Z",
+    "description": "Verified live (HTTP 200, 1545ms).",
+    "date": "2026-12-24T13:43:26.855Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_a0a492ab8857",
-    "resourceId": "bv_d9581b379af6",
+    "updateId": "upd_95f592413477",
+    "resourceId": "bv_186df582435d",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 585ms).",
-    "date": "2026-12-17T11:59:08.334Z",
+    "description": "Verified live (HTTP 200, 656ms).",
+    "date": "2026-12-24T13:43:26.852Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_493bb8c5086e",
-    "resourceId": "bv_c1a3059b6785",
+    "updateId": "upd_c2d95efc582a",
+    "resourceId": "bv_5f1064840b94",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 546ms).",
-    "date": "2026-12-17T11:59:08.164Z",
+    "description": "Verified live (HTTP 200, 323ms).",
+    "date": "2026-12-24T13:43:26.848Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_bdb3ccfb15a2",
-    "resourceId": "bv_9c38242a315b",
+    "updateId": "upd_43dce138d31a",
+    "resourceId": "bv_57c3c2dbfc1a",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 598ms).",
-    "date": "2026-12-17T11:59:08.145Z",
+    "description": "Verified live (HTTP 200, 225ms).",
+    "date": "2026-12-24T13:43:26.725Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_7b55db44e2a6",
-    "resourceId": "bv_57ccb1842f32",
+    "updateId": "upd_87ec09f773e0",
+    "resourceId": "bv_abdeaec34d49",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 525ms).",
-    "date": "2026-12-17T11:59:08.022Z",
+    "description": "Verified live (HTTP 200, 192ms).",
+    "date": "2026-12-24T13:43:26.710Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_a245bd1c509b",
-    "resourceId": "bv_4b1b19042cbb",
+    "updateId": "upd_ab8c9df55eb7",
+    "resourceId": "bv_0244d6d881c5",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 1403ms).",
-    "date": "2026-12-17T11:59:07.998Z",
+    "description": "Verified live (HTTP 200, 1906ms).",
+    "date": "2026-12-24T13:43:26.602Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_4d480c644613",
-    "resourceId": "bv_38dc98a4e408",
+    "updateId": "upd_9b8033c528c7",
+    "resourceId": "bv_d66293283668",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 652ms).",
-    "date": "2026-12-17T11:59:07.940Z",
+    "description": "Verified live (HTTP 200, 201ms).",
+    "date": "2026-12-24T13:43:26.524Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_743aae544e32",
-    "resourceId": "bv_c82d5728e970",
+    "updateId": "upd_4778c6f5cd30",
+    "resourceId": "bv_772908dad87e",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 560ms).",
-    "date": "2026-12-17T11:59:07.871Z",
+    "description": "Verified live (HTTP 200, 1156ms).",
+    "date": "2026-12-24T13:43:26.434Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_4cd70b8146e0",
-    "resourceId": "bv_45176fa4335b",
+    "updateId": "upd_84c805f751e9",
+    "resourceId": "bv_ed7bed3cdeda",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 884ms).",
-    "date": "2026-12-17T11:59:07.777Z",
+    "description": "Verified live (HTTP 200, 165ms).",
+    "date": "2026-12-24T13:43:26.359Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_ac13a08623fc",
-    "resourceId": "bv_14a44d6b40bb",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 1181ms).",
-    "date": "2026-12-17T11:59:07.711Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_36ecb9a3a504",
-    "resourceId": "bv_39d9954f97a4",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 707ms).",
-    "date": "2026-12-17T11:59:07.627Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_834db8f21c18",
-    "resourceId": "bv_1adda174c477",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 588ms).",
-    "date": "2026-12-17T11:59:07.576Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_01e6f1888596",
-    "resourceId": "bv_956c889517bd",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 582ms).",
-    "date": "2026-12-17T11:59:07.440Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_5248b1d3885d",
-    "resourceId": "bv_8f7e0375e55d",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 564ms).",
-    "date": "2026-12-17T11:59:07.434Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_25f42e7e6b62",
-    "resourceId": "bv_1817c79dcb7a",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 544ms).",
-    "date": "2026-12-17T11:59:07.327Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_ba3b083a9f43",
-    "resourceId": "bv_cb38e25969a6",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 635ms).",
-    "date": "2026-12-17T11:59:07.305Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_c0966d583f05",
-    "resourceId": "bv_2cda826a4fa3",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 883ms).",
-    "date": "2026-12-17T11:59:07.262Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_a01a9d60191a",
-    "resourceId": "bv_b22826fdb8f6",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 621ms).",
-    "date": "2026-12-17T11:59:07.090Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_bc59d6c07110",
-    "resourceId": "bv_d07ecab4f633",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 576ms).",
-    "date": "2026-12-17T11:59:07.051Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_fd31c58a280c",
-    "resourceId": "bv_71effb5f4292",
+    "updateId": "upd_43c2bfa78a00",
+    "resourceId": "bv_5288b5c20ec0",
     "type": "verified",
     "description": "Verified live (HTTP 200, 541ms).",
-    "date": "2026-12-17T11:59:07.035Z",
+    "date": "2026-12-24T13:43:26.357Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_b00fcbc48aaa",
-    "resourceId": "bv_8818255fe3e9",
+    "updateId": "upd_ffaa4677db07",
+    "resourceId": "bv_3d5105dbf4f8",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 607ms).",
-    "date": "2026-12-17T11:59:06.833Z",
+    "description": "Verified live (HTTP 200, 305ms).",
+    "date": "2026-12-24T13:43:26.317Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_1914dc933f22",
-    "resourceId": "bv_e52f0d0a0e06",
+    "updateId": "upd_7ddf48c66320",
+    "resourceId": "bv_49786c86cd13",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 550ms).",
-    "date": "2026-12-17T11:59:06.777Z",
+    "description": "Verified live (HTTP 200, 1057ms).",
+    "date": "2026-12-24T13:43:26.267Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_07eb08c104b8",
-    "resourceId": "bv_1a8b238ea552",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 595ms).",
-    "date": "2026-12-17T11:59:06.710Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_c41bc50634d1",
-    "resourceId": "bv_180f37efa851",
+    "updateId": "upd_fef8e8bb4853",
+    "resourceId": "bv_cb74102cc801",
     "type": "verified",
     "description": "Verified live (HTTP 200, 635ms).",
-    "date": "2026-12-17T11:59:06.627Z",
+    "date": "2026-12-24T13:43:26.220Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_1fc904b63570",
-    "resourceId": "bv_7a11e0aa8c6c",
+    "updateId": "upd_831754fa2cbe",
+    "resourceId": "bv_169e5a48b03e",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 569ms).",
-    "date": "2026-12-17T11:59:06.520Z",
+    "description": "Verified live (HTTP 200, 1333ms).",
+    "date": "2026-12-24T13:43:26.209Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_ea89038292cc",
-    "resourceId": "bv_cc2da988648e",
+    "updateId": "upd_73aabd5fe7e8",
+    "resourceId": "bv_8b97b9a45ae8",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 604ms).",
-    "date": "2026-12-17T11:59:06.446Z",
+    "description": "Verified live (HTTP 200, 124ms).",
+    "date": "2026-12-24T13:43:26.143Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_4151db457cc9",
-    "resourceId": "bv_9ee63bb96e27",
+    "updateId": "upd_d6e324a59d82",
+    "resourceId": "bv_eb19cdebf086",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 562ms).",
-    "date": "2026-12-17T11:59:06.271Z",
+    "description": "Verified live (HTTP 200, 143ms).",
+    "date": "2026-12-24T13:43:26.077Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_96a7bbe41ac0",
-    "resourceId": "bv_430221710d28",
+    "updateId": "upd_8bc65fb4eadc",
+    "resourceId": "bv_ceeb49b7b3f8",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 258ms).",
+    "date": "2026-12-24T13:43:26.059Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_69bbce5b5b02",
+    "resourceId": "bv_e9779529ce44",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 450ms).",
+    "date": "2026-12-24T13:43:26.031Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_8d2c544096f2",
+    "resourceId": "bv_f6ab788e2269",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 518ms).",
+    "date": "2026-12-24T13:43:25.841Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_083a081801af",
+    "resourceId": "bv_e193d3ccf27e",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 339ms).",
+    "date": "2026-12-24T13:43:25.804Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_8f2bf8135a78",
+    "resourceId": "bv_22a2e059f6db",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 992ms).",
+    "date": "2026-12-24T13:43:25.718Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_8666064fbe3a",
+    "resourceId": "bv_6f1a6ffa4370",
     "type": "verified",
     "description": "Verified live (HTTP 200, 566ms).",
-    "date": "2026-12-17T11:59:05.954Z",
+    "date": "2026-12-24T13:43:25.643Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_5ac79870aae4",
-    "resourceId": "bv_d71705fa209d",
+    "updateId": "upd_7618a7c452c0",
+    "resourceId": "bv_579574a78cef",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 702ms).",
-    "date": "2026-12-17T11:59:05.925Z",
+    "description": "Verified live (HTTP 200, 950ms).",
+    "date": "2026-12-24T13:43:25.584Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_34e816c0ef63",
-    "resourceId": "bv_f328a9349429",
+    "updateId": "upd_a0dbc12ef8a6",
+    "resourceId": "bv_9e63fe5f74ae",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 800ms).",
-    "date": "2026-12-17T11:59:05.910Z",
+    "description": "Verified live (HTTP 200, 678ms).",
+    "date": "2026-12-24T13:43:25.399Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_d0497b148f4d",
-    "resourceId": "bv_2907ce840ca5",
+    "updateId": "upd_adbc446dbb1f",
+    "resourceId": "bv_0bb9e9774ab1",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 556ms).",
-    "date": "2026-12-17T11:59:05.890Z",
+    "description": "Verified live (HTTP 200, 1057ms).",
+    "date": "2026-12-24T13:43:25.300Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_f2f19c795157",
-    "resourceId": "bv_6867950ba63e",
+    "updateId": "upd_0b68d48844b1",
+    "resourceId": "bv_ce17de225d2f",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 3104ms).",
-    "date": "2026-12-17T11:59:05.850Z",
+    "description": "Verified live (HTTP 200, 440ms).",
+    "date": "2026-12-24T13:43:25.278Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_2553e8fc65e8",
-    "resourceId": "bv_8ebae5518116",
+    "updateId": "upd_dd63dd85995f",
+    "resourceId": "bv_46a55f6829d8",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 548ms).",
-    "date": "2026-12-17T11:59:05.377Z",
+    "description": "Verified live (HTTP 200, 804ms).",
+    "date": "2026-12-24T13:43:25.227Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_5492218815ed",
-    "resourceId": "bv_3b092f313250",
+    "updateId": "upd_8173f53f1147",
+    "resourceId": "bv_961c4f747b7c",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 536ms).",
-    "date": "2026-12-17T11:59:05.374Z",
+    "description": "Verified live (HTTP 200, 308ms).",
+    "date": "2026-12-24T13:43:25.057Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_9cd046187f1c",
-    "resourceId": "bv_3dd10e9611e9",
+    "updateId": "upd_6f8455997a55",
+    "resourceId": "bv_8a8e88fc9847",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 596ms).",
-    "date": "2026-12-17T11:59:05.358Z",
+    "description": "Verified live (HTTP 200, 359ms).",
+    "date": "2026-12-24T13:43:25.040Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_77a6a83aad0b",
-    "resourceId": "bv_beae75ed2b50",
+    "updateId": "upd_837d347c8ab5",
+    "resourceId": "bv_c2d6870f5d7e",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 632ms).",
-    "date": "2026-12-17T11:59:05.258Z",
+    "description": "Verified live (HTTP 200, 656ms).",
+    "date": "2026-12-24T13:43:24.987Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_4740da3c1c21",
-    "resourceId": "bv_a5223b938818",
+    "updateId": "upd_dea34bf04977",
+    "resourceId": "bv_fa76c1750ee0",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 593ms).",
-    "date": "2026-12-17T11:59:05.256Z",
+    "description": "Verified live (HTTP 200, 640ms).",
+    "date": "2026-12-24T13:43:24.944Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_1cf80b9cb4c7",
-    "resourceId": "bv_0ecc5bcf8ab6",
+    "updateId": "upd_6629c6f6caa4",
+    "resourceId": "bv_4ff3a7e80bb8",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 544ms).",
-    "date": "2026-12-17T11:59:04.814Z",
+    "description": "Verified live (HTTP 200, 130ms).",
+    "date": "2026-12-24T13:43:24.910Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_64d5ea416841",
-    "resourceId": "bv_1a853b40c7a8",
+    "updateId": "upd_e4c7907f812f",
+    "resourceId": "bv_6ec9be5c954d",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 589ms).",
-    "date": "2026-12-17T11:59:04.785Z",
+    "description": "Verified live (HTTP 200, 1019ms).",
+    "date": "2026-12-24T13:43:24.822Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_580a8fa41600",
-    "resourceId": "bv_867810cdff37",
+    "updateId": "upd_4d503ac77fbc",
+    "resourceId": "bv_fda3bfc8226f",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 597ms).",
-    "date": "2026-12-17T11:59:04.780Z",
+    "description": "Verified live (HTTP 200, 184ms).",
+    "date": "2026-12-24T13:43:24.760Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_dcc3caf0f2c7",
-    "resourceId": "bv_d7ec1836f9bc",
+    "updateId": "upd_0e214bb265a3",
+    "resourceId": "bv_9b9a7706cc94",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 575ms).",
-    "date": "2026-12-17T11:59:04.683Z",
+    "description": "Verified live (HTTP 200, 95ms).",
+    "date": "2026-12-24T13:43:24.665Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_c0c0f8fe76da",
-    "resourceId": "bv_cb11541ae0ef",
+    "updateId": "upd_fa76cc4d3a82",
+    "resourceId": "bv_8fb7cc9fdb21",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 591ms).",
-    "date": "2026-12-17T11:59:04.664Z",
+    "description": "Verified live (HTTP 200, 188ms).",
+    "date": "2026-12-24T13:43:24.549Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_ba17b66d9559",
-    "resourceId": "bv_a65334b737bb",
+    "updateId": "upd_d0cc03c1fe0b",
+    "resourceId": "bv_48a01bf5cbb9",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 3967ms).",
-    "date": "2026-12-17T11:59:04.518Z",
+    "description": "Verified live (HTTP 200, 241ms).",
+    "date": "2026-12-24T13:43:24.423Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_bfc75a2cb824",
-    "resourceId": "bv_099ec7b2b1ff",
+    "updateId": "upd_e93682dea666",
+    "resourceId": "bv_5b713837d490",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 556ms).",
-    "date": "2026-12-17T11:59:04.258Z",
+    "description": "Verified live (HTTP 200, 1049ms).",
+    "date": "2026-12-24T13:43:24.405Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_bff68faf9c33",
-    "resourceId": "bv_bee422cc001e",
+    "updateId": "upd_1b3f4dacace6",
+    "resourceId": "bv_a808443eeaad",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 552ms).",
-    "date": "2026-12-17T11:59:04.233Z",
+    "description": "Verified live (HTTP 200, 1149ms).",
+    "date": "2026-12-24T13:43:24.403Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_16a3a32674fd",
-    "resourceId": "bv_646480d10458",
+    "updateId": "upd_07eecd9e66ee",
+    "resourceId": "bv_40e0c2050ea6",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 535ms).",
-    "date": "2026-12-17T11:59:04.148Z",
+    "description": "Verified live (HTTP 200, 888ms).",
+    "date": "2026-12-24T13:43:24.339Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_e58de8b5903e",
-    "resourceId": "bv_bd096b59b254",
+    "updateId": "upd_4c5b539d2aeb",
+    "resourceId": "bv_0488886c160d",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 577ms).",
-    "date": "2026-12-17T11:59:03.941Z",
+    "description": "Verified live (HTTP 200, 212ms).",
+    "date": "2026-12-24T13:43:24.337Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_d349cd2020b0",
-    "resourceId": "bv_6c0992d25d19",
+    "updateId": "upd_7e71417dc7cf",
+    "resourceId": "bv_d5ff7adb8854",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 4453ms).",
-    "date": "2026-12-17T11:59:03.898Z",
+    "description": "Verified live (HTTP 200, 753ms).",
+    "date": "2026-12-24T13:43:24.304Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_16b40b3d4092",
-    "resourceId": "bv_50ec6784224e",
+    "updateId": "upd_2a579ed45360",
+    "resourceId": "bv_48b89ab90767",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 598ms).",
-    "date": "2026-12-17T11:59:03.660Z",
+    "description": "Verified live (HTTP 200, 1057ms).",
+    "date": "2026-12-24T13:43:24.243Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_c920b12c6566",
-    "resourceId": "bv_37ca48cd9d31",
+    "updateId": "upd_d6c0824ea710",
+    "resourceId": "bv_c6163263c203",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 4145ms).",
-    "date": "2026-12-17T11:59:03.631Z",
+    "description": "Verified live (HTTP 200, 401ms).",
+    "date": "2026-12-24T13:43:24.226Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_1dc92ddf9ab1",
-    "resourceId": "bv_4d09efb390c8",
+    "updateId": "upd_6be6a8591bd4",
+    "resourceId": "bv_c1419c37e039",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 4024ms).",
-    "date": "2026-12-17T11:59:03.409Z",
+    "description": "Verified live (HTTP 200, 181ms).",
+    "date": "2026-12-24T13:43:24.222Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_8ed6e7d5c012",
-    "resourceId": "bv_9c8a124055ec",
+    "updateId": "upd_4aad434f165f",
+    "resourceId": "bv_8957800f2748",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 3489ms).",
-    "date": "2026-12-17T11:59:03.288Z",
+    "description": "Verified live (HTTP 200, 1174ms).",
+    "date": "2026-12-24T13:43:24.104Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_449f919db2a4",
-    "resourceId": "bv_04999bd91ce2",
+    "updateId": "upd_8f5a478ccefd",
+    "resourceId": "bv_9290e1effc84",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 680ms).",
-    "date": "2026-12-17T11:59:03.261Z",
+    "description": "Verified live (HTTP 202, 23ms).",
+    "date": "2026-12-24T13:43:24.049Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_92faf33c6380",
-    "resourceId": "bv_87104ff01d16",
+    "updateId": "upd_2c03833960e0",
+    "resourceId": "bv_cb2468cef9d9",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 590ms).",
-    "date": "2026-12-17T11:59:02.671Z",
+    "description": "Verified live (HTTP 200, 642ms).",
+    "date": "2026-12-24T13:43:23.781Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_5533ec06bac3",
-    "resourceId": "bv_9d9eefc40cdd",
+    "updateId": "upd_2b2874d03c0b",
+    "resourceId": "bv_78350b3082fb",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 4421ms).",
-    "date": "2026-12-17T11:59:02.613Z",
+    "description": "Verified live (HTTP 200, 2681ms).",
+    "date": "2026-12-24T13:43:23.752Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_ac788899563e",
-    "resourceId": "bv_1f8122b2be06",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 585ms).",
-    "date": "2026-12-17T11:59:02.086Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_07ecf105effc",
-    "resourceId": "bv_fe93d4022476",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 3036ms).",
-    "date": "2026-12-17T11:59:01.743Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_ce3ebe26e7a4",
-    "resourceId": "bv_a00dd1098392",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 555ms).",
-    "date": "2026-12-17T11:59:01.530Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_c3a6abb8df11",
-    "resourceId": "bv_478c083a3920",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 541ms).",
-    "date": "2026-12-17T11:59:01.081Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_7a171e8fe7d4",
-    "resourceId": "bv_aa965819d3b9",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 3750ms).",
-    "date": "2026-12-17T11:59:00.914Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_a7952a429150",
-    "resourceId": "bv_d1fb262ae0ff",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 2593ms).",
-    "date": "2026-12-17T11:59:00.695Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_cbc54f8c6684",
-    "resourceId": "bv_f9c0f0c304cd",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 671ms).",
-    "date": "2026-12-17T11:59:00.409Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_555de2eab372",
-    "resourceId": "bv_ceedc4cc81ec",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 586ms).",
-    "date": "2026-12-17T11:59:00.181Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_53c90329f7ff",
-    "resourceId": "bv_c5747d133f3b",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 304ms).",
-    "date": "2026-12-17T11:58:59.717Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_60576a9e3607",
-    "resourceId": "bv_039ce12b1e54",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 609ms).",
-    "date": "2026-12-17T11:58:59.572Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_3113517cda54",
-    "resourceId": "bv_59cf32905001",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 4857ms).",
-    "date": "2026-12-17T11:58:58.774Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_7f0c9cd93301",
-    "resourceId": "bv_c06ebe46194f",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 4970ms).",
-    "date": "2026-12-17T11:58:58.689Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_ab4f8416ad52",
-    "resourceId": "bv_8ad66a73db07",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 4252ms).",
-    "date": "2026-12-17T11:58:58.361Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_572057691d2a",
-    "resourceId": "bv_fe497846234b",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 5053ms).",
-    "date": "2026-12-17T11:58:58.356Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_17e92323a822",
-    "resourceId": "bv_3f00b4c8813c",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 626ms).",
-    "date": "2026-12-17T11:58:57.730Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_a88aa0385927",
-    "resourceId": "bv_622f8ae860bb",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 4434ms).",
-    "date": "2026-12-17T11:58:57.096Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_083adb0d9d33",
-    "resourceId": "bv_d5084e2137fd",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 717ms).",
-    "date": "2026-12-17T11:58:55.642Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_c1c4d5ad58e7",
-    "resourceId": "bv_d0ee0bd9c8e2",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 532ms).",
-    "date": "2026-12-17T11:58:55.620Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_212a8e7b8cb8",
-    "resourceId": "bv_9d475a7ee383",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 5173ms).",
-    "date": "2026-12-17T11:58:55.236Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_bf90cab5961a",
-    "resourceId": "bv_b6e2b8887397",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 3685ms).",
-    "date": "2026-12-17T11:58:55.004Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_babda8e7630f",
-    "resourceId": "bv_1a79c33b6f1e",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 4693ms).",
-    "date": "2026-12-17T11:58:54.879Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_415f3fd26bba",
-    "resourceId": "bv_f70d2c8cd777",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 3492ms).",
-    "date": "2026-12-17T11:58:54.868Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_865b5f6ee816",
-    "resourceId": "bv_18ec1b82f43d",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 262ms).",
-    "date": "2026-12-17T11:58:54.811Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_259152a5cd2d",
-    "resourceId": "bv_4908963ffdcb",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 4097ms).",
-    "date": "2026-12-17T11:58:54.676Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_946c65bda4f2",
-    "resourceId": "bv_25ab3596b91a",
-    "type": "verified",
-    "description": "Verified live (HTTP 200, 624ms).",
-    "date": "2026-12-17T11:58:54.244Z",
-    "source": "live-health-check"
-  },
-  {
-    "updateId": "upd_a52824cc104a",
-    "resourceId": "bv_684885a261f7",
+    "updateId": "upd_16708df6cacc",
+    "resourceId": "bv_20b9ddb011e6",
     "type": "verified",
     "description": "Verified live (HTTP 200, 632ms).",
-    "date": "2026-12-17T11:58:54.044Z",
+    "date": "2026-12-24T13:43:23.707Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_8694d05b5db2",
-    "resourceId": "bv_504e525ad2de",
+    "updateId": "upd_f0c7f602128f",
+    "resourceId": "bv_8d0442f3978a",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 4033ms).",
-    "date": "2026-12-17T11:58:53.697Z",
+    "description": "Verified live (HTTP 200, 516ms).",
+    "date": "2026-12-24T13:43:23.706Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_f4f451d00284",
-    "resourceId": "bv_09b8d24c91c5",
+    "updateId": "upd_46caffd5934f",
+    "resourceId": "bv_7c83f7f7a319",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 4669ms).",
-    "date": "2026-12-17T11:58:53.645Z",
+    "description": "Verified live (HTTP 200, 1115ms).",
+    "date": "2026-12-24T13:43:23.598Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_2b4b2cc59a1f",
-    "resourceId": "bv_6ca4a9e8c4d0",
+    "updateId": "upd_835bab6a6262",
+    "resourceId": "bv_9fc6a5d4eb64",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 602ms).",
-    "date": "2026-12-17T11:58:53.642Z",
+    "description": "Verified live (HTTP 200, 811ms).",
+    "date": "2026-12-24T13:43:23.594Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_638506ffb3a4",
-    "resourceId": "bv_9c3d4dc9b15a",
+    "updateId": "upd_24cf7c9e4e4b",
+    "resourceId": "bv_e1b109b7d858",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 606ms).",
-    "date": "2026-12-17T11:58:53.437Z",
+    "description": "Verified live (HTTP 200, 898ms).",
+    "date": "2026-12-24T13:43:23.151Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_a81947c3c91f",
-    "resourceId": "bv_3add01563c0e",
+    "updateId": "upd_0fd08c082f9f",
+    "resourceId": "bv_a704ea2e0c4e",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 658ms).",
-    "date": "2026-12-17T11:58:53.039Z",
+    "description": "Verified live (HTTP 200, 1126ms).",
+    "date": "2026-12-24T13:43:23.117Z",
     "source": "live-health-check"
   },
   {
-    "updateId": "upd_c80ee9c77af2",
-    "resourceId": "bv_5f5d7de14097",
+    "updateId": "upd_d4cc3df27f59",
+    "resourceId": "bv_7ffdb2ea3fe6",
     "type": "verified",
-    "description": "Verified live (HTTP 200, 766ms).",
-    "date": "2026-12-17T11:58:52.878Z",
+    "description": "Verified live (HTTP 200, 2674ms).",
+    "date": "2026-12-24T13:43:23.068Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_88d8b725f216",
+    "resourceId": "bv_05b1cc13879f",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 720ms).",
+    "date": "2026-12-24T13:43:23.061Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_dd2270dcb599",
+    "resourceId": "bv_3c9d454b79a5",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 652ms).",
+    "date": "2026-12-24T13:43:23.054Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_e8da5e5a98b8",
+    "resourceId": "bv_533d51d9d3de",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 562ms).",
+    "date": "2026-12-24T13:43:23.032Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_710a90d63cf8",
+    "resourceId": "bv_cb67ae466d8d",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 175ms).",
+    "date": "2026-12-24T13:43:22.886Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_b9570d1de42f",
+    "resourceId": "bv_531f1123b0ca",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1562ms).",
+    "date": "2026-12-24T13:43:22.742Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_0b9861dab95c",
+    "resourceId": "bv_d002deac8054",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 182ms).",
+    "date": "2026-12-24T13:43:22.704Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_3bc8bad26fa0",
+    "resourceId": "bv_57d50cc2e74e",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1450ms).",
+    "date": "2026-12-24T13:43:22.654Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_aa7b7ad7de37",
+    "resourceId": "bv_eecc663d335f",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1719ms).",
+    "date": "2026-12-24T13:43:21.988Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_d0776eaffedb",
+    "resourceId": "bv_9ad0c3f73e95",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1194ms).",
+    "date": "2026-12-24T13:43:21.957Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_31dd58952bb5",
+    "resourceId": "bv_7bb63f4f7f78",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1118ms).",
+    "date": "2026-12-24T13:43:21.914Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_55626584eb03",
+    "resourceId": "bv_8679182679c7",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1959ms).",
+    "date": "2026-12-24T13:43:21.793Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_7585575c2173",
+    "resourceId": "bv_18f9ccab914b",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1482ms).",
+    "date": "2026-12-24T13:43:21.635Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_aa3362a2fea0",
+    "resourceId": "bv_36d6ce3e6110",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1446ms).",
+    "date": "2026-12-24T13:43:21.608Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_d415240606d8",
+    "resourceId": "bv_0314c57b4e57",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 2099ms).",
+    "date": "2026-12-24T13:43:21.498Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_44a494f7d7a0",
+    "resourceId": "bv_864ef9778eb9",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1254ms).",
+    "date": "2026-12-24T13:43:21.488Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_eddf1427566b",
+    "resourceId": "bv_03fa59acfe51",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1611ms).",
+    "date": "2026-12-24T13:43:21.457Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_2adc610e0abe",
+    "resourceId": "bv_32ed611e55e7",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1213ms).",
+    "date": "2026-12-24T13:43:21.440Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_b2fba7293420",
+    "resourceId": "bv_1bfa8e4253ae",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1393ms).",
+    "date": "2026-12-24T13:43:21.311Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_2386e5e60f9c",
+    "resourceId": "bv_8e0b324c962b",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 765ms).",
+    "date": "2026-12-24T13:43:21.223Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_c47306470003",
+    "resourceId": "bv_2991355a9858",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 570ms).",
+    "date": "2026-12-24T13:43:21.222Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_4f91435d620a",
+    "resourceId": "bv_7cc9171f7746",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 497ms).",
+    "date": "2026-12-24T13:43:20.991Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_0f0d353f28fe",
+    "resourceId": "bv_1da99a7e2792",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1015ms).",
+    "date": "2026-12-24T13:43:20.942Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_0a647da8941a",
+    "resourceId": "bv_5dec422a3049",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 3460ms).",
+    "date": "2026-12-24T13:43:20.766Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_fa8d0516b375",
+    "resourceId": "bv_2cee6daa004d",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 943ms).",
+    "date": "2026-12-24T13:43:20.692Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_9ffc59041484",
+    "resourceId": "bv_5f61889b2398",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 715ms).",
+    "date": "2026-12-24T13:43:20.595Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_6305f4230446",
+    "resourceId": "bv_de49267c5ca0",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 734ms).",
+    "date": "2026-12-24T13:43:20.488Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_b9681c7368e6",
+    "resourceId": "bv_9cd38a4fd602",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 558ms).",
+    "date": "2026-12-24T13:43:20.433Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_a6c559b57320",
+    "resourceId": "bv_60a1ccb9ad7f",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 949ms).",
+    "date": "2026-12-24T13:43:20.273Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_09216f2db7d5",
+    "resourceId": "bv_09fd820c3efc",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 301ms).",
+    "date": "2026-12-24T13:43:20.061Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_502b482df6b1",
+    "resourceId": "bv_e91f1ccff0d4",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1492ms).",
+    "date": "2026-12-24T13:43:20.006Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_2b678621b68d",
+    "resourceId": "bv_20d094028a53",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1627ms).",
+    "date": "2026-12-24T13:43:19.813Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_04b303a3e7b0",
+    "resourceId": "bv_4a1800c4c11b",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 884ms).",
+    "date": "2026-12-24T13:43:19.604Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_f5f1861260dc",
+    "resourceId": "bv_4ee3215d77a4",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 2006ms).",
+    "date": "2026-12-24T13:43:19.602Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_00f029653192",
+    "resourceId": "bv_868bb321e222",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1387ms).",
+    "date": "2026-12-24T13:43:19.555Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_867165c9e291",
+    "resourceId": "bv_7b3e90d4941a",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 740ms).",
+    "date": "2026-12-24T13:43:19.533Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_42eb0cdf3769",
+    "resourceId": "bv_848e08124f1f",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 1238ms).",
+    "date": "2026-12-24T13:43:19.528Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_ef357593e6e4",
+    "resourceId": "bv_be34b0c8b49e",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 974ms).",
+    "date": "2026-12-24T13:43:19.459Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_c98f861e9c31",
+    "resourceId": "bv_32b070ec0c6b",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 2058ms).",
+    "date": "2026-12-24T13:43:19.399Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_87a75c8b893d",
+    "resourceId": "bv_e37f3a59058c",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 669ms).",
+    "date": "2026-12-24T13:43:19.337Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_6f908c516821",
+    "resourceId": "bv_bcd07703e5a0",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 275ms).",
+    "date": "2026-12-24T13:43:19.258Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_6559e42cdacd",
+    "resourceId": "bv_242c43916d67",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 509ms).",
+    "date": "2026-12-24T13:43:19.256Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_c9095c5b10f4",
+    "resourceId": "bv_d0c9f7b0d12e",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 560ms).",
+    "date": "2026-12-24T13:43:19.253Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_e41dce419731",
+    "resourceId": "bv_53102935a211",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 217ms).",
+    "date": "2026-12-24T13:43:19.182Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_34f59b31ab71",
+    "resourceId": "bv_0c4f23bd5ae9",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 581ms).",
+    "date": "2026-12-24T13:43:19.020Z",
+    "source": "live-health-check"
+  },
+  {
+    "updateId": "upd_af75db8cd372",
+    "resourceId": "bv_eb209d7d4d56",
+    "type": "verified",
+    "description": "Verified live (HTTP 200, 363ms).",
+    "date": "2026-12-24T13:43:18.974Z",
     "source": "live-health-check"
   }
 ]

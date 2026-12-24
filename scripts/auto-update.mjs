@@ -13,6 +13,7 @@ import {
 } from './sync-fmhy.mjs';
 import { refreshTrafficRanks } from './refresh-traffic.mjs';
 import { runPriorityHealthChecks } from './check-health.mjs';
+import { runAiEvaluations } from './ai-evaluator.mjs';
 import { runCurationBuild } from './build-curation.mjs';
 import { runUpdatesBuild } from './build-updates.mjs';
 import { buildArtifacts, ROOT } from './build.mjs';
@@ -200,6 +201,10 @@ export async function runAutoUpdate({
           addedIds,
           maxProbes: maxHealthProbes
         });
+
+    const aiMeta = skipNetwork
+      ? { evaluatedCount: 0, totalTracked: 0 }
+      : await runAiEvaluations(bookmarks, DATA_DIR);
 
     let logoVerifiedCount = 0;
     if (!skipNetwork) {
