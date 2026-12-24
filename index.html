@@ -2434,11 +2434,11 @@ function getDiscoveryItems(mode){
 }
 function renderRails(){
   if (state.q || state.topic!=='all' || state.tag || state.savedOnly || state.picksOnly){
-    $('#picks').style.display='none'; $('#drops').style.display='none';
+    $('#picks').style.display='none'; if ($('#drops')) $('#drops').style.display='none';
     if ($('#whats-new')) $('#whats-new').style.display='none';
     return;
   }
-  $('#picks').style.display=''; $('#drops').style.display='';
+  $('#picks').style.display=''; if ($('#drops')) $('#drops').style.display='';
   if ($('#whats-new')) $('#whats-new').style.display='';
   renderWhatsNew();
   const shown = getDiscoveryItems(discMode);
