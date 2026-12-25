@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generatedAt": "2026-12-25T12:28:16.560Z",
+    "generatedAt": "2026-12-25T12:37:47.066Z",
     "limitPerTopic": 50,
     "priority": [
       "Reddit/X/Social Media Consensus",
@@ -25,8 +25,8 @@
   "byTopic": {
     "ai": [
       "bv_f03f31716a88",
-      "bv_4530f7f9a3a2",
       "bv_03a89053f2f1",
+      "bv_4530f7f9a3a2",
       "bv_9ab375e4d3cb",
       "bv_3c4f23dab56a",
       "bv_48612bc35fe0",
@@ -139,6 +139,7 @@
       "bv_a2cef6928d81",
       "bv_73097f8350d0",
       "bv_8a6834618e73",
+      "bv_cfe80c2bd37d",
       "bv_30c6d1448ff4",
       "bv_eb4ae5306f80",
       "bv_8505cde88d7d",
@@ -176,12 +177,11 @@
       "bv_7c7905cade3d",
       "bv_5b8e3ffe81ea",
       "bv_fc84ea9aeb18",
-      "bv_f4f6a3f86689",
-      "bv_6178085887e4"
+      "bv_f4f6a3f86689"
     ],
     "dev": [
-      "bv_1d7aca2bd6f0",
       "bv_5b713837d490",
+      "bv_1d7aca2bd6f0",
       "bv_ceeb49b7b3f8",
       "bv_3ca378af4dc4",
       "bv_44cb5a404ad0",
@@ -189,6 +189,7 @@
       "bv_8f87a74e6edb",
       "bv_680e2501108b",
       "bv_f14a27181448",
+      "bv_017fb0f41cba",
       "bv_164811526484",
       "bv_89b70b6a6373",
       "bv_bf2905db04af",
@@ -228,8 +229,7 @@
       "bv_2f281d9243ff",
       "bv_17af7a71b7f1",
       "bv_027272894746",
-      "bv_82645e8b1caf",
-      "bv_d2bf115ba24f"
+      "bv_82645e8b1caf"
     ],
     "gaming": [
       "bv_8fb7cc9fdb21",
@@ -284,10 +284,10 @@
       "bv_14924c2b0777"
     ],
     "utilities": [
+      "bv_730d3ffc1c81",
       "bv_cb38e25969a6",
       "bv_ed7bed3cdeda",
       "bv_e180504d9dcc",
-      "bv_730d3ffc1c81",
       "bv_815764976e9c",
       "bv_89453c58aeb1",
       "bv_4b1b19042cbb",
@@ -309,6 +309,7 @@
       "bv_9fc52f6403e3",
       "bv_8e8bb0ee4a9c",
       "bv_0dbbae677190",
+      "bv_3cce3c086261",
       "bv_c5747d133f3b",
       "bv_196308f876b5",
       "bv_131dbb2bae9d",
@@ -332,14 +333,13 @@
       "bv_60ddde1a9e66",
       "bv_b04a8aaa7908",
       "bv_1ca976822033",
-      "bv_074816461aa3",
-      "bv_72458e3eb054"
+      "bv_074816461aa3"
     ],
     "privacy": [
       "bv_8d0442f3978a",
+      "bv_5f42f0352051",
       "bv_16a2e648e444",
       "bv_63f2a5253dd0",
-      "bv_5f42f0352051",
       "bv_ae1f023c9c07",
       "bv_90e79ec392c3",
       "bv_0dd4a31426d9",
@@ -388,16 +388,17 @@
       "bv_cb6fc67a30b9"
     ],
     "learning": [
-      "bv_1f8122b2be06",
+      "bv_c0abfc76f8c6",
+      "bv_d5084e2137fd",
       "bv_a65334b737bb",
       "bv_3bcf0adb9eab",
-      "bv_c0abfc76f8c6",
       "bv_e0d68072914a",
       "bv_37ca48cd9d31",
       "bv_274258829fea",
       "bv_bcc54b3e9574",
       "bv_a1367ef1d81d",
       "bv_d13f19a7c555",
+      "bv_34dd482cd0c5",
       "bv_b39e59b6079e",
       "bv_f7a436a39e71",
       "bv_9d9eefc40cdd",
@@ -436,8 +437,7 @@
       "bv_9d475a7ee383",
       "bv_1dc89adbcd0b",
       "bv_7079bab34531",
-      "bv_184ee439566f",
-      "bv_996e703f523e"
+      "bv_184ee439566f"
     ],
     "reading": [
       "bv_56605f852ea0",
@@ -585,12 +585,12 @@
       "bv_af05ec30b658",
       "bv_532ee7529352",
       "bv_f1b9d0156adc",
+      "bv_404da00ec55c",
       "bv_5d94eb04bfb5",
       "bv_88c8a859a9c3",
       "bv_83cba4c283cb",
       "bv_3ff79a85f9be",
-      "bv_a55f93e8e1ef",
-      "bv_222da2a1f775"
+      "bv_a55f93e8e1ef"
     ],
     "adult": [
       "bv_8771b9f73a41",

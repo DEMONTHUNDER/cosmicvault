@@ -202,7 +202,8 @@ export function buildSimpleTop50(dataDir = DATA_DIR) {
       let freeBonus = 0;
       const isPaidGeneral = /\b(paid|subscription only|paid only|paywall|enterprise only|free trial only|no free tier)\b/i.test(fullText);
       const isWikiComparison = host === 'wikipedia.org' && /comparison|list_of_/i.test(b.url || '');
-      if (isPaidGeneral || isWikiComparison) freeBonus -= 8000;
+      const isMiscatLearning = tid === 'learning' && /filterlists|remove watermark/i.test(`${b.name || ''} ${b.url || ''}`);
+      if (isPaidGeneral || isWikiComparison || isMiscatLearning) freeBonus -= 8000;
       if (/\b(open source|foss|self-hosted|100% free|completely free|no sign-?up|free tier)\b/i.test(fullText)) freeBonus += 400;
 
       // Slightly demote generic scraped link labels so flagship named sites lead
