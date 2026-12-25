@@ -2104,25 +2104,6 @@
     "sourceOrigin": "xviral"
   },
   {
-    "id": "bv_9b9a7706cc94",
-    "name": "Bandcamp",
-    "url": "https://bandcamp.com/",
-    "topic": "audio",
-    "section": "Streaming Sites",
-    "sub": "Streaming Sites",
-    "tweetHook": "Stream indie albums in lossless FLAC and discover underground electronic, metal, and hip-hop labels.",
-    "tags": [
-      "Indie",
-      "Lossless",
-      "Community"
-    ],
-    "featured": false,
-    "editorsPick": false,
-    "topPick": false,
-    "nsfw": false,
-    "sourceOrigin": "xviral"
-  },
-  {
     "id": "bv_8a52e1cda8bc",
     "name": "Ardour",
     "url": "https://ardour.org/",
@@ -3337,5 +3318,239 @@
     "topPick": false,
     "nsfw": true,
     "sourceOrigin": "xviral"
+  },
+  {
+    "id": "bv_cur_champagne",
+    "name": "Champagne Wiki",
+    "url": "https://champagne.pages.dev/",
+    "topic": "streaming",
+    "section": "Streaming Sites",
+    "sub": "Stream Aggregators",
+    "fmhyPage": "video",
+    "tweetHook": "Clean, strictly curated 4K/1080p streaming & cord-cutting index.",
+    "tags": [
+      "Curated Index",
+      "4K",
+      "Ad-Free Guide"
+    ],
+    "featured": true,
+    "editorsPick": true,
+    "nsfw": false
+  },
+  {
+    "id": "bv_cur_spotube",
+    "name": "Spotube",
+    "url": "https://github.com/KRTirtho/spotube",
+    "topic": "audio",
+    "section": "Streaming Apps",
+    "sub": "Streaming Apps",
+    "fmhyPage": "audio",
+    "tweetHook": "Open-source cross-platform client: Spotify playlists, free ad-free audio streaming.",
+    "tags": [
+      "Open Source",
+      "Free",
+      "Desktop & Android"
+    ],
+    "featured": true,
+    "editorsPick": true,
+    "nsfw": false
+  },
+  {
+    "id": "bv_cur_outertune",
+    "name": "OuterTune",
+    "url": "https://github.com/OuterTune/OuterTune",
+    "topic": "audio",
+    "section": "Android Audio",
+    "sub": "Android Music Streaming",
+    "fmhyPage": "audio",
+    "tweetHook": "Polished FOSS Material You YouTube Music client with offline caching & zero ads.",
+    "tags": [
+      "Open Source",
+      "Ad-Free",
+      "Android"
+    ],
+    "featured": true,
+    "editorsPick": true,
+    "nsfw": false
+  },
+  {
+    "id": "bv_cur_simpmusic",
+    "name": "SimpMusic",
+    "url": "https://github.com/maxrave-dev/SimpMusic",
+    "topic": "audio",
+    "section": "Android Audio",
+    "sub": "Android Music Streaming",
+    "fmhyPage": "audio",
+    "tweetHook": "Free open-source YouTube Music client with synced lyrics, background play & SponsorBlock.",
+    "tags": [
+      "Open Source",
+      "Ad-Free",
+      "Android"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_cur_dodi",
+    "name": "DODI Repacks",
+    "url": "https://dodi-repacks.site/",
+    "topic": "gaming",
+    "section": "Game Repacks",
+    "sub": "Game Repacks",
+    "fmhyPage": "gaming",
+    "tweetHook": "Trusted high-speed compressed PC game repacks with alternative installers.",
+    "tags": [
+      "Free",
+      "Repacks",
+      "Verified Safe"
+    ],
+    "featured": true,
+    "editorsPick": true,
+    "nsfw": false
+  },
+  {
+    "id": "bv_cur_myrient",
+    "name": "Myrient",
+    "url": "https://myrient.erista.me/",
+    "topic": "gaming",
+    "section": "ROM Sites",
+    "sub": "ROM Sites",
+    "fmhyPage": "gaming",
+    "tweetHook": "Premier fast, ad-free Redump & No-Intro retro preservation archive.",
+    "tags": [
+      "Free",
+      "Ad-Free",
+      "ROM Preservation"
+    ],
+    "featured": true,
+    "editorsPick": true,
+    "nsfw": false
+  },
+  {
+    "id": "bv_cur_cdromance",
+    "name": "CDRomance",
+    "url": "https://cdromance.org/",
+    "topic": "gaming",
+    "section": "ROM Sites",
+    "sub": "ROM Sites",
+    "fmhyPage": "gaming",
+    "tweetHook": "Curated retro console ISOs, fan translations, and patched hidden gems.",
+    "tags": [
+      "Free",
+      "ROMs",
+      "Translations"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_cur_mangadex_r",
+    "name": "MangaDex",
+    "url": "https://mangadex.org/#reading",
+    "topic": "reading",
+    "section": "Manga",
+    "sub": "Manga",
+    "fmhyPage": "reading",
+    "tweetHook": "Ad-free, open-source community scanlation reader with multi-language support & crisp scans.",
+    "tags": [
+      "Manga",
+      "Ad-Free",
+      "Clean UI"
+    ],
+    "featured": true,
+    "editorsPick": true,
+    "nsfw": false
+  },
+  {
+    "id": "bv_cur_mihon_r",
+    "name": "Mihon",
+    "url": "https://mihon.app/",
+    "topic": "reading",
+    "section": "Apps",
+    "sub": "Reading Apps",
+    "fmhyPage": "reading",
+    "tweetHook": "Open-source Android manga & comic reader with clean Material You UI and offline downloads.",
+    "tags": [
+      "Open Source",
+      "Android",
+      "Ad-Free"
+    ],
+    "featured": true,
+    "editorsPick": true,
+    "nsfw": false
+  },
+  {
+    "id": "bv_cur_paperback_r",
+    "name": "Paperback",
+    "url": "https://paperback.moe/",
+    "topic": "reading",
+    "section": "Apps",
+    "sub": "Reading Apps",
+    "fmhyPage": "reading",
+    "tweetHook": "Sleek native iOS manga reader supporting community extensions and tracking.",
+    "tags": [
+      "Open Source",
+      "iOS",
+      "Clean UI"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_cur_aidoku_r",
+    "name": "Aidoku",
+    "url": "https://aidoku.app/",
+    "topic": "reading",
+    "section": "Apps",
+    "sub": "Reading Apps",
+    "fmhyPage": "reading",
+    "tweetHook": "Fast, minimal open-source iOS manga reader built to native Apple standards.",
+    "tags": [
+      "Open Source",
+      "iOS",
+      "Ad-Free"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
+  },
+  {
+    "id": "bv_cur_std_ebooks",
+    "name": "Standard Ebooks",
+    "url": "https://standardebooks.org/",
+    "topic": "reading",
+    "section": "Books",
+    "sub": "Books",
+    "fmhyPage": "reading",
+    "tweetHook": "Professionally typeset, beautifully formatted, completely free public-domain ebooks.",
+    "tags": [
+      "Books",
+      "Free",
+      "High Quality"
+    ],
+    "featured": true,
+    "editorsPick": true,
+    "nsfw": false
+  },
+  {
+    "id": "bv_cur_gutenberg_r",
+    "name": "Project Gutenberg",
+    "url": "https://www.gutenberg.org/",
+    "topic": "reading",
+    "section": "Books",
+    "sub": "Books",
+    "fmhyPage": "reading",
+    "tweetHook": "70,000+ free classic ebooks in clean EPUB, Kindle, and browser-ready formats.",
+    "tags": [
+      "Books",
+      "Free",
+      "Public Domain"
+    ],
+    "featured": false,
+    "editorsPick": false,
+    "nsfw": false
   }
 ]

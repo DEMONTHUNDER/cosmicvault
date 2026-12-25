@@ -108,15 +108,31 @@ async function fetchWebReputation(domain, timeoutMs = 5000) {
 }
 
 /**
+ * Trusted cross-source megathreads used as quality reference benchmarks alongside FMHY.
+ */
+export const TRUSTED_MEGATHREADS = {
+  streaming: ['everythingmoe.com', 'wotaku.wiki', 'champagne.pages.dev', 'reddit.com/r/Piracy/wiki/megathread'],
+  reading: ['everythingmoe.com', 'wotaku.wiki'],
+  gaming: ['r-roms.github.io', 'emulation.gametechwiki.com', 'champagne.pages.dev'],
+  privacy: ['privacyguides.org', 'prism-break.org'],
+  dev: ['github.com/awesome-selfhosted/awesome-selfhosted', 'github.com/sindresorhus/awesome'],
+  utilities: ['github.com/awesome-selfhosted/awesome-selfhosted', 'prism-break.org'],
+  design: ['godly.website', 'mobbin.com', 'github.com/sindresorhus/awesome'],
+  audio: ['champagne.pages.dev', 'reddit.com/r/Piracy/wiki/megathread']
+};
+
+/**
  * Call GitHub Models (built-in GITHUB_TOKEN) or Gemini API (GEMINI_API_KEY)
  * to evaluate a site's content quality, features, and UX from its live snapshot.
  */
 async function callFreeAiEvaluator(entry, snapshot, webRep = '') {
+  const refs = (TRUSTED_MEGATHREADS[entry.topic] || ['fmhy.net', 'reddit.com/r/Piracy/wiki/megathread']).join(', ');
   const prompt = [
     `Evaluate this website strictly from the live page snapshot and community mentions below. Do NOT invent features not present.`,
     `Name: ${entry.name}`,
     `URL: ${entry.url}`,
     `Category: ${entry.topic} / ${entry.sub || entry.section || ''}`,
+    `Quality Reference Indexes: ${refs}`,
     `Page Title: ${snapshot.title || 'N/A'}`,
     `Meta Description: ${snapshot.description || 'N/A'}`,
     `DOM Elements: ${snapshot.elementsSummary || 'N/A'}`,

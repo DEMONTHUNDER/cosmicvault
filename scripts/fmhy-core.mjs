@@ -58,7 +58,7 @@ export const TOPIC_SUBSECTIONS = {
   utilities: ['Downloading', 'Android / iOS', 'Linux / macOS', 'System Tools', 'File Tools'],
   privacy: ['Adblocking', 'Privacy / Security', 'Antivirus', 'VPN', 'Open Source Intelligence'],
   learning: ['Ebooks', 'Courses', 'Science / Math', 'Language Learning', 'Learning Sites'],
-  reading: ['Manga', 'Comics', 'Manhwa', 'Novels'],
+  reading: ['Manga', 'Comics', 'Manhwa', 'Novels', 'Books', 'Reading Apps'],
   audio: ['Audio Streaming', 'Radio Streaming', 'Audio Ripping', 'Audio Torrenting', 'Audio Tools'],
   money: ['Career', 'Shopping', 'Free Stuff', 'Markets & Macro Data'],
   gems: ['Useful Sites', 'Fun Sites', 'Non-English', 'Social Media Tools', 'Food & Lifestyle'],

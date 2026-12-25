@@ -16,6 +16,7 @@ import { runPriorityHealthChecks } from './check-health.mjs';
 import { runAiEvaluations } from './ai-evaluator.mjs';
 import { runCurationBuild } from './build-curation.mjs';
 import { runUpdatesBuild } from './build-updates.mjs';
+import { buildSimpleTop50 } from './build-simple-top50.mjs';
 import { buildArtifacts, ROOT } from './build.mjs';
 
 const DATA_DIR = path.join(ROOT, 'data');
@@ -241,6 +242,7 @@ export async function runAutoUpdate({
 
     // 6b. Update factual What's New ledger (never fabricates dates)
     runUpdatesBuild({ addedIds });
+    buildSimpleTop50(DATA_DIR);
 
     // 7. Rebuild compact client catalog, fast BOOT_PAYLOAD, index.html & standalone megathread.html
     const buildPayload = buildArtifacts();
