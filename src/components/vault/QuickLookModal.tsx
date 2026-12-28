@@ -6,6 +6,7 @@ import { getToolPigmentRgb } from '../../lib/toolPigment';
 import { useSmoothScroll } from '../motion/SmoothScrollProvider';
 import { playGlass, playTick } from '../../lib/sound';
 import { InkMark } from './InkMark';
+import { SitePreview } from './SitePreview';
 
 interface QuickLookModalProps {
   item: VaultItem | null;
@@ -141,6 +142,14 @@ export function QuickLookModal({
             <X size={16} strokeWidth={1.8} />
           </button>
         </div>
+
+        <SitePreview
+          url={item.url}
+          name={item.name}
+          domain={item.domain}
+          rgb={pigmentRgb}
+          className="cv-ql-preview"
+        />
 
         <div className="cv-ql-head">
           <div className="cv-ql-icon">

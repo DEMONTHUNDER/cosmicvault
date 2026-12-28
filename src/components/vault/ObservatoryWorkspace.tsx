@@ -452,6 +452,11 @@ export function ObservatoryWorkspace({
           items={mainItems}
           allPoolItems={sfwPool}
           topics={TOPICS}
+          activeTopic={activeTopic}
+          onSelectTopic={(tid) => {
+            setActiveTopic(tid);
+            setActiveTag('');
+          }}
           sfwOnly={sfwOnly}
           indexOffset={topPicks.length}
           view={view}

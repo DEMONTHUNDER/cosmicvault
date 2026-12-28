@@ -2,6 +2,7 @@ import type { VaultItem } from '../../types/vault';
 import { getToolPigmentRgb } from '../../lib/toolPigment';
 import { playGlass, playTick } from '../../lib/sound';
 import { InkMark } from './InkMark';
+import { SitePreview } from './SitePreview';
 
 interface TopPicksSpreadProps {
   items: VaultItem[];
@@ -55,6 +56,14 @@ export function TopPicksSpread({
                 <span className="cv-pick-num tabular-nums">{num}</span>
                 <span className="cv-pick-kicker">EDITOR'S SELECTION</span>
               </div>
+
+              <SitePreview
+                url={item.url}
+                name={item.name}
+                domain={item.domain}
+                rgb={toolRgb}
+                className="cv-pick-preview"
+              />
 
               <div className="cv-pick-head">
                 <div className="cv-icon-halo">

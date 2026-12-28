@@ -14,6 +14,8 @@ interface ObservatoryGridProps {
   items: VaultItem[];
   allPoolItems: VaultItem[];
   topics: TopicDef[];
+  activeTopic: string;
+  onSelectTopic: (topicId: string) => void;
   sfwOnly: boolean;
   indexOffset: number;
   view: ObservatoryView;
@@ -40,6 +42,8 @@ export function ObservatoryGrid({
   items,
   allPoolItems,
   topics,
+  activeTopic,
+  onSelectTopic,
   sfwOnly,
   indexOffset,
   view,
@@ -132,6 +136,8 @@ export function ObservatoryGrid({
         topics={topics}
         items={allPoolItems}
         sfwOnly={sfwOnly}
+        activeTopic={activeTopic}
+        onSelectTopic={onSelectTopic}
         onQuickLook={onQuickLook}
         onOpenInSpread={(topicId) => onOpenInSpread?.(topicId)}
       />
@@ -249,7 +255,7 @@ export function ObservatoryGrid({
                         </div>
 
                         <span className="cv-ledger-cat">
-                          {item.topicLabel} · {item.sub}
+                          {activeTopic !== 'all' ? item.sub : `${item.topicLabel} · ${item.sub}`}
                         </span>
 
                         <div className="cv-pill-row cv-ledger-features">

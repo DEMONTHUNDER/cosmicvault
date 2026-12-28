@@ -292,10 +292,10 @@ html.lenis body {
   color: var(--ink-3);
 }
 
-/* Living Ink Flow-Field Hero */
+/* Living Ink Flow-Field Hero — True 100svh Stage */
 .cv-ink-hero {
   position: relative;
-  min-height: 88vh;
+  min-height: 100svh;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -2036,19 +2036,25 @@ html[data-edition='night'] .cv-tag-pill {
   gap: 4px;
   padding: 6px 14px;
   border-radius: 999px;
-  border: 0;
-  background: var(--ink);
-  color: var(--canvas);
+  border: 1px solid var(--hairline);
+  background: rgba(20, 20, 22, 0.06);
+  color: var(--ink);
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 500;
   text-decoration: none;
   cursor: pointer;
-  transition: background-color 180ms var(--ease-silk), transform 180ms var(--ease-silk);
+  transition: background-color 180ms var(--ease-silk), border-color 180ms var(--ease-silk), color 180ms var(--ease-silk), transform 180ms var(--ease-silk);
+}
+
+html[data-edition='night'] .cv-visit-pill {
+  background: rgba(236, 231, 221, 0.08);
 }
 
 .cv-visit-pill:hover {
   background: var(--accent);
+  border-color: var(--accent);
+  color: #FFFFFF;
   transform: translateY(-1px);
 }
 
@@ -2748,6 +2754,145 @@ html[data-edition='paper'] .cv-spread-cell:hover {
 
   .cv-ql-arrow {
     display: none;
+  }
+}
+
+/* ================================================================
+   "GOOD TO GREAT" CRAFT PASS: Live SitePreview & Smooth Transitions
+   ================================================================ */
+
+.cv-site-preview {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--canvas-soft);
+  border: 1px solid var(--hairline);
+}
+
+.cv-sp-fallback {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: opacity 280ms var(--ease-silk);
+}
+
+.cv-site-preview.is-loaded .cv-sp-fallback {
+  opacity: 0;
+}
+
+.cv-sp-mesh {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(240px circle at 20% 25%, rgba(var(--tool-rgb, 217, 56, 30), 0.22), transparent 68%),
+    radial-gradient(200px circle at 85% 80%, rgba(var(--tool-rgb, 217, 56, 30), 0.12), transparent 72%);
+}
+
+.cv-sp-chrome {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--hairline);
+  background: rgba(11, 11, 14, 0.18);
+}
+
+html[data-edition='paper'] .cv-sp-chrome {
+  background: rgba(20, 20, 22, 0.04);
+}
+
+.cv-sp-dots {
+  display: inline-flex;
+  gap: 4px;
+}
+
+.cv-sp-dots i {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: var(--ink-3);
+  opacity: 0.55;
+  display: inline-block;
+}
+
+.cv-sp-host {
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  color: var(--ink-3);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.cv-sp-watermark {
+  position: relative;
+  z-index: 2;
+  align-self: flex-end;
+  padding: 0 14px 4px 0;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(3rem, 5vw, 4.4rem);
+  line-height: 0.9;
+  color: var(--ink);
+  opacity: 0.2;
+  user-select: none;
+}
+
+.cv-sp-img {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  display: block;
+  opacity: 0;
+  transition: opacity 320ms var(--ease-silk), transform 420ms var(--ease-silk);
+}
+
+.cv-site-preview.is-loaded .cv-sp-img {
+  opacity: 1;
+}
+
+.cv-pick-col:hover .cv-pick-preview .cv-sp-img {
+  transform: scale(1.03);
+}
+
+.cv-pick-preview {
+  margin: 4px 0 2px;
+}
+
+.cv-cp-preview {
+  margin-bottom: 12px;
+  border-radius: 8px;
+}
+
+.cv-ql-preview,
+.cv-inspector-preview {
+  border-radius: 10px;
+}
+
+/* Smooth crossfade + subtle glide on view/category updates */
+.cv-obs-virtual-viewport,
+.cv-picks-band,
+.cv-atlas-stage {
+  animation: cv-view-enter 240ms var(--ease-silk);
+}
+
+@keyframes cv-view-enter {
+  from {
+    opacity: 0.35;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 

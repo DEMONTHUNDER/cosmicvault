@@ -59,12 +59,12 @@ export const volumetricSilkFragmentShader = /* glsl */ `
         vec2 tp = (uTrail[i] - 0.5) * aspect;
         vec2 d = p - tp;
         float dist2 = dot(d, d);
-        float w = exp(-dist2 * 12.5) * s;
-        wakeWarp += normalize(d + vec2(0.0001)) * w * 0.032;
+        float w = exp(-dist2 * 10.5) * s;
+        wakeWarp += normalize(d + vec2(0.0001)) * w * 0.046;
         wakeEnergy += w;
       }
     }
-    wakeEnergy = clamp(wakeEnergy * 0.55, 0.0, 1.0);
+    wakeEnergy = clamp(wakeEnergy * 0.78, 0.0, 1.0);
 
     // Expanding click pressure wave
     vec2 rp = (uRippleOrigin - 0.5) * aspect;
@@ -120,9 +120,9 @@ export const volumetricSilkFragmentShader = /* glsl */ `
     vec3 ember = vec3(0.933, 0.353, 0.235);
 
     vec3 nightCol = mix(nightBase, obsidianFold, cloud * (0.55 + diff * 0.45));
-    nightCol += silverSilk * spec * 0.34;
-    nightCol += ember * smoothstep(0.42, 0.95, shear + wakeEnergy * 0.48) * 0.34;
-    nightCol += ember * rRing * 0.38;
+    nightCol += silverSilk * spec * 0.42;
+    nightCol += ember * smoothstep(0.38, 0.94, shear + wakeEnergy * 0.62) * 0.44;
+    nightCol += ember * rRing * 0.46;
 
     vec3 col = mix(paperCol, nightCol, uEdition);
 

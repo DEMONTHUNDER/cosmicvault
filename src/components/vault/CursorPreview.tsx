@@ -1,5 +1,7 @@
 import { useEffect, useRef } from 'react';
 import type { VaultItem } from '../../types/vault';
+import { getToolPigmentRgb } from '../../lib/toolPigment';
+import { SitePreview } from './SitePreview';
 
 interface CursorPreviewProps {
   item: VaultItem | null;
@@ -22,8 +24,8 @@ export function CursorPreview({ item }: CursorPreviewProps) {
       const s = stateRef.current;
       const offsetX = 28;
       const offsetY = 18;
-      const maxX = window.innerWidth - 324;
-      const maxY = window.innerHeight - 210;
+      const maxX = window.innerWidth - 332;
+      const maxY = window.innerHeight - 310;
       const nextX = Math.max(16, Math.min(maxX, e.clientX + offsetX));
       const nextY = Math.max(16, Math.min(maxY, e.clientY + offsetY));
 
@@ -61,7 +63,7 @@ export function CursorPreview({ item }: CursorPreviewProps) {
     };
   }, []);
 
-  const initial = (item?.name?.[0] || item?.domain?.[0] || 'V').toUpperCase();
+  const rgb = item ? getToolPigmentRgb(item.domain || item.name) : '217, 56, 30';
 
   return (
     <div
@@ -71,11 +73,17 @@ export function CursorPreview({ item }: CursorPreviewProps) {
     >
       {item && (
         <>
-          <div className="cv-cp-monogram">{initial}</div>
+          <SitePreview
+            url={item.url}
+            name={item.name}
+            domain={item.domain}
+            rgb={rgb}
+            className="cv-cp-preview"
+          />
           <h4 className="cv-cp-title">{item.name}</h4>
           <span className="cv-cp-domain">{item.domain}</span>
           <p className="cv-cp-desc">{item.description}</p>
-          <div className="cv-cp-tags">{item.features.slice(0, 4).join(' · ')}</div>
+          <div className="cv-cp-tags">{item.features.slice(0, 3).join(' · ')}</div>
         </>
       )}
     </div>

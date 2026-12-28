@@ -10,6 +10,8 @@ interface SpatialAtlasProps {
   topics: TopicDef[];
   items: VaultItem[];
   sfwOnly: boolean;
+  activeTopic: string;
+  onSelectTopic: (topicId: string) => void;
   onQuickLook: (item: VaultItem) => void;
   onOpenInSpread: (topicId: string) => void;
 }
@@ -38,6 +40,8 @@ export function SpatialAtlas({
   topics,
   items,
   sfwOnly,
+  activeTopic,
+  onSelectTopic,
   onQuickLook,
   onOpenInSpread,
 }: SpatialAtlasProps) {
@@ -45,12 +49,13 @@ export function SpatialAtlas({
   const { edition } = useEdition();
   const editionRef = useRef(edition);
 
-  const [focusedTopicId, setFocusedTopicId] = useState<string | null>(null);
+  const focusedTopicId = activeTopic !== 'all' ? activeTopic : null;
   const [hoveredDomain, setHoveredDomain] = useState<{ node: DomainNode; sx: number; sy: number } | null>(null);
   const [hoveredTool, setHoveredTool] = useState<{ node: ToolNode; sx: number; sy: number } | null>(null);
 
   const camRef = useRef({ x: 0, y: 0, zoom: 1, tx: 0, ty: 0, tZoom: 1 });
-  const focusedRef = useRef<string | null>(null);
+  const focusedRef = useRef<string | null>(focusedTopicId);
+  const hoveredToolRef = useRef<ToolNode | null>(null);
 
   useEffect(() => {
     editionRef.current = edition;
@@ -58,6 +63,12 @@ export function SpatialAtlas({
 
   useEffect(() => {
     focusedRef.current = focusedTopicId;
+    camRef.current.tx = 0;
+    camRef.current.ty = 0;
+    camRef.current.tZoom = focusedTopicId ? 1.05 : (canvasRef.current && canvasRef.current.clientWidth < 520 ? 0.48 : canvasRef.current && canvasRef.current.clientWidth < 860 ? 0.72 : 1);
+    setHoveredDomain(null);
+    setHoveredTool(null);
+    hoveredToolRef.current = null;
   }, [focusedTopicId]);
 
   const domainTopics = useMemo(
@@ -146,7 +157,7 @@ export function SpatialAtlas({
 
   const resetCamera = () => {
     playTick();
-    setFocusedTopicId(null);
+    onSelectTopic('all');
     camRef.current.tx = 0;
     camRef.current.ty = 0;
     camRef.current.tZoom = 1;
@@ -235,6 +246,7 @@ export function SpatialAtlas({
           }
         }
         setHoveredDomain(null);
+        hoveredToolRef.current = hit;
         setHoveredTool(hit ? { node: hit, sx, sy } : null);
         canvas.style.cursor = hit ? 'pointer' : 'grab';
       } else {
@@ -272,11 +284,8 @@ export function SpatialAtlas({
         for (const dn of domainNodesRef.current) {
           if (Math.hypot(w.x - dn.x, w.y - dn.y) <= dn.radius + 12) {
             playGlass();
-            setFocusedTopicId(dn.id);
+            onSelectTopic(dn.id);
             setHoveredDomain(null);
-            camRef.current.tx = 0;
-            camRef.current.ty = 0;
-            camRef.current.tZoom = 1.08;
             return;
           }
         }
@@ -386,8 +395,9 @@ export function SpatialAtlas({
           ctx.fillText(dn.count.toLocaleString(), dn.x, dn.y + 10);
         }
       } else {
-        // Focused Domain Tool Cluster
-        ctx.strokeStyle = `rgba(${inkRgb}, 0.08)`;
+        // Focused Domain Tool Cluster with Zoom-Based LOD & Label Collision Avoidance
+        const hoveredTn = hoveredToolRef.current;
+        ctx.strokeStyle = `rgba(${inkRgb}, 0.075)`;
         ctx.lineWidth = 1 / cam.zoom;
         ctx.beginPath();
         for (const tn of toolNodesRef.current) {
@@ -396,20 +406,55 @@ export function SpatialAtlas({
         }
         ctx.stroke();
 
+        // Highlight tether for hovered node
+        if (hoveredTn) {
+          ctx.strokeStyle = accent;
+          ctx.lineWidth = 1.4 / cam.zoom;
+          ctx.beginPath();
+          ctx.moveTo(0, 0);
+          ctx.lineTo(hoveredTn.x, hoveredTn.y);
+          ctx.stroke();
+        }
+
+        // Bounding-box collision registry in screen space so no two labels ever overlap
+        const placedBoxes: Array<{ x1: number; y1: number; x2: number; y2: number }> = [];
+        const maxAutoLabels = cam.zoom > 2.2 ? 42 : cam.zoom > 1.6 ? 20 : 7;
+
         for (let i = 0; i < toolNodesRef.current.length; i++) {
           const tn = toolNodesRef.current[i];
+          const isHover = hoveredTn?.item.url === tn.item.url;
+          const drawR = isHover ? tn.radius * 1.45 : tn.radius;
+
           ctx.beginPath();
-          ctx.arc(tn.x, tn.y, tn.radius, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(${tn.rgb}, ${i < 12 ? 0.85 : 0.48})`;
+          ctx.arc(tn.x, tn.y, drawR, 0, Math.PI * 2);
+          ctx.fillStyle = isHover ? accent : `rgba(${tn.rgb}, ${i < 12 ? 0.88 : 0.48})`;
           ctx.fill();
 
-          if (i < 22 || cam.zoom > 1.45) {
-            ctx.textAlign = 'left';
-            ctx.textBaseline = 'middle';
-            ctx.fillStyle = `rgba(${inkRgb}, ${i < 12 ? 0.92 : 0.62})`;
-            ctx.font = `500 ${10 / Math.sqrt(cam.zoom)}px "Plus Jakarta Sans", sans-serif`;
-            const short = tn.item.name.length > 18 ? `${tn.item.name.slice(0, 17)}…` : tn.item.name;
-            ctx.fillText(short, tn.x + tn.radius + 5, tn.y);
+          if (i < maxAutoLabels || isHover) {
+            const label = tn.item.name.length > 18 ? `${tn.item.name.slice(0, 17)}…` : tn.item.name;
+            const fontSize = 10.5 / Math.sqrt(cam.zoom);
+            ctx.font = `${isHover ? 600 : 500} ${fontSize}px "Plus Jakarta Sans", sans-serif`;
+            const tw = ctx.measureText(label).width;
+            const lx = tn.x + drawR + 6;
+            const ly = tn.y;
+            const box = {
+              x1: lx - 2,
+              y1: ly - fontSize * 0.72,
+              x2: lx + tw + 4,
+              y2: ly + fontSize * 0.72,
+            };
+
+            const collides = !isHover && placedBoxes.some(
+              (b) => !(box.x2 < b.x1 || box.x1 > b.x2 || box.y2 < b.y1 || box.y1 > b.y2)
+            );
+
+            if (!collides) {
+              placedBoxes.push(box);
+              ctx.textAlign = 'left';
+              ctx.textBaseline = 'middle';
+              ctx.fillStyle = isHover ? accent : `rgba(${inkRgb}, ${i < 8 ? 0.94 : 0.7})`;
+              ctx.fillText(label, lx, ly);
+            }
           }
         }
       }
@@ -515,7 +560,7 @@ export function SpatialAtlas({
             <strong>{hoveredTool.node.item.name}</strong>
           </div>
           <div className="cv-atlas-tt-item">{hoveredTool.node.item.domain}</div>
-          <div className="cv-atlas-tt-sub">{hoveredTool.node.item.description.slice(0, 72)}</div>
+          <div className="cv-atlas-tt-sub">Click to Quick-Look</div>
         </div>
       )}
     </div>

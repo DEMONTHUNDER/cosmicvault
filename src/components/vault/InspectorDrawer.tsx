@@ -4,6 +4,8 @@ import { ArrowUpRight, X } from 'lucide-react';
 import type { VaultItem } from '../../types/vault';
 import { useSmoothScroll } from '../motion/SmoothScrollProvider';
 import { InkMark } from './InkMark';
+import { SitePreview } from './SitePreview';
+import { getToolPigmentRgb } from '../../lib/toolPigment';
 
 interface InspectorDrawerProps {
   item: VaultItem | null;
@@ -44,8 +46,6 @@ export function InspectorDrawer({
 
   if (!item) return null;
 
-  const monogram = (item.name[0] || item.domain[0] || 'V').toUpperCase();
-
   const handleCopy = () => {
     onCopy(item);
     setCopied(true);
@@ -77,7 +77,13 @@ export function InspectorDrawer({
         </div>
 
         <div className="cv-inspector-body">
-          <div className="cv-inspector-monogram">{monogram}</div>
+          <SitePreview
+            url={item.url}
+            name={item.name}
+            domain={item.domain}
+            rgb={getToolPigmentRgb(item.domain || item.name)}
+            className="cv-inspector-preview"
+          />
 
           <div>
             <h2 className="cv-inspector-title">{item.name}</h2>
