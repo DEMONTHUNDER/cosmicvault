@@ -24,8 +24,14 @@ export function VaultTray({
   onExportHtml,
 }: VaultTrayProps) {
   const [reviewOpen, setReviewOpen] = useState(false);
+  const [trayOpen, setTrayOpen] = useState(false);
 
-  if (savedItems.length === 0) return null;
+  // Listen for header Stash button toggling the tray open/closed
+  if (typeof window !== 'undefined') {
+    (window as unknown as { __cvOpenTray?: () => void }).__cvOpenTray = () => setTrayOpen((o) => !o);
+  }
+
+  if (savedItems.length === 0 || !trayOpen) return null;
 
   return (
     <div className="cv-vault-tray-wrap" role="region" aria-label="Stashed Vault">
@@ -80,6 +86,17 @@ export function VaultTray({
         <button type="button" className="cv-tray-btn" onClick={onExportMd}>MD</button>
         <button type="button" className="cv-tray-btn" onClick={onExportHtml}>HTML</button>
         <button type="button" className="cv-tray-btn is-danger" onClick={onClear}>Clear</button>
+        <button
+          type="button"
+          className="cv-search-clear"
+          onClick={() => {
+            setReviewOpen(false);
+            setTrayOpen(false);
+          }}
+          aria-label="Minimize stash tray"
+        >
+          <X size={13} strokeWidth={1.8} />
+        </button>
       </div>
     </div>
   );

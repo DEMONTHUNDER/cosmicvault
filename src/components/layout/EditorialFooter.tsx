@@ -1,5 +1,10 @@
+import { useEffect, useRef } from 'react';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { useSmoothScroll } from '../motion/SmoothScrollProvider';
 import { playTick } from '../../lib/sound';
+
+gsap.registerPlugin(ScrollTrigger);
 
 interface EditorialFooterProps {
   totalCount: number;
@@ -21,6 +26,34 @@ export function EditorialFooter({
   onJumpTopic,
 }: EditorialFooterProps) {
   const { lenis } = useSmoothScroll();
+  const footerRef = useRef<HTMLElement | null>(null);
+  const monumentRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    const footer = footerRef.current;
+    const monument = monumentRef.current;
+    if (!footer || !monument || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    const ctx = gsap.context(() => {
+      gsap.fromTo(
+        monument,
+        { yPercent: 22, opacity: 0.025, scale: 0.96 },
+        {
+          yPercent: 0,
+          opacity: 0.075,
+          scale: 1,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: footer,
+            start: 'top 95%',
+            end: 'bottom bottom',
+            scrub: true,
+          },
+        }
+      );
+    }, footer);
+    return () => ctx.revert();
+  }, []);
 
   const scrollTop = () => {
     playTick();
@@ -43,7 +76,7 @@ export function EditorialFooter({
   };
 
   return (
-    <footer className="cv-editorial-footer" role="contentinfo">
+    <footer ref={footerRef} className="cv-editorial-footer" role="contentinfo">
       <div className="cv-obs-container">
         <div className="cv-footer-grid">
           <div className="cv-footer-col">
@@ -55,6 +88,25 @@ export function EditorialFooter({
               <span className="cv-seal-dot" aria-hidden="true" />
               {curatedCount.toLocaleString()} curated · {totalCount.toLocaleString()} indexed · Zero trackers
             </span>
+            <div className="cv-footer-x-row">
+              <a
+                href="https://x.com/CosmicKotei"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cv-footer-link"
+              >
+                Follow @CosmicKotei on X ↗
+              </a>
+              <span className="cv-dot-sep">·</span>
+              <a
+                href="https://x.com/CosmicKotei"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="cv-footer-link"
+              >
+                DM to suggest a section
+              </a>
+            </div>
           </div>
 
           <div className="cv-footer-col">
@@ -76,7 +128,10 @@ export function EditorialFooter({
           <div className="cv-footer-col cv-footer-col--right">
             <span className="cv-footer-label">Shortcuts</span>
             <p className="cv-footer-shortcuts">
-              <kbd>⌘K</kbd> Search · <kbd>Space</kbd> Quick-Look · <kbd>V</kbd> Switch View · <kbd>T</kbd> Paper/Night
+              <span className="cv-sc-item"><kbd>⌘K</kbd> Search</span> ·{' '}
+              <span className="cv-sc-item"><kbd>Space</kbd> Quick-Look</span> ·{' '}
+              <span className="cv-sc-item"><kbd>V</kbd> View</span> ·{' '}
+              <span className="cv-sc-item"><kbd>T</kbd> Paper/Night</span>
             </p>
             <button type="button" className="cv-footer-top-btn" onClick={scrollTop}>
               Back to top ↑
@@ -85,7 +140,7 @@ export function EditorialFooter({
         </div>
       </div>
 
-      <div className="cv-footer-monument" aria-hidden="true">
+      <div ref={monumentRef} className="cv-footer-monument" aria-hidden="true">
         <span className="cv-fm-sans">Cosmic</span>
         <span className="cv-fm-serif">Vault.</span>
       </div>

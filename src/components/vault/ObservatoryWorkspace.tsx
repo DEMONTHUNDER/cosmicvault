@@ -147,19 +147,6 @@ export function ObservatoryWorkspace({
     }
   }, [query, activeTopic, activeTag, mode, view, sharedStackIds]);
 
-  // Dynamic document.title sync
-  useEffect(() => {
-    const q = deferredQuery.trim();
-    if (q) {
-      document.title = `Search: "${q}" — CosmicVault`;
-    } else if (activeTopic !== 'all') {
-      const label = TOPICS.find((t) => t.id === activeTopic)?.shortLabel || activeTopic;
-      document.title = `${label} — CosmicVault`;
-    } else {
-      document.title = `CosmicVault — ${(items.length || 20400).toLocaleString()} Curated Web Tools`;
-    }
-  }, [deferredQuery, activeTopic, items.length]);
-
   useEffect(() => {
     const id = window.requestAnimationFrame(() => ScrollTrigger.refresh());
     return () => window.cancelAnimationFrame(id);
@@ -236,7 +223,17 @@ export function ObservatoryWorkspace({
     [showToast]
   );
 
-  const sfwPool = useMemo(() => (sfwOnly ? items.filter((it) => !it.nsfw) : items), [items, sfwOnly]);
+  const visibleTopicIds = useMemo(() => new Set(TOPICS.map((t) => t.id)), []);
+
+  const browsableItems = useMemo(
+    () => items.filter((it) => visibleTopicIds.has(it.topic)),
+    [items, visibleTopicIds]
+  );
+
+  const sfwPool = useMemo(
+    () => (sfwOnly ? browsableItems.filter((it) => !it.nsfw) : browsableItems),
+    [browsableItems, sfwOnly]
+  );
 
   const modePool = useMemo(() => {
     if (mode === 'full') return sfwPool;
@@ -266,13 +263,26 @@ export function ObservatoryWorkspace({
     return map;
   }, [modePool]);
 
+  // Dynamic document.title sync (placed after sfwPool so counts match exactly)
+  useEffect(() => {
+    const q = deferredQuery.trim();
+    if (q) {
+      document.title = `Search: "${q}" — CosmicVault`;
+    } else if (activeTopic !== 'all') {
+      const label = TOPICS.find((t) => t.id === activeTopic)?.shortLabel || activeTopic;
+      document.title = `${label} — CosmicVault`;
+    } else {
+      document.title = `CosmicVault — ${sfwPool.length ? `${sfwPool.length.toLocaleString()} ` : ''}Curated Web Tools`;
+    }
+  }, [deferredQuery, activeTopic, sfwPool.length]);
+
   useEffect(() => {
     onMetaChange({
-      total: items.length || 20400,
+      total: sfwPool.length || 16837,
       curated: curatedTotal,
       saved: savedUrls.length,
     });
-  }, [items.length, curatedTotal, savedUrls.length, onMetaChange]);
+  }, [sfwPool.length, curatedTotal, savedUrls.length, onMetaChange]);
 
   const filteredItems = useMemo(() => {
     const parsed = parseSmartQuery(deferredQuery);
@@ -440,7 +450,7 @@ export function ObservatoryWorkspace({
           onModeChange={setMode}
           view={view}
           onViewChange={setView}
-          totalCount={items.length || 20400}
+          totalCount={sfwPool.length}
           visibleCount={filteredItems.length}
           activeTag={activeTag}
           onClearTag={() => setActiveTag('')}
@@ -475,7 +485,7 @@ export function ObservatoryWorkspace({
           indexOffset={topPicks.length}
           view={view}
           isCuratedMode={mode === 'simple'}
-          totalArchiveCount={items.length || 20400}
+          totalArchiveCount={sfwPool.length}
           savedSet={savedSet}
           onToggleSave={toggleSave}
           onInspect={onSetInspectorItem}
@@ -586,7 +596,7 @@ export function ObservatoryWorkspace({
       )}
 
       <EditorialFooter
-        totalCount={items.length || 20400}
+        totalCount={sfwPool.length}
         curatedCount={curatedTotal}
         onJumpTopic={(tid) => {
           setActiveTopic(tid);

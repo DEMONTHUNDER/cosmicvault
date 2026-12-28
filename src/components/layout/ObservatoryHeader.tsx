@@ -91,8 +91,11 @@ export function ObservatoryHeader({
             className="cv-ghost-link tabular-nums"
             onClick={() => {
               playTick();
-              onJumpToSaved();
+              const opener = (window as unknown as { __cvOpenTray?: () => void }).__cvOpenTray;
+              if (savedCount > 0 && opener) opener();
+              else onJumpToSaved();
             }}
+            aria-label={`Open stash (${savedCount} saved)`}
           >
             Stash ({savedCount})
           </button>

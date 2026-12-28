@@ -26,7 +26,7 @@ function ObservatoryApp() {
   const [allItems, setAllItems] = useState<VaultItem[]>([]);
   const [inspectorItem, setInspectorItem] = useState<VaultItem | null>(null);
   const searchLineRef = useRef<HTMLDivElement | null>(null);
-  const [meta, setMeta] = useState({ total: 20400, curated: 547, saved: 0 });
+  const [meta, setMeta] = useState({ total: 16837, curated: 547, saved: 0 });
 
   const handleMetaChange = useCallback(
     (next: { total: number; curated: number; saved: number }) => setMeta(next),

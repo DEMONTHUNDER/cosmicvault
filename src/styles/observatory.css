@@ -85,7 +85,9 @@ html.cv-obs-ready #vaultTray,
 html.cv-obs-ready .right-outline,
 html.cv-obs-ready .palette,
 html.cv-obs-ready .vault-modal,
-html.cv-obs-ready .back-top {
+html.cv-obs-ready .back-top,
+html.cv-obs-ready .to-top,
+html.cv-obs-ready #toTop {
   display: none !important;
 }
 
@@ -3216,6 +3218,212 @@ html[data-edition='paper'] .cv-cursor-preview {
   flex-wrap: wrap;
   justify-content: center;
   gap: 10px;
+}
+
+/* 100% Solid Opaque Sticky Header — ZERO text bleed-through at any depth */
+.cv-obs-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  padding: 14px 28px;
+  box-sizing: border-box;
+  background: var(--canvas) !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+  border-bottom: 1px solid var(--hairline);
+  pointer-events: auto;
+}
+
+html[data-edition='night'] .cv-obs-header {
+  background: #0B0B0E !important;
+}
+
+html[data-edition='paper'] .cv-obs-header {
+  background: #EFEAE0 !important;
+}
+
+/* 100% Solid Opaque Ledger Hover Preview — ZERO underlying row bleed-through */
+.cv-cursor-preview {
+  background: #E7E1D4 !important;
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+html[data-edition='night'] .cv-cursor-preview {
+  background: #141419 !important;
+}
+
+/* Prevent Quick Look / action labels from wrapping onto two lines */
+.cv-quiet-action,
+.cv-ledger-actions {
+  white-space: nowrap;
+}
+
+.cv-ledger-row {
+  grid-template-columns: 52px minmax(220px, 1.3fr) minmax(130px, 0.8fr) minmax(150px, 0.95fr) 168px !important;
+}
+
+/* Prevent footer shortcut tokens from splitting mid-item */
+.cv-sc-item {
+  white-space: nowrap;
+}
+
+/* Quiet Editorial X links in hero & footer */
+.cv-hero-x-line {
+  margin-top: 6px;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.03em;
+  color: var(--ink-3);
+  text-decoration: none;
+  transition: color 180ms var(--ease-silk);
+}
+
+.cv-hero-x-line:hover {
+  color: var(--accent);
+}
+
+.cv-footer-x-row {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+/* Tighten #cv-vault top gap & improve Ledger sibling legibility */
+.cv-obs-workspace {
+  padding-top: 24px;
+}
+
+.cv-ledger-list.has-hover .cv-ledger-row:not(.is-hovered) {
+  opacity: 0.72 !important;
+}
+
+/* Larger accessible hit targets for compact icon buttons */
+.cv-hit-btn {
+  min-width: 32px;
+  min-height: 32px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Higher contrast active pill in Night Edition */
+html[data-edition='night'] .cv-seg-btn.is-active {
+  background: rgba(236, 231, 221, 0.16) !important;
+  color: #FFFFFF !important;
+}
+
+/* Higher-contrast Hero Search surface over silk shader */
+.cv-open-search {
+  background: rgba(239, 234, 224, 0.68);
+  padding: 12px 12px !important;
+  border-radius: 10px 10px 0 0;
+}
+
+html[data-edition='night'] .cv-open-search {
+  background: rgba(11, 11, 14, 0.68);
+}
+
+.cv-open-search input::placeholder {
+  color: var(--ink-2) !important;
+  opacity: 0.85;
+}
+
+.cv-hero-x-line {
+  text-wrap: balance;
+  max-width: 90%;
+}
+
+/* Single-line Desktop Footer Shortcuts & generous col 3 */
+@media (min-width: 821px) {
+  .cv-footer-grid {
+    grid-template-columns: 1.15fr 0.85fr 1.45fr !important;
+  }
+
+  .cv-footer-shortcuts {
+    white-space: nowrap;
+  }
+}
+
+/* Mobile polish: hide desktop ripple cue & eliminate Ledger horizontal scroll */
+@media (hover: none), (max-width: 640px) {
+  .cv-ripple-hint {
+    display: none !important;
+  }
+}
+
+@media (max-width: 640px) {
+  .cv-obs-virtual-viewport {
+    overflow-x: hidden !important;
+  }
+
+  .cv-ledger-row {
+    grid-template-columns: 32px minmax(0, 1fr) auto !important;
+    gap: 10px !important;
+    padding: 10px 0 !important;
+  }
+
+  .cv-ledger-identity {
+    min-width: 0;
+    overflow: hidden;
+    padding-right: 8px;
+  }
+
+  .cv-ledger-titles {
+    width: 100%;
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .cv-ledger-name,
+  .cv-ledger-domain {
+    display: block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .cv-ledger-actions {
+    gap: 4px !important;
+  }
+}
+
+/* Mobile ergonomics & touch targets */
+@media (max-width: 640px) {
+  .cv-obs-header .cv-ghost-link {
+    min-height: 44px;
+    min-width: 44px;
+    padding: 0 4px;
+    justify-content: center;
+  }
+
+  .cv-hero-eyebrow {
+    font-size: 9px !important;
+    letter-spacing: 0.06em !important;
+    white-space: nowrap;
+  }
+
+  .cv-open-search .cv-quiet-kbd {
+    display: none;
+  }
+
+  .cv-hit-btn {
+    min-width: 40px;
+    min-height: 40px;
+  }
+}
+
+/* Subtle hover feedback on Editor's Selection cards */
+.cv-pick-col:hover {
+  transform: translateY(-2px);
+}
+
+.cv-pick-col {
+  transition: transform 240ms var(--ease-silk), background-color 240ms var(--ease-silk) !important;
 }
 
 @media (prefers-reduced-motion: reduce) {

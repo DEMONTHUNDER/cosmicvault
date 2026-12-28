@@ -89,7 +89,9 @@ export function CategoryDock({
                 }}
               >
                 <span>{topic.shortLabel}</span>
-                <span className="cv-dock-count tabular-nums">{count.toLocaleString()}</span>
+                <span className="cv-dock-count tabular-nums">
+                  {counts.all > 0 ? count.toLocaleString() : '—'}
+                </span>
               </button>
             );
           })}

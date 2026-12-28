@@ -22,7 +22,7 @@ interface ObservatoryHeroProps {
 }
 
 export function ObservatoryHero({
-  totalCount,
+  totalCount: _totalCount,
   items,
   query,
   onQueryChange,
@@ -135,9 +135,7 @@ export function ObservatoryHero({
       <div ref={contentRef} className="cv-hero-content">
         <div className="cv-hero-eyebrow">
           <span className="cv-live-pulse" aria-hidden="true" />
-          <span className="tabular-nums">
-            INDEX v2 · {totalCount.toLocaleString()} VERIFIED ENTRIES · ZERO ADS
-          </span>
+          <span>EDITION II · THE OPEN WEB INDEX · ZERO ADS</span>
         </div>
 
         <div className="cv-masthead-clip">
@@ -151,7 +149,7 @@ export function ObservatoryHero({
         </div>
 
         <p className="cv-hero-sub">
-          An open, living index of <span className="tabular-nums">{totalCount.toLocaleString()}</span> tools, archives, and hidden corners of the web.
+          An open, living index spanning every corner of the web — vast, curated, and quietly free of noise.
         </p>
 
         <div ref={searchLineRef} className="cv-hero-search-wrap">
@@ -164,7 +162,7 @@ export function ObservatoryHero({
               onBlur={() => window.setTimeout(() => setFocused(false), 160)}
               onKeyDown={handleKeyDown}
               onChange={(e) => onQueryChange(e.target.value)}
-              placeholder="Search tools, streams, archives, design kits…"
+              placeholder="Search tools, streams, archives…"
               aria-label="Search Cosmic Vault"
             />
             {query && (
@@ -181,6 +179,7 @@ export function ObservatoryHero({
               type="button"
               className="cv-quiet-kbd"
               onClick={onOpenPalette}
+              aria-label="Open command palette (Command+K)"
               title="Open command palette (⌘K)"
             >
               ⌘K
@@ -235,6 +234,14 @@ export function ObservatoryHero({
           <span className={`cv-ripple-hint ${interacted ? 'is-hidden' : ''}`}>
             [ Move cursor to part silk · Click to ripple ]
           </span>
+          <a
+            href="https://x.com/CosmicKotei"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="cv-hero-x-line"
+          >
+            Curated by @CosmicKotei · DM to suggest a new section ↗
+          </a>
         </div>
       </div>
     </section>

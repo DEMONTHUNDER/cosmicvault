@@ -119,7 +119,19 @@ export function ObservatoryGrid({
     if (view !== 'ledger') {
       setHoveredUrl(null);
       setPreviewItem(null);
+      return;
     }
+    const clearHover = () => {
+      setHoveredUrl(null);
+      setPreviewItem(null);
+    };
+    const scroller = scrollParentRef.current;
+    window.addEventListener('scroll', clearHover, { passive: true });
+    scroller?.addEventListener('scroll', clearHover, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', clearHover);
+      scroller?.removeEventListener('scroll', clearHover);
+    };
   }, [view]);
 
   const rows = useMemo(() => {
@@ -307,20 +319,22 @@ export function ObservatoryGrid({
                             href={item.url}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="cv-quiet-action"
+                            className="cv-quiet-action cv-hit-btn"
                             onClick={(e) => e.stopPropagation()}
+                            aria-label={`Visit ${item.name}`}
                             title="Visit site"
                           >
                             ↗
                           </a>
                           <button
                             type="button"
-                            className={`cv-quiet-action ${isSaved ? 'is-saved' : ''}`}
+                            className={`cv-quiet-action cv-hit-btn ${isSaved ? 'is-saved' : ''}`}
                             onClick={(e) => {
                               e.stopPropagation();
                               playGlass();
                               onToggleSave(item.url);
                             }}
+                            aria-label={isSaved ? `Remove ${item.name} from stash` : `Stash ${item.name}`}
                             title={isSaved ? 'Remove from stash' : 'Stash'}
                           >
                             {isSaved ? '✓' : '+'}

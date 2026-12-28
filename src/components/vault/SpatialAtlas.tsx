@@ -93,7 +93,7 @@ export function SpatialAtlas({
       const countInRing = ringIdx === 0 ? Math.min(5, domainTopics.length) : Math.max(1, domainTopics.length - 5);
       const posInRing = ringIdx === 0 ? idx : idx - 5;
       const angle = (posInRing / countInRing) * Math.PI * 2 - Math.PI / 2 + (ringIdx === 1 ? 0.35 : 0);
-      const orbitDist = ringIdx === 0 ? 190 : 355;
+      const orbitDist = ringIdx === 0 ? 172 : 308;
       const rScale = Math.sqrt(Math.max(1, list.length) / maxCount);
 
       const stars = Array.from({ length: Math.min(26, Math.max(8, Math.round(list.length / 80))) }, (_, si) => ({
@@ -108,7 +108,7 @@ export function SpatialAtlas({
         count: list.length,
         x: Math.cos(angle) * orbitDist,
         y: Math.sin(angle) * orbitDist * 0.76,
-        radius: 26 + rScale * 26,
+        radius: 34 + rScale * 22,
         rgb: topic.accentRgb,
         top3,
         stars,
@@ -192,7 +192,7 @@ export function SpatialAtlas({
       canvas.height = Math.max(1, Math.floor(height * dpr));
       ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
       if (!focusedRef.current) {
-        const autoZoom = width < 520 ? 0.48 : width < 860 ? 0.72 : 1;
+        const autoZoom = width < 520 ? 0.48 : width < 860 ? 0.72 : 0.92;
         camRef.current.zoom = autoZoom;
         camRef.current.tZoom = autoZoom;
       }
@@ -337,10 +337,10 @@ export function SpatialAtlas({
         ctx.strokeStyle = `rgba(${inkRgb}, 0.055)`;
         ctx.lineWidth = 1 / cam.zoom;
         ctx.beginPath();
-        ctx.ellipse(0, 0, 190, 190 * 0.76, 0, 0, Math.PI * 2);
+        ctx.ellipse(0, 0, 172, 172 * 0.76, 0, 0, Math.PI * 2);
         ctx.stroke();
         ctx.beginPath();
-        ctx.ellipse(0, 0, 355, 355 * 0.76, 0, 0, Math.PI * 2);
+        ctx.ellipse(0, 0, 308, 308 * 0.76, 0, 0, Math.PI * 2);
         ctx.stroke();
 
         // Draw delicate radial constellation threads
@@ -384,14 +384,19 @@ export function SpatialAtlas({
           ctx.lineWidth = 1.4 / cam.zoom;
           ctx.stroke();
 
-          // Label + count
+          // Label + count — auto-fit font so text NEVER touches or crosses ring border
           ctx.textAlign = 'center';
           ctx.textBaseline = 'middle';
+          const baseFs = 11.2 / Math.sqrt(cam.zoom);
+          ctx.font = `600 ${baseFs}px "Plus Jakarta Sans", sans-serif`;
+          const maxTextW = r * 1.62;
+          const measuredW = ctx.measureText(dn.label).width;
+          const fitFs = measuredW > maxTextW ? baseFs * (maxTextW / measuredW) : baseFs;
           ctx.fillStyle = isNight ? '#ECE7DD' : '#141416';
-          ctx.font = `600 ${11.5 / Math.sqrt(cam.zoom)}px "Plus Jakarta Sans", sans-serif`;
+          ctx.font = `600 ${fitFs.toFixed(2)}px "Plus Jakarta Sans", sans-serif`;
           ctx.fillText(dn.label, dn.x, dn.y - 5);
           ctx.fillStyle = accent;
-          ctx.font = `500 ${9.5 / Math.sqrt(cam.zoom)}px "JetBrains Mono", monospace`;
+          ctx.font = `500 ${9.2 / Math.sqrt(cam.zoom)}px "JetBrains Mono", monospace`;
           ctx.fillText(dn.count.toLocaleString(), dn.x, dn.y + 10);
         }
       } else {
