@@ -19,6 +19,8 @@ interface ObservatoryGridProps {
   sfwOnly: boolean;
   indexOffset: number;
   view: ObservatoryView;
+  isCuratedMode?: boolean;
+  totalArchiveCount?: number;
   savedSet: Set<string>;
   onToggleSave: (url: string) => void;
   onInspect: (item: VaultItem) => void;
@@ -28,6 +30,8 @@ interface ObservatoryGridProps {
   onCopy: (item: VaultItem) => void;
   loading: boolean;
   onResetFilters?: () => void;
+  onSearchFullArchive?: () => void;
+  onSurpriseMe?: () => void;
   onOpenInSpread?: (topicId: string) => void;
 }
 
@@ -47,6 +51,8 @@ export function ObservatoryGrid({
   sfwOnly,
   indexOffset,
   view,
+  isCuratedMode = false,
+  totalArchiveCount = 20400,
   savedSet,
   onToggleSave,
   onInspect,
@@ -56,6 +62,8 @@ export function ObservatoryGrid({
   onCopy,
   loading,
   onResetFilters,
+  onSearchFullArchive,
+  onSurpriseMe,
   onOpenInSpread,
 }: ObservatoryGridProps) {
   const scrollParentRef = useRef<HTMLDivElement | null>(null);
@@ -146,9 +154,15 @@ export function ObservatoryGrid({
 
   if (loading && items.length === 0) {
     return (
-      <div className="cv-obs-empty">
-        <h3>Indexing the archive…</h3>
-        <p>Preparing 20,400 curated resources.</p>
+      <div className="cv-skeleton-wrap" aria-label="Loading archive" role="status">
+        {Array.from({ length: 6 }, (_, i) => (
+          <div key={i} className="cv-skeleton-row">
+            <span className="cv-skel-bar cv-skel-num" />
+            <span className="cv-skel-circle" />
+            <span className="cv-skel-bar cv-skel-title" />
+            <span className="cv-skel-bar cv-skel-sub" />
+          </div>
+        ))}
       </div>
     );
   }
@@ -157,12 +171,24 @@ export function ObservatoryGrid({
     return (
       <div className="cv-obs-empty">
         <h3>Nothing found</h3>
-        <p>Try widening your search or clearing the active filter.</p>
-        {onResetFilters && (
-          <button type="button" className="cv-visit-pill" onClick={onResetFilters}>
-            Reset filters
-          </button>
-        )}
+        <p>Try widening your search, switching to the full archive, or exploring a random pick.</p>
+        <div className="cv-empty-actions">
+          {onResetFilters && (
+            <button type="button" className="cv-visit-pill" onClick={onResetFilters}>
+              Reset Filters
+            </button>
+          )}
+          {isCuratedMode && onSearchFullArchive && (
+            <button type="button" className="cv-chip-ctrl" onClick={onSearchFullArchive}>
+              Search Full Archive ({totalArchiveCount.toLocaleString()})
+            </button>
+          )}
+          {onSurpriseMe && (
+            <button type="button" className="cv-chip-ctrl" onClick={onSurpriseMe}>
+              Surprise Me
+            </button>
+          )}
+        </div>
       </div>
     );
   }

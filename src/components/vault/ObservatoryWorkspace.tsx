@@ -21,6 +21,7 @@ import { VaultTray } from './VaultTray';
 import { QuickLookModal } from './QuickLookModal';
 import { StackComposerModal } from './StackComposerModal';
 import { ShortcutsModal } from './ShortcutsModal';
+import { EditorialFooter } from '../layout/EditorialFooter';
 
 interface ObservatoryWorkspaceProps {
   query: string;
@@ -101,7 +102,7 @@ export function ObservatoryWorkspace({
 
   const showToast = useCallback((msg: string) => {
     setToastMsg(msg);
-    window.setTimeout(() => setToastMsg((prev) => (prev === msg ? '' : prev)), 1900);
+    window.setTimeout(() => setToastMsg((prev) => (prev === msg ? '' : prev)), 2400);
   }, []);
 
   useEffect(() => {
@@ -145,6 +146,19 @@ export function ObservatoryWorkspace({
       // Safe fallback
     }
   }, [query, activeTopic, activeTag, mode, view, sharedStackIds]);
+
+  // Dynamic document.title sync
+  useEffect(() => {
+    const q = deferredQuery.trim();
+    if (q) {
+      document.title = `Search: "${q}" — CosmicVault`;
+    } else if (activeTopic !== 'all') {
+      const label = TOPICS.find((t) => t.id === activeTopic)?.shortLabel || activeTopic;
+      document.title = `${label} — CosmicVault`;
+    } else {
+      document.title = `CosmicVault — ${(items.length || 20400).toLocaleString()} Curated Web Tools`;
+    }
+  }, [deferredQuery, activeTopic, items.length]);
 
   useEffect(() => {
     const id = window.requestAnimationFrame(() => ScrollTrigger.refresh());
@@ -460,6 +474,8 @@ export function ObservatoryWorkspace({
           sfwOnly={sfwOnly}
           indexOffset={topPicks.length}
           view={view}
+          isCuratedMode={mode === 'simple'}
+          totalArchiveCount={items.length || 20400}
           savedSet={savedSet}
           onToggleSave={toggleSave}
           onInspect={onSetInspectorItem}
@@ -473,6 +489,11 @@ export function ObservatoryWorkspace({
           }}
           onCopy={handleCopy}
           loading={loading}
+          onSearchFullArchive={() => {
+            setMode('full');
+            showToast('Switched to Full Archive');
+          }}
+          onSurpriseMe={handleRandom}
           onOpenInSpread={(topicId) => {
             setActiveTopic(topicId);
             setView('spread');
@@ -559,9 +580,19 @@ export function ObservatoryWorkspace({
 
       {toastMsg && (
         <div className="cv-obs-toast" role="status" aria-live="polite">
-          {toastMsg}
+          <span className="cv-seal-dot" aria-hidden="true" />
+          <span>{toastMsg}</span>
         </div>
       )}
+
+      <EditorialFooter
+        totalCount={items.length || 20400}
+        curatedCount={curatedTotal}
+        onJumpTopic={(tid) => {
+          setActiveTopic(tid);
+          setActiveTag('');
+        }}
+      />
     </section>
   );
 }

@@ -19,6 +19,7 @@ export function SitePreview({ url, name, domain, rgb, className = '' }: SitePrev
     <div
       className={`cv-site-preview ${loaded && !errored ? 'is-loaded' : ''} ${className}`}
       style={{ '--tool-rgb': rgb } as React.CSSProperties}
+      data-cursor="OPEN ↗"
     >
       {/* Crafted Procedural Fallback (visible while loading or if blocked) */}
       <div className="cv-sp-fallback" aria-hidden="true">

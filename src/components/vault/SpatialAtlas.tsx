@@ -484,7 +484,12 @@ export function SpatialAtlas({
 
   return (
     <div className="cv-atlas-stage" data-lenis-prevent>
-      <canvas ref={canvasRef} className="cv-atlas-canvas" aria-label="Interactive Spatial Atlas" />
+      <canvas
+        ref={canvasRef}
+        className="cv-atlas-canvas"
+        data-cursor="DRAG · ZOOM"
+        aria-label="Interactive Spatial Atlas"
+      />
 
       {/* Top-Left Breadcrumb Pill */}
       <div className="cv-atlas-crumb">

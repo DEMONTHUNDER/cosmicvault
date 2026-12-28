@@ -6,6 +6,7 @@ import { SmoothScrollProvider, useSmoothScroll } from './components/motion/Smoot
 import { ObservatoryHeader } from './components/layout/ObservatoryHeader';
 import { ObservatoryHero } from './components/hero/ObservatoryHero';
 import { ObservatoryWorkspace } from './components/vault/ObservatoryWorkspace';
+import { CursorContextPill } from './components/motion/CursorContextPill';
 import { formatIssueCode } from './lib/vaultBridge';
 import type { VaultItem } from './types/vault';
 
@@ -62,6 +63,7 @@ function ObservatoryApp() {
   return (
     <>
       <div className="cv-fiber-grain" aria-hidden="true" />
+      <CursorContextPill />
       <ObservatoryHeader
         totalLabel={formatIssueCode(meta.total).replace(/^#/, '')}
         savedCount={meta.saved}
